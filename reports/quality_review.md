@@ -3,7 +3,7 @@
 **Status:** READY FOR EVIDENCE REVIEW
 **Daily runs:** 14/14
 **Period:** 2026-11-10 to 2026-11-27
-**Generated:** 2026-11-27T16:54:05Z
+**Generated:** 2026-11-29T15:57:21Z
 
 ## Quality and operations
 

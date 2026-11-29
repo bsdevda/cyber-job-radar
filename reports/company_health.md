@@ -1,19 +1,19 @@
 # Employer Watchlist Health
 
-**Generated:** 2026-11-27T16:54:05Z
-**Scan mode:** Daily
+**Generated:** 2026-11-29T15:57:21Z
+**Scan mode:** Full
 **Configured employers:** 200
-**Healthy after a completed check:** 192
-**Cooling down:** 8
+**Healthy after a completed check:** 191
+**Cooling down:** 9
 **Invalid identifiers:** 8
 
 ## Scan coverage
 
-- **Greenhouse:** 59/172 selected; 106 scheduled for another batch; 7 cooling down
-- **Ashby:** 8/13 selected; 4 scheduled for another batch; 1 cooling down
-- **Lever:** 2/6 selected; 4 scheduled for another batch; 0 cooling down
-- **Personio:** 3/7 selected; 4 scheduled for another batch; 0 cooling down
-- **Recruitee:** 0/2 selected; 2 scheduled for another batch; 0 cooling down
+- **Greenhouse:** 165/172 selected; 0 scheduled for another batch; 7 cooling down
+- **Ashby:** 12/13 selected; 0 scheduled for another batch; 1 cooling down
+- **Lever:** 6/6 selected; 0 scheduled for another batch; 0 cooling down
+- **Personio:** 7/7 selected; 0 scheduled for another batch; 0 cooling down
+- **Recruitee:** 2/2 selected; 0 scheduled for another batch; 0 cooling down
 
 ## Verified security hiring watch
 
@@ -42,3 +42,4 @@
 - **Parloa (greenhouse):** invalid_identifier; next retry 2026-12-06T14:29:32Z; Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found
 - **Postman (greenhouse):** invalid_identifier; next retry 2026-12-24T18:06:07Z; Greenhouse | Postman | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true: HTTP Error 404: Not Found
 - **Scout AI (greenhouse):** invalid_identifier; next retry 2026-12-22T14:59:26Z; Greenhouse | Scout AI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/scoutai/jobs?content=true: HTTP Error 404: Not Found
+- **Veeva Systems (lever):** temporarily_failed; next retry 2026-11-30T15:57:21Z; Lever | Veeva Systems | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/veeva?mode=json: The read operation timed out

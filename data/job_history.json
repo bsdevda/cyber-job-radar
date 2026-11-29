@@ -11555,6 +11555,128 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-11-29T15:57:21Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 24454,
+      "security_title_candidates": 874,
+      "prefiltered_non_security_jobs": 23580,
+      "unique_jobs_after_deduplication": 671,
+      "duplicates_removed": 203,
+      "jobs_rejected_or_below_threshold": 24235,
+      "relevant_jobs_in_current_run": 16,
+      "new_jobs": 2,
+      "updated_jobs": 1,
+      "strong_matches": 1,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 1,
+      "report_jobs": 40,
+      "jobs_by_source": {
+        "arbeitnow": 2104,
+        "remotive": 16,
+        "linkedin_posts": 0,
+        "greenhouse": 21300,
+        "ashby": 527,
+        "lever": 314,
+        "personio": 184,
+        "recruitee": 9
+      },
+      "employer_mode": "full",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 48.1,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2104,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 16,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 21300,
+          "requests": 165,
+          "errors": [],
+          "error": "",
+          "companies_checked": 165,
+          "companies_successful": 165,
+          "companies_failed": 0
+        },
+        "ashby": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 527,
+          "requests": 12,
+          "errors": [],
+          "error": "",
+          "companies_checked": 12,
+          "companies_successful": 12,
+          "companies_failed": 0
+        },
+        "lever": {
+          "status": "partial",
+          "ok": true,
+          "jobs": 314,
+          "requests": 6,
+          "errors": [
+            {
+              "source": "lever",
+              "company": "Veeva Systems",
+              "http_status": null,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://api.lever.co/v0/postings/veeva?mode=json: The read operation timed out",
+              "message": "Lever | Veeva Systems | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/veeva?mode=json: The read operation timed out"
+            }
+          ],
+          "error": "Lever | Veeva Systems | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/veeva?mode=json: The read operation timed out",
+          "companies_checked": 6,
+          "companies_successful": 5,
+          "companies_failed": 1
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 184,
+          "requests": 7,
+          "errors": [],
+          "error": "",
+          "companies_checked": 7,
+          "companies_successful": 7,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 9,
+          "requests": 2,
+          "errors": [],
+          "error": "",
+          "companies_checked": 2,
+          "companies_successful": 2,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -19426,6 +19548,51 @@
       "event": "REMOVED",
       "company": "Ygo",
       "title": "Cloud Security Engineer"
+    },
+    {
+      "at": "2026-11-29T15:57:21Z",
+      "job_key": "d9699e27b74c8e9faeb8",
+      "event": "NEW",
+      "company": "RevenueCat",
+      "title": "Senior Application Security Engineer",
+      "score": 69
+    },
+    {
+      "at": "2026-11-29T15:57:21Z",
+      "job_key": "426ffd439b99ee250e0f",
+      "event": "UPDATED",
+      "company": "Fiskaly",
+      "title": "Senior Security Engineer (Application & Platform Security)",
+      "score": 59
+    },
+    {
+      "at": "2026-11-29T15:57:21Z",
+      "job_key": "087704670964d9ee0b7d",
+      "event": "NEW",
+      "company": "n8n",
+      "title": "Sr Security Engineer | Remote | Europe",
+      "score": 66
+    },
+    {
+      "at": "2026-11-29T15:57:21Z",
+      "job_key": "eb01fcc2c3328f8c9e07",
+      "event": "REMOVED",
+      "company": "Alan",
+      "title": "🌐 Security & Legal Specialist - Customer Care"
+    },
+    {
+      "at": "2026-11-29T15:57:21Z",
+      "job_key": "bd1b3b1bbb48fe52ce64",
+      "event": "REMOVED",
+      "company": "Market Cloud",
+      "title": "SAP Concur Consultant – Module Security"
+    },
+    {
+      "at": "2026-11-29T15:57:21Z",
+      "job_key": "565e052ce84fc91a01cc",
+      "event": "REMOVED",
+      "company": "Clariness GmbH",
+      "title": "Senior AI Security Engineer"
     }
   ]
 }
