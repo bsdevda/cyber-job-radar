@@ -11677,6 +11677,119 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-11-30T19:37:26Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 9274,
+      "security_title_candidates": 325,
+      "prefiltered_non_security_jobs": 8949,
+      "unique_jobs_after_deduplication": 214,
+      "duplicates_removed": 111,
+      "jobs_rejected_or_below_threshold": 9150,
+      "relevant_jobs_in_current_run": 13,
+      "new_jobs": 1,
+      "updated_jobs": 2,
+      "strong_matches": 1,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 0,
+      "report_jobs": 42,
+      "jobs_by_source": {
+        "arbeitnow": 2350,
+        "remotive": 15,
+        "linkedin_posts": 0,
+        "greenhouse": 6231,
+        "ashby": 435,
+        "lever": 97,
+        "personio": 146,
+        "recruitee": 0
+      },
+      "employer_mode": "daily",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 22.6,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2350,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 15,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 6231,
+          "requests": 48,
+          "errors": [],
+          "error": "",
+          "companies_checked": 48,
+          "companies_successful": 48,
+          "companies_failed": 0
+        },
+        "ashby": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 435,
+          "requests": 10,
+          "errors": [],
+          "error": "",
+          "companies_checked": 10,
+          "companies_successful": 10,
+          "companies_failed": 0
+        },
+        "lever": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 97,
+          "requests": 2,
+          "errors": [],
+          "error": "",
+          "companies_checked": 2,
+          "companies_successful": 2,
+          "companies_failed": 0
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 146,
+          "requests": 3,
+          "errors": [],
+          "error": "",
+          "companies_checked": 3,
+          "companies_successful": 3,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "idle",
+          "ok": true,
+          "jobs": 0,
+          "requests": 0,
+          "errors": [],
+          "error": "",
+          "companies_checked": 0,
+          "companies_successful": 0,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -19593,6 +19706,30 @@
       "event": "REMOVED",
       "company": "Clariness GmbH",
       "title": "Senior AI Security Engineer"
+    },
+    {
+      "at": "2026-11-30T19:37:26Z",
+      "job_key": "2e0bc4a58933748effd2",
+      "event": "UPDATED",
+      "company": "getolo GmbH",
+      "title": "IT Security Engineer (all genders)",
+      "score": 59
+    },
+    {
+      "at": "2026-11-30T19:37:26Z",
+      "job_key": "7b0d6c3d4e6e28bcffe8",
+      "event": "NEW",
+      "company": "Würth Cloud Services GmbH",
+      "title": "DevSecOps Engineer",
+      "score": 69
+    },
+    {
+      "at": "2026-11-30T19:37:26Z",
+      "job_key": "5905ac43fe0eb9144bfd",
+      "event": "UPDATED",
+      "company": "Prior Labs",
+      "title": "Security Engineer",
+      "score": 69
     }
   ]
 }
