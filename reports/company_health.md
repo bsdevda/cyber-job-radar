@@ -1,19 +1,19 @@
 # Employer Watchlist Health
 
-**Generated:** 2026-11-30T19:37:26Z
+**Generated:** 2026-12-02T03:19:59Z
 **Scan mode:** Daily
 **Configured employers:** 200
 **Healthy after a completed check:** 191
 **Cooling down:** 8
-**Invalid identifiers:** 8
+**Invalid identifiers:** 9
 
 ## Scan coverage
 
-- **Greenhouse:** 48/172 selected; 117 scheduled for another batch; 7 cooling down
-- **Ashby:** 10/13 selected; 2 scheduled for another batch; 1 cooling down
-- **Lever:** 2/6 selected; 4 scheduled for another batch; 0 cooling down
+- **Greenhouse:** 70/172 selected; 97 scheduled for another batch; 5 cooling down
+- **Ashby:** 9/13 selected; 4 scheduled for another batch; 0 cooling down
+- **Lever:** 4/6 selected; 2 scheduled for another batch; 0 cooling down
 - **Personio:** 3/7 selected; 4 scheduled for another batch; 0 cooling down
-- **Recruitee:** 0/2 selected; 2 scheduled for another batch; 0 cooling down
+- **Recruitee:** 1/2 selected; 1 scheduled for another batch; 0 cooling down
 
 ## Verified security hiring watch
 
@@ -34,12 +34,12 @@
 
 ## Suppressed or failing identifiers
 
-- **Amplitude (greenhouse):** invalid_identifier; next retry 2026-12-01T13:56:58Z; Greenhouse | Amplitude | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/amplitude/jobs?content=true: HTTP Error 404: Not Found
-- **ClickHouse (greenhouse):** invalid_identifier; next retry 2026-12-01T13:56:58Z; Greenhouse | ClickHouse | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs?content=true: HTTP Error 404: Not Found
+- **Amplitude (greenhouse):** invalid_identifier; next retry 2027-01-01T03:19:59Z; Greenhouse | Amplitude | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/amplitude/jobs?content=true: HTTP Error 404: Not Found
+- **ClickHouse (greenhouse):** invalid_identifier; next retry 2027-01-01T03:19:59Z; Greenhouse | ClickHouse | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs?content=true: HTTP Error 404: Not Found
 - **Leapsome (ashby):** invalid_identifier; next retry 2026-12-01T13:56:58Z; Ashby | Leapsome | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found
 - **Magic Leap (greenhouse):** invalid_identifier; next retry 2026-12-15T14:26:43Z; Greenhouse | Magic Leap | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/magicleap/jobs?content=true: HTTP Error 404: Not Found
 - **Marqeta (greenhouse):** invalid_identifier; next retry 2026-12-03T14:31:48Z; Greenhouse | Marqeta | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/marqeta/jobs?content=true: HTTP Error 404: Not Found
 - **Parloa (greenhouse):** invalid_identifier; next retry 2026-12-06T14:29:32Z; Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found
 - **Postman (greenhouse):** invalid_identifier; next retry 2026-12-24T18:06:07Z; Greenhouse | Postman | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true: HTTP Error 404: Not Found
 - **Scout AI (greenhouse):** invalid_identifier; next retry 2026-12-22T14:59:26Z; Greenhouse | Scout AI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/scoutai/jobs?content=true: HTTP Error 404: Not Found
-- **Veeva Systems (lever):** temporarily_failed; next retry 2026-11-30T15:57:21Z; Lever | Veeva Systems | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/veeva?mode=json: The read operation timed out
+- **xAI (greenhouse):** invalid_identifier; next retry 2027-01-01T03:19:59Z; Greenhouse | xAI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true: HTTP Error 404: Not Found

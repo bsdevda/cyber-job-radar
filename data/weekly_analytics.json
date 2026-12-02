@@ -3422,46 +3422,45 @@
     },
     {
       "week_start": "2026-11-30",
-      "generated_at": "2026-11-30T19:37:26Z",
-      "active_relevant_jobs": 13,
+      "generated_at": "2026-12-02T03:19:59Z",
+      "active_relevant_jobs": 14,
       "role_family_counts": {
-        "Security Engineering": 6,
+        "Security Engineering": 7,
         "IT Audit / GRC": 2,
+        "Penetration Testing / VAPT": 2,
         "Cloud Security / DevSecOps": 1,
-        "Application Security": 1,
         "Product Security": 1,
-        "SOC / Detection and Response": 1,
-        "Penetration Testing / VAPT": 1
+        "SOC / Detection and Response": 1
       },
       "score_bands": {
-        "60-69 review": 8,
+        "60-69 review": 9,
         "50-59 stretch": 4,
         "80-100 strong": 1
       },
       "skill_gaps": {
         "mandatory": [
           {
+            "skill": "iso 27001",
+            "jobs": 4
+          },
+          {
+            "skill": "nist",
+            "jobs": 4
+          },
+          {
+            "skill": "aws",
+            "jobs": 4
+          },
+          {
             "skill": "edr",
             "jobs": 3
           },
           {
-            "skill": "nist",
-            "jobs": 3
-          },
-          {
-            "skill": "aws",
-            "jobs": 3
-          },
-          {
-            "skill": "iso 27001",
+            "skill": "software development",
             "jobs": 2
           },
           {
             "skill": "rust",
-            "jobs": 2
-          },
-          {
-            "skill": "software development",
             "jobs": 2
           },
           {
@@ -3495,7 +3494,7 @@
             "jobs": 5
           },
           {
-            "skill": "iso 27001",
+            "skill": "detection engineering",
             "jobs": 3
           },
           {
@@ -3503,11 +3502,15 @@
             "jobs": 3
           },
           {
-            "skill": "detection engineering",
+            "skill": "iso 27001",
             "jobs": 2
           },
           {
             "skill": "powershell",
+            "jobs": 1
+          },
+          {
+            "skill": "azure",
             "jobs": 1
           },
           {
@@ -3519,15 +3522,11 @@
             "jobs": 1
           },
           {
-            "skill": "bug bounty",
-            "jobs": 1
-          },
-          {
-            "skill": "azure",
-            "jobs": 1
-          },
-          {
             "skill": "edr",
+            "jobs": 1
+          },
+          {
+            "skill": "vulnerability disclosure program",
             "jobs": 1
           }
         ],
@@ -3535,6 +3534,10 @@
           {
             "skill": "kubernetes",
             "jobs": 2
+          },
+          {
+            "skill": "splunk",
+            "jobs": 1
           },
           {
             "skill": "ci/cd",
@@ -3561,10 +3564,6 @@
             "jobs": 1
           },
           {
-            "skill": "splunk",
-            "jobs": 1
-          },
-          {
             "skill": "go",
             "jobs": 1
           },
@@ -3583,16 +3582,12 @@
         ],
         "partial_exposure": [
           {
-            "skill": "incident response",
+            "skill": "aws",
             "jobs": 6
           },
           {
-            "skill": "aws",
-            "jobs": 5
-          },
-          {
-            "skill": "software development",
-            "jobs": 5
+            "skill": "incident response",
+            "jobs": 6
           },
           {
             "skill": "nist",
@@ -3603,15 +3598,15 @@
             "jobs": 4
           },
           {
-            "skill": "ci/cd",
-            "jobs": 3
+            "skill": "software development",
+            "jobs": 4
           },
           {
             "skill": "product security",
             "jobs": 3
           },
           {
-            "skill": "javascript",
+            "skill": "ci/cd",
             "jobs": 3
           },
           {
@@ -3623,11 +3618,15 @@
             "jobs": 2
           },
           {
-            "skill": "devsecops",
+            "skill": "javascript",
+            "jobs": 2
+          },
+          {
+            "skill": "splunk",
             "jobs": 1
           },
           {
-            "skill": "git",
+            "skill": "devsecops",
             "jobs": 1
           }
         ]

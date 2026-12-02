@@ -11790,6 +11790,144 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-02T03:19:59Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 9655,
+      "security_title_candidates": 323,
+      "prefiltered_non_security_jobs": 9332,
+      "unique_jobs_after_deduplication": 242,
+      "duplicates_removed": 81,
+      "jobs_rejected_or_below_threshold": 9560,
+      "relevant_jobs_in_current_run": 14,
+      "new_jobs": 0,
+      "updated_jobs": 2,
+      "strong_matches": 1,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 1,
+      "report_jobs": 42,
+      "jobs_by_source": {
+        "arbeitnow": 2400,
+        "remotive": 16,
+        "linkedin_posts": 0,
+        "greenhouse": 5809,
+        "ashby": 261,
+        "lever": 1022,
+        "personio": 142,
+        "recruitee": 5
+      },
+      "employer_mode": "daily",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 22.5,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2400,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 16,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "partial",
+          "ok": true,
+          "jobs": 5809,
+          "requests": 70,
+          "errors": [
+            {
+              "source": "greenhouse",
+              "company": "ClickHouse",
+              "http_status": 404,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs?content=true: HTTP Error 404: Not Found",
+              "message": "Greenhouse | ClickHouse | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs?content=true: HTTP Error 404: Not Found"
+            },
+            {
+              "source": "greenhouse",
+              "company": "Amplitude",
+              "http_status": 404,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/amplitude/jobs?content=true: HTTP Error 404: Not Found",
+              "message": "Greenhouse | Amplitude | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/amplitude/jobs?content=true: HTTP Error 404: Not Found"
+            },
+            {
+              "source": "greenhouse",
+              "company": "xAI",
+              "http_status": 404,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true: HTTP Error 404: Not Found",
+              "message": "Greenhouse | xAI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true: HTTP Error 404: Not Found"
+            }
+          ],
+          "error": "Greenhouse | ClickHouse | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs?content=true: HTTP Error 404: Not Found",
+          "companies_checked": 70,
+          "companies_successful": 67,
+          "companies_failed": 3
+        },
+        "ashby": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 261,
+          "requests": 9,
+          "errors": [],
+          "error": "",
+          "companies_checked": 9,
+          "companies_successful": 9,
+          "companies_failed": 0
+        },
+        "lever": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 1022,
+          "requests": 4,
+          "errors": [],
+          "error": "",
+          "companies_checked": 4,
+          "companies_successful": 4,
+          "companies_failed": 0
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 142,
+          "requests": 3,
+          "errors": [],
+          "error": "",
+          "companies_checked": 3,
+          "companies_successful": 3,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 5,
+          "requests": 1,
+          "errors": [],
+          "error": "",
+          "companies_checked": 1,
+          "companies_successful": 1,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -19725,6 +19863,22 @@
     },
     {
       "at": "2026-11-30T19:37:26Z",
+      "job_key": "5905ac43fe0eb9144bfd",
+      "event": "UPDATED",
+      "company": "Prior Labs",
+      "title": "Security Engineer",
+      "score": 69
+    },
+    {
+      "at": "2026-12-02T03:19:59Z",
+      "job_key": "240800e330239220c3d1",
+      "event": "UPDATED",
+      "company": "Mozilla",
+      "title": "Senior Security Engineer - SecOps",
+      "score": 59
+    },
+    {
+      "at": "2026-12-02T03:19:59Z",
       "job_key": "5905ac43fe0eb9144bfd",
       "event": "UPDATED",
       "company": "Prior Labs",

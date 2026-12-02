@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:37:26Z",
+  "generated_at": "2026-12-02T03:19:59Z",
   "purpose": "Single-file private handoff for final human/ChatGPT vacancy analysis.",
   "privacy": "Contains sanitized professional evidence only; no CV, email, phone, photo, address or identity documents.",
   "candidate_profile": {
@@ -171,42 +171,42 @@
     "honesty_note": "Match means clearly evidenced professional capability. Partial means transferable experience, familiarity or limited project exposure. Missing means the supplied CV/profile does not support the claim."
   },
   "radar_summary": {
-    "generated_at": "2026-11-30T19:37:26Z",
+    "generated_at": "2026-12-02T03:19:59Z",
     "scoring_version": 2.2,
-    "jobs_collected": 9274,
-    "security_title_candidates": 325,
-    "prefiltered_non_security_jobs": 8949,
-    "unique_jobs_after_deduplication": 214,
-    "duplicates_removed": 111,
-    "jobs_rejected_or_below_threshold": 9150,
-    "relevant_jobs_in_current_run": 13,
-    "new_jobs": 1,
+    "jobs_collected": 9655,
+    "security_title_candidates": 323,
+    "prefiltered_non_security_jobs": 9332,
+    "unique_jobs_after_deduplication": 242,
+    "duplicates_removed": 81,
+    "jobs_rejected_or_below_threshold": 9560,
+    "relevant_jobs_in_current_run": 14,
+    "new_jobs": 0,
     "updated_jobs": 2,
     "strong_matches": 1,
     "sources_checked": 8,
     "sources_failed": 0,
-    "sources_partial": 0,
+    "sources_partial": 1,
     "report_jobs": 42,
     "jobs_by_source": {
-      "arbeitnow": 2350,
-      "remotive": 15,
+      "arbeitnow": 2400,
+      "remotive": 16,
       "linkedin_posts": 0,
-      "greenhouse": 6231,
-      "ashby": 435,
-      "lever": 97,
-      "personio": 146,
-      "recruitee": 0
+      "greenhouse": 5809,
+      "ashby": 261,
+      "lever": 1022,
+      "personio": 142,
+      "recruitee": 5
     },
     "employer_mode": "daily",
     "quality_review_schema_version": 1,
     "stored_jobs_excluded_by_current_policy": 360,
-    "workflow_duration_seconds": 22.6
+    "workflow_duration_seconds": 22.5
   },
   "source_status": {
     "arbeitnow": {
       "status": "ok",
       "ok": true,
-      "jobs": 2350,
+      "jobs": 2400,
       "requests": 8,
       "errors": [],
       "error": ""
@@ -214,7 +214,7 @@
     "remotive": {
       "status": "ok",
       "ok": true,
-      "jobs": 15,
+      "jobs": 16,
       "requests": 1,
       "errors": [],
       "error": ""
@@ -228,42 +228,67 @@
       "error": ""
     },
     "greenhouse": {
-      "status": "ok",
+      "status": "partial",
       "ok": true,
-      "jobs": 6231,
-      "requests": 48,
-      "errors": [],
-      "error": "",
-      "companies_checked": 48,
-      "companies_successful": 48,
-      "companies_failed": 0
+      "jobs": 5809,
+      "requests": 70,
+      "errors": [
+        {
+          "source": "greenhouse",
+          "company": "ClickHouse",
+          "http_status": 404,
+          "exception_type": "RuntimeError",
+          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs?content=true: HTTP Error 404: Not Found",
+          "message": "Greenhouse | ClickHouse | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs?content=true: HTTP Error 404: Not Found"
+        },
+        {
+          "source": "greenhouse",
+          "company": "Amplitude",
+          "http_status": 404,
+          "exception_type": "RuntimeError",
+          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/amplitude/jobs?content=true: HTTP Error 404: Not Found",
+          "message": "Greenhouse | Amplitude | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/amplitude/jobs?content=true: HTTP Error 404: Not Found"
+        },
+        {
+          "source": "greenhouse",
+          "company": "xAI",
+          "http_status": 404,
+          "exception_type": "RuntimeError",
+          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true: HTTP Error 404: Not Found",
+          "message": "Greenhouse | xAI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true: HTTP Error 404: Not Found"
+        }
+      ],
+      "error": "Greenhouse | ClickHouse | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs?content=true: HTTP Error 404: Not Found",
+      "companies_checked": 70,
+      "companies_successful": 67,
+      "companies_failed": 3
     },
     "ashby": {
       "status": "ok",
       "ok": true,
-      "jobs": 435,
-      "requests": 10,
+      "jobs": 261,
+      "requests": 9,
       "errors": [],
       "error": "",
-      "companies_checked": 10,
-      "companies_successful": 10,
+      "companies_checked": 9,
+      "companies_successful": 9,
       "companies_failed": 0
     },
     "lever": {
       "status": "ok",
       "ok": true,
-      "jobs": 97,
-      "requests": 2,
+      "jobs": 1022,
+      "requests": 4,
       "errors": [],
       "error": "",
-      "companies_checked": 2,
-      "companies_successful": 2,
+      "companies_checked": 4,
+      "companies_successful": 4,
       "companies_failed": 0
     },
     "personio": {
       "status": "ok",
       "ok": true,
-      "jobs": 146,
+      "jobs": 142,
       "requests": 3,
       "errors": [],
       "error": "",
@@ -272,330 +297,20 @@
       "companies_failed": 0
     },
     "recruitee": {
-      "status": "idle",
+      "status": "ok",
       "ok": true,
-      "jobs": 0,
-      "requests": 0,
+      "jobs": 5,
+      "requests": 1,
       "errors": [],
       "error": "",
-      "companies_checked": 0,
-      "companies_successful": 0,
+      "companies_checked": 1,
+      "companies_successful": 1,
       "companies_failed": 0
     }
   },
   "jobs": [
     {
       "report_number": 1,
-      "job_key": "7b0d6c3d4e6e28bcffe8",
-      "status": "NEW",
-      "application_status": "NEW",
-      "score": 69,
-      "raw_score": 81,
-      "score_cap": 69,
-      "score_cap_reasons": [
-        "One explicitly mandatory skill is not evidenced"
-      ],
-      "score_label": "REVIEW",
-      "title": "DevSecOps Engineer",
-      "company": "Würth Cloud Services GmbH",
-      "location": "Berlin, Germany",
-      "location_analysis": {
-        "category": "eligible_berlin",
-        "eligible": true,
-        "score": 15,
-        "reason": "Berlin remote role",
-        "verification_required": false,
-        "score_cap": null,
-        "scope": "Berlin",
-        "work_model": "Remote"
-      },
-      "location_scope": "Berlin",
-      "working_model": "Remote",
-      "role_family": {
-        "id": "cloud_devsecops",
-        "label": "Cloud Security / DevSecOps",
-        "priority": 2,
-        "confidence": "high",
-        "evidence": [
-          "devsecops",
-          "cloud security",
-          "devsecops"
-        ]
-      },
-      "seniority": {
-        "level": "mid_unspecified",
-        "label": "Mid-level or unspecified",
-        "evidence": "No explicit seniority marker in title"
-      },
-      "url": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-466842",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-466842",
-      "canonical_url": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-466842",
-      "source": "Arbeitnow",
-      "sources": [
-        "Arbeitnow"
-      ],
-      "ats": "",
-      "priority_employer": false,
-      "lead_type": "",
-      "post_author": "",
-      "feed_name": "",
-      "published_at": "2026-11-30T09:00:48Z",
-      "posting_age_days": 0,
-      "posting_age_analysis": {
-        "known": true,
-        "age_days": 0,
-        "category": "new",
-        "label": "NEW - APPLY QUICKLY"
-      },
-      "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-11-30T19:37:26Z",
-      "experience_required": "3+ years",
-      "german_requirement": "No German requirement detected",
-      "skill_matches": {
-        "match": [
-          "python",
-          "threat modeling",
-          "vulnerability management"
-        ],
-        "partial": [
-          "aws",
-          "ci/cd",
-          "cloud security",
-          "devsecops",
-          "network security"
-        ],
-        "missing": [
-          "infrastructure as code",
-          "secrets management",
-          "software composition analysis"
-        ],
-        "nice_to_have": [
-          "docker (partial)",
-          "git (partial)",
-          "github actions (partial)",
-          "incident response (partial)",
-          "kubernetes (missing)"
-        ]
-      },
-      "mandatory_gaps": [
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Solid experience with AWS and cloud security fundamentals"
-        },
-        {
-          "skill": "cloud security",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Solid experience with AWS and cloud security fundamentals"
-        },
-        {
-          "skill": "devsecops",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "You should have solid experience in DevSecOps, security engineering or cloud engineering, a strong understanding of secure software delivery and the ability to implement improvements directly in code, infrastructure and pipelines."
-        },
-        {
-          "skill": "software composition analysis",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Familiarity with software composition analysis, SBOMs, and automated security scanning."
-        }
-      ],
-      "potential_gaps": [
-        {
-          "skill": "secrets management",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "An understanding of authentication and authorization, least-privilege access, secrets management, and network security fundamentals."
-        }
-      ],
-      "optional_gaps": [
-        {
-          "skill": "ci/cd",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "Experience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM."
-        },
-        {
-          "skill": "docker",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "Experience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM."
-        },
-        {
-          "skill": "git",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "Experience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM."
-        },
-        {
-          "skill": "github actions",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "Experience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM."
-        },
-        {
-          "skill": "incident response",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "Experience with Kubernetes/OpenShift, threat modeling, incident response, or SBOM formats such as CycloneDX and SPDX is a plus."
-        },
-        {
-          "skill": "infrastructure as code",
-          "profile_status": "missing",
-          "requirement": "optional",
-          "evidence": "Experience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM."
-        },
-        {
-          "skill": "kubernetes",
-          "profile_status": "missing",
-          "requirement": "optional",
-          "evidence": "Experience with Kubernetes/OpenShift, threat modeling, incident response, or SBOM formats such as CycloneDX and SPDX is a plus."
-        }
-      ],
-      "score_breakdown": {
-        "role_alignment": 16,
-        "skills": 15,
-        "experience": 12,
-        "location": 15,
-        "language": 10,
-        "seniority": 10,
-        "education": 3
-      },
-      "match_reasons": [
-        "Role family: Cloud Security / DevSecOps.",
-        "Berlin remote role.",
-        "Evidenced matches include python, threat modeling, vulnerability management.",
-        "The detected experience requirement is within or close to the 2+ year profile."
-      ],
-      "warnings": [
-        "Requests 3+ years versus approximately 2.1 years in the profile.",
-        "Mandatory gaps: aws, cloud security, devsecops, software composition analysis",
-        "Potential gaps: secrets management",
-        "Optional gaps: ci/cd, docker, git, github actions, incident response, infrastructure as code",
-        "Exposure only; do not claim deep expertise: aws, ci/cd, cloud security, devsecops, network security",
-        "One explicitly mandatory skill is not evidenced"
-      ],
-      "recommendation": "REVIEW - material seniority, language, or skill risk",
-      "description_excerpt": "What we are looking for You should have solid experience in DevSecOps, security engineering or cloud engineering, a strong understanding of secure software delivery and the ability to implement improvements directly in code, infrastructure and pipelines. We are looking for someone who proactively investigates emerging threats, takes ownership of our DevSecOps tooling and works closely with engineering teams to resolve vulnerabilities and strengthen security across development and operations. If you match most of these requirements rather than every single one, we still encourage you to apply. Your Responsibilities: Proactively monitor emerging vulnerabilities, CVEs, and vendor advisories, assess their relevance to our applications and infrastructure, and initiate appropriate action. Drive vulnerability remediation from investigation to verified deployment, prioritizing critical exposure and coordinating fixes with the responsible engineering teams. Implement patches, dependency upgrades, infrastructure changes, and temporary mitigations directly alongside our developers. Own and evolve our DevSecOps toolchain, including tool evaluation, implementation, integration, operation, main…",
-      "full_description": "What we are looking for\n\nYou should have solid experience in DevSecOps, security engineering or cloud engineering, a strong understanding of secure software delivery and the ability to implement improvements directly in code, infrastructure and pipelines.\n\nWe are looking for someone who proactively investigates emerging threats, takes ownership of our DevSecOps tooling and works closely with engineering teams to resolve vulnerabilities and strengthen security across development and operations. If you match most of these requirements rather than every single one, we still encourage you to apply.\n\nYour Responsibilities:\n\nProactively monitor emerging vulnerabilities, CVEs, and vendor advisories, assess their relevance to our applications and infrastructure, and initiate appropriate action.\n\nDrive vulnerability remediation from investigation to verified deployment, prioritizing critical exposure and coordinating fixes with the responsible engineering teams.\n\nImplement patches, dependency upgrades, infrastructure changes, and temporary mitigations directly alongside our developers.\n\nOwn and evolve our DevSecOps toolchain, including tool evaluation, implementation, integration, operation, maintenance, and upgrades. Manage configurations, access, documentation, and licensing together with relevant stakeholders.\n\nEstablish centralized Software Bill of Materials (SBOM) management and continuous vulnerability analysis, connecting findings to deployed software versions, affected services, and responsible teams.\n\nIntegrate and maintain automated code, dependency, container, infrastructure, and secrets scanning within repositories, CI/CD pipelines, and container registries.\n\nImprove security tooling coverage and reliability, resolve scanning failures, reduce false positives, and automate actionable alerts and remediation workflows.\n\nDevelop and improve CI/CD pipelines and deployment practices, ensuring that security controls support reliable and efficient software delivery.\n\nStrengthen our cloud environments through infrastructure as code, including identity and access management, secrets handling, network controls, and security logging.\n\nCollaborate on architecture reviews, threat modeling, and secure coding practices, helping teams prevent recurring vulnerabilities.\n\nSupport operational security monitoring and incident investigations, contribute to containment and recovery, and turn findings into practical improvements.\n\nTrack outstanding risks and remediation progress, communicate findings clearly, and escalate blockers promptly.\n\nUse automation and AI-assisted engineering tools to accelerate investigations, improve implementation quality, and reduce repetitive work.\n\nYour Profile / Required Skills:\n\n3+ years of relevant experience in DevSecOps, security engineering, DevOps, or software/platform engineering, including practical responsibility for security.\n\nA proactive, structured working style with strong ownership: you identify issues independently and follow through until improvements are implemented and verified.\n\nPractical experience investigating and remediating vulnerabilities in application dependencies, containers, runtimes, or cloud infrastructure.\n\nExperience implementing and operating security tooling, including configuration, integrations, troubleshooting, and ongoing maintenance.\n\nAn understanding of vulnerability management and the ability to prioritize findings based on exposure, exploitability, and business impact.\n\nSolid experience with AWS and cloud security fundamentals; familiarity with serverless services such as Lambda and API Gateway is advantageous.\n\nProficiency in Python or another programming language, with the ability to write maintainable automation and contribute code changes.\n\nExperience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM.\n\nFamiliarity with software composition analysis, SBOMs, and automated security scanning.\n\nAn understanding of authentication and authorization, least-privilege access, secrets management, and network security fundamentals.\n\nStrong collaboration and communication skills, including the ability to explain security findings and coordinate remediation across teams.\n\nExperience with Kubernetes/OpenShift, threat modeling, incident response, or SBOM formats such as CycloneDX and SPDX is a plus.\n\nPractical experience with AI-assisted development tools and agentic workflows for automation, debugging, testing, or remediation is advantageous.\n\nApply with your resume to help us secure the digital tools that support craftsmen worldwide.\n\nFind Jobs in Germany on Arbeitnow",
-      "skill_requirements": [
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Solid experience with AWS and cloud security fundamentals"
-        },
-        {
-          "skill": "cloud security",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Solid experience with AWS and cloud security fundamentals"
-        },
-        {
-          "skill": "devsecops",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "You should have solid experience in DevSecOps, security engineering or cloud engineering, a strong understanding of secure software delivery and the ability to implement improvements directly in code, infrastructure and pipelines."
-        },
-        {
-          "skill": "python",
-          "profile_status": "match",
-          "requirement": "mandatory",
-          "evidence": "Proficiency in Python or another programming language, with the ability to write maintainable automation and contribute code changes."
-        },
-        {
-          "skill": "software composition analysis",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Familiarity with software composition analysis, SBOMs, and automated security scanning."
-        },
-        {
-          "skill": "network security",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "An understanding of authentication and authorization, least-privilege access, secrets management, and network security fundamentals."
-        },
-        {
-          "skill": "secrets management",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "An understanding of authentication and authorization, least-privilege access, secrets management, and network security fundamentals."
-        },
-        {
-          "skill": "vulnerability management",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "An understanding of vulnerability management and the ability to prioritize findings based on exposure, exploitability, and business impact."
-        },
-        {
-          "skill": "ci/cd",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "Experience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM."
-        },
-        {
-          "skill": "docker",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "Experience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM."
-        },
-        {
-          "skill": "git",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "Experience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM."
-        },
-        {
-          "skill": "github actions",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "Experience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM."
-        },
-        {
-          "skill": "incident response",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "Experience with Kubernetes/OpenShift, threat modeling, incident response, or SBOM formats such as CycloneDX and SPDX is a plus."
-        },
-        {
-          "skill": "infrastructure as code",
-          "profile_status": "missing",
-          "requirement": "optional",
-          "evidence": "Experience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM."
-        },
-        {
-          "skill": "kubernetes",
-          "profile_status": "missing",
-          "requirement": "optional",
-          "evidence": "Experience with Kubernetes/OpenShift, threat modeling, incident response, or SBOM formats such as CycloneDX and SPDX is a plus."
-        },
-        {
-          "skill": "threat modeling",
-          "profile_status": "match",
-          "requirement": "optional",
-          "evidence": "Experience with Kubernetes/OpenShift, threat modeling, incident response, or SBOM formats such as CycloneDX and SPDX is a plus."
-        }
-      ],
-      "german_analysis": {
-        "category": "none",
-        "level": "none",
-        "mandatory": false,
-        "label": "No German requirement detected",
-        "evidence": ""
-      },
-      "experience_analysis": {
-        "min_years": 3,
-        "max_years": null,
-        "optional": false,
-        "display": "3+ years",
-        "evidence": "3+ years of relevant experience in DevSecOps, security engineering, DevOps, or software/platform engineering, including practical responsibility for security."
-      }
-    },
-    {
-      "report_number": 2,
       "job_key": "5905ac43fe0eb9144bfd",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -649,10 +364,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-11-30T00:40:13Z",
-      "posting_age_days": 0,
+      "posting_age_days": 2,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 0,
+        "age_days": 2,
         "category": "new",
         "label": "NEW - APPLY QUICKLY"
       },
@@ -729,7 +444,7 @@
       ],
       "recommendation": "REVIEW - material seniority, language, or skill risk",
       "description_excerpt": "Who we are Foundation models transformed text and images. Structured data - the largest and most consequential data format in the world - stayed untouched, until now. What LLMs did for language, we're doing for tables. We pioneered tabular foundation models: TabPFN v2 was a Nature cover story, has passed 3.5M+ downloads and 7,500+ GitHub stars, and runs in production from detecting lung disease with Oxford Cancer Analytics to preventing train failures with Hitachi. The hardest problems - millions of rows, real-time inference, entirely new modalities - are still open, and no one else is working on them at this level. We're a small, highly selective team of 40+ with backgrounds from Google, DeepMind, Meta, Apple, Amazon, Jane Street, and CERN, led by Frank Hutter, Noah Hollmann, and Sauraj Gambhir, and advised by Bernhard Schölkopf and Turing Award winner Yann LeCun. In July 2026, less than 18 months after our €9M pre-seed, we joined SAP as an independent frontier AI lab - same team, mission, and open-weights models, now backed by more than €1 billion over four years. The role We're hiring our first dedicated Security Engineer to protect our technology and our customers' data. You'l…",
-      "full_description": "Who we are\n\nFoundation models transformed text and images. Structured data - the largest and most consequential data format in the world - stayed untouched, until now. What LLMs did for language, we're doing for tables.\n\nWe pioneered tabular foundation models: TabPFN v2 was a Nature cover story, has passed 3.5M+ downloads and 7,500+ GitHub stars, and runs in production from detecting lung disease with Oxford Cancer Analytics to preventing train failures with Hitachi. The hardest problems - millions of rows, real-time inference, entirely new modalities - are still open, and no one else is working on them at this level.\n\nWe're a small, highly selective team of 40+ with backgrounds from Google, DeepMind, Meta, Apple, Amazon, Jane Street, and CERN, led by Frank Hutter, Noah Hollmann, and Sauraj Gambhir, and advised by Bernhard Schölkopf and Turing Award winner Yann LeCun.\n\nIn July 2026, less than 18 months after our €9M pre-seed, we joined SAP as an independent frontier AI lab - same team, mission, and open-weights models, now backed by more than €1 billion over four years.\n\nThe role\n\nWe're hiring our first dedicated Security Engineer to protect our technology and our customers' data. You'll work across the systems behind TabPFN, from cloud infrastructure and software to enterprise deployments.\n\nYou'll work with engineers to understand risks, design secure systems and build the tools to protect them. The role spans cloud and product security, incident response, and technical work with customers and auditors.\n\nWe're looking for a strong infrastructure engineer who wants to focus on security. Your experience could come from platform engineering, SRE, backend development or a security role.\n\nWhat you'll do\n\n- Review system designs and code, identify security risks, and help engineers address them throughout development.\n\n- Build security controls and automation for our cloud infrastructure, software and deployment pipelines.\n\n- Improve identity and access management for people and services, including permissions, secrets and access changes.\n\n- Assess vulnerabilities, coordinate penetration tests and work with engineering teams to prioritise and deliver fixes.\n\n- Develop detection and recovery capabilities, investigate incidents and lead the technical response with engineering teams.\n\n- Support customer security reviews and the technical controls for SOC 2 and ISO 27001. Our Operations team coordinates the audit programme.\n\nWhat we're looking for\n\n- Hands-on experience building and running cloud infrastructure, including GCP or AWS, IAM, CI/CD and containers.\n\n- Experience writing and maintaining infrastructure as code and automation in a team.\n\n- An interest in security that you've put into practice through work, personal projects, CTFs or relevant training.\n\n- Sound judgment about which risks need attention first, and an interest in the breadth of the role, including audits and customer conversations.\n\n- The ability to explain a risk clearly and work with other engineers to address it.\n\n- Practical use of AI tools to improve engineering workflows.\n\n- Based in Berlin or Freiburg, or willing to relocate. We consider remote work within the EU by exception.\n\nWhat sets you apart\n\n- Experience in cloud or application security, penetration testing, or acting as your team's security contact.\n\n- Work on container and software supply-chain security.\n\n- Experience supporting SOC 2 or ISO 27001 audits, or taking responsibility for security at a smaller company.\n\nLife at Prior Labs\n\nYou'll work alongside researchers and builders who hold themselves to a very high bar - in the quality of their work and in how they work with each other. We move fast and still take the time to do things right.\n\nOur teams are based in Berlin, Freiburg, and New York - when you're working on something as hard as TabPFN, being in the same room matters. But great people come from everywhere, and in exceptional cases we're open to remote, which usually means frequent travel to one of our offices. Wherever you're based, the whole company comes together regularly for offsites to build and celebrate together.\n\nOur Commitments\n\nThe best products and teams are built by people with a wide range of perspectives and backgrounds. We welcome applications from all identities and walks of life - especially if you've ever felt discouraged by \"not checking every box\" - and provide equal opportunities regardless of gender, sexual orientation, origin, disability, or any other trait that makes you who you are.\n\nWe care about how your data is handled - see our Recruiting Data Privacy page\n\nCompensation: €100K – €210K • €20K – €280K Equity • Multiple Ranges\n\nEurope | Berlin, Freiburg • €100K – €210K • €20K – €280K Equity\n\nUS | NY • $170K – $355K • $25K – $315K Equity\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "full_description": "Who we are\n\nFoundation models transformed text and images. Structured data - the largest and most consequential data format in the world - stayed untouched, until now. What LLMs did for language, we're doing for tables.\n\nWe pioneered tabular foundation models: TabPFN v2 was a Nature cover story, has passed 3.5M+ downloads and 7,500+ GitHub stars, and runs in production from detecting lung disease with Oxford Cancer Analytics to preventing train failures with Hitachi. The hardest problems - millions of rows, real-time inference, entirely new modalities - are still open, and no one else is working on them at this level.\n\nWe're a small, highly selective team of 40+ with backgrounds from Google, DeepMind, Meta, Apple, Amazon, Jane Street, and CERN, led by Frank Hutter, Noah Hollmann, and Sauraj Gambhir, and advised by Bernhard Schölkopf and Turing Award winner Yann LeCun.\n\nIn July 2026, less than 18 months after our €9M pre-seed, we joined SAP as an independent frontier AI lab - same team, mission, and open-weights models, now backed by more than €1 billion over four years.\n\nThe role\n\nWe're hiring our first dedicated Security Engineer to protect our technology and our customers' data. You'll work across the systems behind TabPFN, from cloud infrastructure and software to enterprise deployments.\n\nYou'll work with engineers to understand risks, design secure systems and build the tools to protect them. The role spans cloud and product security, incident response, and technical work with customers and auditors.\n\nWe're looking for a strong infrastructure engineer who wants to focus on security. Your experience could come from platform engineering, SRE, backend development or a security role.\n\nWhat you'll do\n\n- Review system designs and code, identify security risks, and help engineers address them throughout development.\n\n- Build security controls and automation for our cloud infrastructure, software and deployment pipelines.\n\n- Improve identity and access management for people and services, including permissions, secrets and access changes.\n\n- Assess vulnerabilities, coordinate penetration tests and work with engineering teams to prioritise and deliver fixes.\n\n- Develop detection and recovery capabilities, investigate incidents and lead the technical response with engineering teams.\n\n- Support customer security reviews and the technical controls for SOC 2 and ISO 27001. Our Operations team coordinates the audit programme.\n\nWhat we're looking for\n\n- Hands-on experience building and running cloud infrastructure, including GCP or AWS, IAM, CI/CD and containers.\n\n- Experience writing and maintaining infrastructure as code and automation in a team.\n\n- An interest in security that you've put into practice through work, personal projects, CTFs or relevant training.\n\n- Sound judgment about which risks need attention first, and an interest in the breadth of the role, including audits and customer conversations.\n\n- The ability to explain a risk clearly and work with other engineers to address it.\n\n- Practical use of AI tools to improve engineering workflows.\n\n- Based in Berlin or Freiburg, or willing to relocate. We consider remote work within the EU by exception.\n\nWhat sets you apart\n\n- Experience in cloud or application security, penetration testing, or acting as your team's security contact.\n\n- Work on container and software supply-chain security.\n\n- Experience supporting SOC 2 or ISO 27001 audits, or taking responsibility for security at a smaller company.\n\nLife at Prior Labs\n\nYou'll work alongside researchers and builders who hold themselves to a very high bar - in the quality of their work and in how they work with each other. We move fast and still take the time to do things right.\n\nOur teams are based in Berlin, Freiburg, and New York - when you're working on something as hard as TabPFN, being in the same room matters. But great people come from everywhere, and in exceptional cases we're open to remote, which usually means frequent travel to one of our offices. Wherever you're based, the whole company comes together regularly for offsites to build and celebrate together.\n\nOur Commitments\n\nThe best products and teams are built by people with a wide range of perspectives and backgrounds. We welcome applications from all identities and walks of life - especially if you've ever felt discouraged by \"not checking every box\" - and provide equal opportunities regardless of gender, sexual orientation, origin, disability, or any other trait that makes you who you are.\n\nWe care about how your data is handled - see our Recruiting Data Privacy page\n\nCompensation: €100K – €210K • €20K – €280K Equity • Multiple Ranges\n\nEurope | Berlin, Freiburg • €100K – €210K • €20K – €280K Equity\n\nUS | NY • $170K – $355K • $25K – $315K Equity\n\nFind Jobs in Germany on Arbeitnow",
       "skill_requirements": [
         {
           "skill": "application security",
@@ -796,7 +511,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 3,
+      "report_number": 2,
       "job_key": "2bdb63fd55a8fd190ab4",
       "status": "NEW",
       "application_status": "NEW",
@@ -1004,7 +719,7 @@
       }
     },
     {
-      "report_number": 4,
+      "report_number": 3,
       "job_key": "97e10fb205544ff97e76",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1162,7 +877,7 @@
       }
     },
     {
-      "report_number": 5,
+      "report_number": 4,
       "job_key": "d109d27448fdf0dc0ee1",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1433,7 +1148,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 6,
+      "report_number": 5,
       "job_key": "855f35dfe9f06890eb91",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1610,7 +1325,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 7,
+      "report_number": 6,
       "job_key": "1b23d725f32d2f811703",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1785,7 +1500,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 8,
+      "report_number": 7,
       "job_key": "61bd50c351f4dfeeaeac",
       "status": "NEW",
       "application_status": "NEW",
@@ -2057,7 +1772,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 9,
+      "report_number": 8,
       "job_key": "087704670964d9ee0b7d",
       "status": "NEW",
       "application_status": "NEW",
@@ -2329,90 +2044,84 @@
       "experience_analysis": null
     },
     {
-      "report_number": 10,
-      "job_key": "2e0bc4a58933748effd2",
+      "report_number": 9,
+      "job_key": "240800e330239220c3d1",
       "status": "UPDATED",
       "application_status": "NEW",
       "score": 59,
-      "raw_score": 77,
+      "raw_score": 62,
       "score_cap": 59,
       "score_cap_reasons": [
-        "Multiple explicitly mandatory skills are not evidenced"
+        "Mandatory experience requirement is 5+ years"
       ],
       "score_label": "STRETCH",
-      "title": "IT Security Engineer (all genders)",
-      "company": "getolo GmbH",
-      "location": "Berlin, Germany",
+      "title": "Senior Security Engineer - SecOps",
+      "company": "Mozilla",
+      "location": "Remote Germany",
       "location_analysis": {
-        "category": "eligible_berlin",
+        "category": "eligible_germany_remote",
         "eligible": true,
         "score": 15,
-        "reason": "Berlin hybrid role",
+        "reason": "Remote work from Germany is explicitly available",
         "verification_required": false,
         "score_cap": null,
-        "scope": "Berlin",
-        "work_model": "Hybrid"
+        "scope": "Germany remote",
+        "work_model": "Remote"
       },
-      "location_scope": "Berlin",
-      "working_model": "Hybrid",
+      "location_scope": "Germany remote",
+      "working_model": "Remote",
       "role_family": {
         "id": "security_engineering",
         "label": "Security Engineering",
         "priority": 2,
         "confidence": "high",
         "evidence": [
-          "security engineer",
-          "vulnerability",
-          "security architecture"
+          "security engineer"
         ]
       },
       "seniority": {
-        "level": "mid_unspecified",
-        "label": "Mid-level or unspecified",
-        "evidence": "No explicit seniority marker in title"
+        "level": "senior",
+        "label": "Senior",
+        "evidence": "senior"
       },
-      "url": "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/it-security-engineer-all-genders-berlin-115876",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/it-security-engineer-all-genders-berlin-115876",
-      "canonical_url": "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/it-security-engineer-all-genders-berlin-115876",
-      "source": "Arbeitnow",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8191473",
+      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8191473",
+      "canonical_url": "https://job-boards.greenhouse.io/mozilla/jobs/8191473",
+      "source": "Greenhouse",
       "sources": [
-        "Arbeitnow"
+        "Arbeitnow",
+        "Greenhouse"
       ],
-      "ats": "",
-      "priority_employer": false,
+      "ats": "greenhouse",
+      "priority_employer": true,
       "lead_type": "",
       "post_author": "",
       "feed_name": "",
-      "published_at": "2026-11-30T17:30:59Z",
-      "posting_age_days": 0,
+      "published_at": "2026-11-02T18:44:15Z",
+      "posting_age_days": 29,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 0,
-        "category": "new",
-        "label": "NEW - APPLY QUICKLY"
+        "age_days": 29,
+        "category": "current",
+        "label": "OPEN FOR REVIEW"
       },
-      "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-10-23T10:23:39Z",
-      "experience_required": null,
+      "urgency": "OPEN FOR REVIEW",
+      "first_seen": "2026-09-30T11:17:18Z",
+      "experience_required": "5+ years",
       "german_requirement": "No German requirement detected",
       "skill_matches": {
-        "match": [
-          "penetration testing",
-          "python",
-          "vulnerability assessment",
-          "vulnerability management"
-        ],
+        "match": [],
         "partial": [
           "aws",
           "incident response",
-          "nist",
-          "siem"
+          "product security",
+          "siem",
+          "software development",
+          "splunk"
         ],
         "missing": [
-          "detection engineering",
+          "azure",
           "edr",
-          "iso 27001",
-          "powershell",
           "rust"
         ],
         "nice_to_have": []
@@ -2422,143 +2131,115 @@
           "skill": "edr",
           "profile_status": "missing",
           "requirement": "mandatory",
-          "evidence": "Solid experience with EDR and MDM-managed endpoint fleets (macOS and Windows)"
+          "evidence": "Hands-on experience with leading EDR tools and demonstrated ability to leverage endpoint telemetry to find root cause."
         },
         {
-          "skill": "iso 27001",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Working knowledge of ISO 27001 or comparable frameworks (Grundschutz, NIST CSF, CIS Controls, DORA) and how controls map to daily operations"
-        },
-        {
-          "skill": "nist",
+          "skill": "software development",
           "profile_status": "partial",
           "requirement": "mandatory",
-          "evidence": "Working knowledge of ISO 27001 or comparable frameworks (Grundschutz, NIST CSF, CIS Controls, DORA) and how controls map to daily operations"
+          "evidence": "Real-world experience in software development and/or engineering operations for consumer products and services"
         }
       ],
       "potential_gaps": [
         {
-          "skill": "detection engineering",
+          "skill": "azure",
           "profile_status": "missing",
           "requirement": "mentioned",
-          "evidence": "Run and continuously improve our SIEM: log source onboarding, detection rules, tuning, alert quality"
-        },
-        {
-          "skill": "powershell",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Scripting for automation (Python, PowerShell, Unix shell)"
+          "evidence": "Google Cloud Platform, Amazon Web Services, Heroku, Microsoft Azure, etc.)."
         },
         {
           "skill": "rust",
           "profile_status": "missing",
           "requirement": "mentioned",
-          "evidence": "#caring: We treat each other with respect, build trust, and create an environment where everyone can thrive"
+          "evidence": "You’ll be someone Mozillians across the company depend on and trust to respond quickly and effectively in a crunch, with the outstanding communication and collaboration skills needed to work in partnership with diverse stakeholders."
         }
       ],
-      "optional_gaps": [],
+      "optional_gaps": [
+        {
+          "skill": "splunk",
+          "profile_status": "partial",
+          "requirement": "optional",
+          "evidence": "Splunk proficiency is preferred."
+        }
+      ],
       "score_breakdown": {
         "role_alignment": 16,
-        "skills": 13,
-        "experience": 10,
+        "skills": 10,
+        "experience": 4,
         "location": 15,
         "language": 10,
-        "seniority": 10,
+        "seniority": 4,
         "education": 3
       },
       "match_reasons": [
         "Role family: Security Engineering.",
-        "Berlin hybrid role.",
-        "Evidenced matches include penetration testing, python, vulnerability assessment, vulnerability management."
+        "Remote work from Germany is explicitly available."
       ],
       "warnings": [
-        "Mandatory gaps: edr, iso 27001, nist",
-        "Potential gaps: detection engineering, powershell, rust",
-        "Exposure only; do not claim deep expertise: aws, incident response, nist, siem",
-        "Multiple explicitly mandatory skills are not evidenced"
+        "Requests 5+ years versus approximately 2.1 years in the profile.",
+        "Mandatory gaps: edr, software development",
+        "Potential gaps: azure, rust",
+        "Optional gaps: splunk",
+        "Exposure only; do not claim deep expertise: aws, incident response, product security, siem, software development, splunk",
+        "Mandatory experience requirement is 5+ years"
       ],
       "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
-      "description_excerpt": "Support us in designing the insurance experience of the future. As an IT Security Engineer you own IT Security Operations at getolo end to end: running our detection and response capability day to day, keeping endpoints and infrastructure hardened, and driving incidents, vulnerabilities and findings to closure. Security operations is the core of this role. Beyond it, you bring an operator's perspective into how we design systems and into our governance work, to ensure control effectiveness. This is a full-time hybrid role, with 1–2 days per week working from our Berlin office. Requirements Your Mission Security Operations - your primary function Run and continuously improve our SIEM: log source onboarding, detection rules, tuning, alert quality Automate orchestration and response with SOAR Operate endpoint protection across our fleet Triage and manage alerts, driving them to closure or escalation Lead incident management from detection through containment, recovery and post-incident review Detect and remediate configuration drift against hardening baselines; run technical audits Oversee vulnerability management: scanning, prioritisation, and remediation tracking with IT and engine…",
-      "full_description": "Support us in designing the insurance experience of the future. As an IT Security Engineer you own IT Security Operations at getolo end to end: running our detection and response capability day to day, keeping endpoints and infrastructure hardened, and driving incidents, vulnerabilities and findings to closure. Security operations is the core of this role. Beyond it, you bring an operator's perspective into how we design systems and into our governance work, to ensure control effectiveness. \n\nThis is a full-time hybrid role, with 1–2 days per week working from our Berlin office.\n\nRequirements\n\nYour Mission\n\nSecurity Operations - your primary function \n\nRun and continuously improve our SIEM: log source onboarding, detection rules, tuning, alert quality\n\nAutomate orchestration and response with SOAR\n\nOperate endpoint protection across our fleet\n\nTriage and manage alerts, driving them to closure or escalation\n\nLead incident management from detection through containment, recovery and post-incident review\n\nDetect and remediate configuration drift against hardening baselines; run technical audits\n\nOversee vulnerability management: scanning, prioritisation, and remediation tracking with IT and engineering\n\nPlan and coordinate penetration tests (internal and with external providers) and drive remediation\n\nSecurity Architecture - supporting \n\nContribute to security best practices and standards for infrastructure, endpoints, identity and SaaS\n\nBring security design input into new systems and projects early\n\nAct as a security advisor to IT, engineering and the wider business\n\nSecurity GRC - supporting \n\nFeed operational reality into security policies, the risk register and control design\n\nSupport internal and external audits with evidence collection and remediation of findings\n\nContribute to security awareness trainings\n\nSupport third-party and vendor security assessments\n\nDeliver operational input for management reporting on security posture, KPIs and incidents\n\nWhat You Will Need to Succeed\n\n4+ years in security operations, SOC, blue team or a comparable hands-on security role\n\nHands-on SIEM experience: onboarding sources, writing and tuning detections, running investigations\n\nKnowledge of orchestration and response with SOAR\n\nSolid experience with EDR and MDM-managed endpoint fleets (macOS and Windows)\n\nPractical incident response experience and the composure to lead an incident\n\nVulnerability management from scanning through remediation, including pentest coordination\n\nWorking knowledge of ISO 27001 or comparable frameworks (Grundschutz, NIST CSF, CIS Controls, DORA) and how controls map to daily operations\n\nScripting for automation (Python, PowerShell, Unix shell)\n\nClear communicator who can explain risk to non-security stakeholders and write for management\n\nExperience with cloud first tech stacks running on SaaS and PaaS\n\nFluent English\n\nWhat Would Make You Stand Out\n\nCertifications such as GCIH, GCIA, CISSP or Security+\n\nCloud and identity security experience (e.g. Microsoft 365 / Entra ID, AWS or GCP)\n\nDetection engineering or threat hunting background\n\nPrior involvement in audits (ISO 27001, SOC2 or similar)\n\nBenefits\n\nWhy getolo?\n\n🌴 Salary & Vacation\n\nAttractive fixed salary\n\nStart with 28 vacation days, with an increase every two years (capped at 30 days). Holidays on December 24th and 31st.\n\n🧑‍💻 Mobility & Flexibility\n\nChoose between a free Swapfiets bike, or a Berlin/Brandenburg ticket (“VBB - Jobticket”) or BVG “Deutschlandticket” subsidized by us\n\nWork hybrid - from your home office or in our office in Berlin-Mitte\n\nWork abroad in the EU for up to 60 days\n\n🧘 Health\n\nBenefit from free coaching sessions with nilo.health, our mental health tool\n\nTest our products yourself! Choose between dentolo, petolo or vitolo\n\n📚 Development\n\nLearning Budget starting from 750 € per year\n\nRegular (360 degree) feedback\n\n🌍 Berlin Based, International Mindset\n\nWe communicate, collaborate, and celebrate in English to ensure everyone is included\n\nOur diverse team spans from 33 different countries\n\n🧬 Values\n\nOur values are not buzzwords, but actions that are a part of our individual and collective DNA:\n\n#fast: We simplify, move with urgency, and focus on outcomes\n\n#brave: We take bold decisions, challenge the status quo, and act with conviction\n\n#accountable: We deliver end-to-end, reduce dependencies, and own our decisions\n\n#caring: We treat each other with respect, build trust, and create an environment where everyone can thrive\n\n🙌 And much more…\n\nLegendary summer and winter parties\n\nRegular team events\n\nMany discounts on the corporate Benefits Platform\n\nTwo Community Days per calendar year\n\nPet friendly office\n\nSounds like the perfect job for you? We look forward to receiving your application and getting to know you!\n\nAbout getolo\n\nFounded in 2015, getolo GmbH is an innovative and award-winning InsurTech company that offers comprehensive supplementary insurance plans in the areas of dental, pet health and liability, as well as health add-on coverage. Under the brands dentolo, petolo, patolo and vitolo, we serve over 265,000 customers across Germany, France and Spain, providing digital and hassle-free protection that seamlessly integrates into their daily lives.\nWe believe that prevention is always better than cure—which is why we focus on preventive care, customer-centric service, and financial security to protect our customers and their loved ones from unexpected costs. Thanks to the close collaboration of our team of market specialists and insurance experts, we continuously monitor industry developments to offer practical solutions for current challenges.\ngetolo's company culture is built on collaboration, innovation, and agility—always with a strong focus on the needs of our customers. With a team of around 300 employees, getolo is led by Daniel Gadea (CEO) and Laura Wulff (CGO). getolo is a partner of DA Direkt and part of the Zurich Group Germany.\n\ngetolo is an equal opportunity and diversity employer. We strive to create a friendly, safe, and welcoming environment for all our team members, regardless of ethnicity, gender, gender identity and expression, sexual orientation, limitations and talents of any kind, physical appearance, social background, marital status, age, or religion (or lack thereof).\n\nWhen you apply, we focus solely on your experience and motivation. You decide what additional information you want to disclose (photo, marital status, religion, gender, nationality, etc.). We value and treat all applications equally. \n\nContact:\n\ngetolo Recruiting Team \n\nFind Jobs in Germany on Arbeitnow",
+      "description_excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people. The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute open-source software that enables people to enjoy the internet on their terms. About this team and role: Mozilla is looking for an Incident Responder to monitor and mitigate attacks across Mozilla’s products and services. In this position, you will be a part of a flexible team responsible for handling se…",
+      "full_description": "Why Mozilla?\n\nMozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people. \n\nThe Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute open-source software that enables people to enjoy the internet on their terms. \n\nAbout this team and role:\n\nMozilla is looking for an Incident Responder to monitor and mitigate attacks across Mozilla’s products and services. In this position, you will be a part of a flexible team responsible for handling security incidents. As such, you’ll need to have years of practical security experience and knowledge of the state of the art for detecting and responding to attacks. You’ll be someone Mozillians across the company depend on and trust to respond quickly and effectively in a crunch, with the outstanding communication and collaboration skills needed to work in partnership with diverse stakeholders. Most importantly, you will become a critical member of the team responsible for ensuring the integrity of Mozilla’s products and for keeping Mozilla’s users safe, within a company dedicated to building a more secure internet.\n\nWhat you'll do:\n\nIdentify and respond to security incidents on a global scale.\n\nAct as an incident commander to drive incidents through the entire response lifecycle.\n\nDesign and maintain a portfolio of security alerts, automated actions, playbooks and escalation workflows in support of a high-performing 24/7 incident response capability.\n\nConduct threat hunting activities, anticipate future threats, and maintain forward-thinking strategies for tools/technology/processes that combat sophisticated threat actors.\n\nResearch threat intelligence reports, triage and manage resulting workflows.\n\nPartner with key stakeholders and communicate effectively to maintain a continuously improving feedback loop of preparation, identification, analysis, containment, and post mortem activities.\n\nParticipate in on-call rotation.\n\nWhat you'll bring:\n\n5+ years of demonstrated ability managing security incidents at a global scale and/or experience working in Security Operations Centers (SOC), Product Security Incident Response Teams (PSIRT), and Computer Security Incident Response Teams (CSIRT).\n\nExpertise with security information and event management (SIEM) systems (eg. ELK, Google BigQuery, Splunk, etc.). Splunk proficiency is preferred.\n\nExpertise with endpoint detection and investigation. Hands-on experience with leading EDR tools and demonstrated ability to leverage endpoint telemetry to find root cause.\n\nExpertise with security orchestration and automation (SOAR) platforms such as Tines or Splunk SOAR.\n\nSuperb communication and leadership capacity; ability to partner effectively with diverse company stakeholders.\n\nReal-world experience in software development and/or engineering operations for consumer products and services; B.S. in a technology-focused field is helpful.\n\nPractical experience working with cloud technologies (eg. Google Cloud Platform, Amazon Web Services, Heroku, Microsoft Azure, etc.).\n\nCompetencies:\n\nOwnership and Accountability\n\nAutonomy\n\nHigh Level of Integrity\n\nClear Communication\n\nCreative Problem Solver\n\nPassionate about Security\n\nWhat you’ll get:\n\nGenerous performance-based bonus plans to all eligible employees - we share in our success as one team\n\nRich medical, dental, and vision coverage\n\nGenerous retirement contributions with 100% immediate vesting (regardless of whether you contribute)\n\nQuarterly all-company wellness days where everyone takes a pause together\n\nCountry specific holidays plus a day off for your birthday\n\nOne-time home office stipend\n\nAnnual professional development budget\n\nQuarterly well-being stipend\n\nConsiderable paid parental leave\n\nEmployee referral bonus program\n\nOther benefits (life/AD&D, disability, EAP, etc. - varies by country)\n\nAbout Mozilla \n\nMozilla exists to build the Internet as a public resource accessible to all because we believe that open and free is better than closed and controlled. When you work at Mozilla, you give yourself a chance to make a difference in the lives of Web users everywhere. And you give us a chance to make a difference in your life every single day. Join us to work on the Web as the platform and help create more opportunity and innovation for everyone online.\n\nCommitment to diversity, equity, inclusion, and belonging\n\nMozilla understands that valuing diverse creative practices and forms of knowledge are crucial to and enrich the company’s core mission. We encourage applications from everyone, including members of all equity-seeking communities, such as (but certainly not limited to) women, racialized and Indigenous persons, persons with disabilities, persons of all sexual orientations, gender identities, and expressions.\n\nWe will ensure that qualified individuals with disabilities are provided reasonable accommodations to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment, as appropriate. Please contact us at \n\nWe are an equal opportunity employer. We do not discriminate on the basis of race (including hairstyle and texture), religion (including religious grooming and dress practices), gender, gender identity, gender expression, color, national origin, pregnancy, ancestry, domestic partner status, disability, sexual orientation, age, genetic predisposition, medical condition, marital status, citizenship status, military or veteran status, or any other basis covered by applicable laws. Mozilla will not tolerate discrimination or harassment based on any of these characteristics or any other unlawful behavior, conduct, or purpose.\n\nGroup: D\n\n#LI-REMOTE\n\nReq ID: R3224\n\nHiring Ranges:\n\nRemote Netherlands\n\n€66.000—€88.000 EUR\n\nFind more English Speaking Jobs in Netherlands on Arbeitnow",
       "skill_requirements": [
         {
           "skill": "edr",
           "profile_status": "missing",
           "requirement": "mandatory",
-          "evidence": "Solid experience with EDR and MDM-managed endpoint fleets (macOS and Windows)"
+          "evidence": "Hands-on experience with leading EDR tools and demonstrated ability to leverage endpoint telemetry to find root cause."
         },
         {
-          "skill": "iso 27001",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Working knowledge of ISO 27001 or comparable frameworks (Grundschutz, NIST CSF, CIS Controls, DORA) and how controls map to daily operations"
-        },
-        {
-          "skill": "nist",
+          "skill": "software development",
           "profile_status": "partial",
           "requirement": "mandatory",
-          "evidence": "Working knowledge of ISO 27001 or comparable frameworks (Grundschutz, NIST CSF, CIS Controls, DORA) and how controls map to daily operations"
+          "evidence": "Real-world experience in software development and/or engineering operations for consumer products and services"
         },
         {
           "skill": "aws",
           "profile_status": "partial",
           "requirement": "mentioned",
-          "evidence": "Microsoft 365 / Entra ID, AWS or GCP)"
+          "evidence": "Google Cloud Platform, Amazon Web Services, Heroku, Microsoft Azure, etc.)."
         },
         {
-          "skill": "detection engineering",
+          "skill": "azure",
           "profile_status": "missing",
           "requirement": "mentioned",
-          "evidence": "Run and continuously improve our SIEM: log source onboarding, detection rules, tuning, alert quality"
+          "evidence": "Google Cloud Platform, Amazon Web Services, Heroku, Microsoft Azure, etc.)."
         },
         {
           "skill": "incident response",
           "profile_status": "partial",
           "requirement": "mentioned",
-          "evidence": "Practical incident response experience and the composure to lead an incident"
+          "evidence": "Design and maintain a portfolio of security alerts, automated actions, playbooks and escalation workflows in support of a high-performing 24/7 incident response capability."
         },
         {
-          "skill": "penetration testing",
-          "profile_status": "match",
+          "skill": "product security",
+          "profile_status": "partial",
           "requirement": "mentioned",
-          "evidence": "Plan and coordinate penetration tests (internal and with external providers) and drive remediation"
-        },
-        {
-          "skill": "powershell",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Scripting for automation (Python, PowerShell, Unix shell)"
-        },
-        {
-          "skill": "python",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "Scripting for automation (Python, PowerShell, Unix shell)"
+          "evidence": "5+ years of demonstrated ability managing security incidents at a global scale and/or experience working in Security Operations Centers (SOC), Product Security Incident Response Teams (PSIRT), and Computer Security Incident Response Teams (CSIRT)."
         },
         {
           "skill": "rust",
           "profile_status": "missing",
           "requirement": "mentioned",
-          "evidence": "#caring: We treat each other with respect, build trust, and create an environment where everyone can thrive"
+          "evidence": "You’ll be someone Mozillians across the company depend on and trust to respond quickly and effectively in a crunch, with the outstanding communication and collaboration skills needed to work in partnership with diverse stakeholders."
         },
         {
           "skill": "siem",
           "profile_status": "partial",
           "requirement": "mentioned",
-          "evidence": "Run and continuously improve our SIEM: log source onboarding, detection rules, tuning, alert quality"
+          "evidence": "Expertise with security information and event management (SIEM) systems (eg."
         },
         {
-          "skill": "vulnerability assessment",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "Support third-party and vendor security assessments"
-        },
-        {
-          "skill": "vulnerability management",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "Oversee vulnerability management: scanning, prioritisation, and remediation tracking with IT and engineering"
+          "skill": "splunk",
+          "profile_status": "partial",
+          "requirement": "optional",
+          "evidence": "Splunk proficiency is preferred."
         }
       ],
       "german_analysis": {
@@ -2567,6 +2248,251 @@
         "mandatory": false,
         "label": "No German requirement detected",
         "evidence": ""
+      },
+      "experience_analysis": {
+        "min_years": 5,
+        "max_years": null,
+        "optional": false,
+        "display": "5+ years",
+        "evidence": "5+ years of demonstrated ability managing security incidents at a global scale and/or experience working in Security Operations Centers (SOC), Product Security Incident Response Teams (PSIRT), and Computer Security Incident Response Teams (CSIRT)."
+      }
+    },
+    {
+      "report_number": 10,
+      "job_key": "426ffd439b99ee250e0f",
+      "status": "UPDATED",
+      "application_status": "NEW",
+      "score": 59,
+      "raw_score": 65,
+      "score_cap": 59,
+      "score_cap_reasons": [
+        "Multiple explicitly mandatory skills are not evidenced"
+      ],
+      "score_label": "STRETCH",
+      "title": "Senior Security Engineer (Application & Platform Security)",
+      "company": "Fiskaly",
+      "location": "Berlin, Germany",
+      "location_analysis": {
+        "category": "eligible_berlin",
+        "eligible": true,
+        "score": 15,
+        "reason": "Berlin on-site role",
+        "verification_required": false,
+        "score_cap": null,
+        "scope": "Berlin",
+        "work_model": "On-site"
+      },
+      "location_scope": "Berlin",
+      "working_model": "On-site",
+      "role_family": {
+        "id": "security_engineering",
+        "label": "Security Engineering",
+        "priority": 2,
+        "confidence": "high",
+        "evidence": [
+          "security engineer",
+          "security controls"
+        ]
+      },
+      "seniority": {
+        "level": "senior",
+        "label": "Senior",
+        "evidence": "senior"
+      },
+      "url": "https://www.arbeitnow.com/jobs/companies/fiskaly/senior-security-engineer-application-platform-security-berlin-berlin-209883",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/fiskaly/senior-security-engineer-application-platform-security-berlin-berlin-209883",
+      "canonical_url": "https://www.arbeitnow.com/jobs/companies/fiskaly/senior-security-engineer-application-platform-security-berlin-berlin-209883",
+      "source": "Arbeitnow",
+      "sources": [
+        "Arbeitnow"
+      ],
+      "ats": "",
+      "priority_employer": false,
+      "lead_type": "",
+      "post_author": "",
+      "feed_name": "",
+      "published_at": "2026-11-25T21:55:31Z",
+      "posting_age_days": 3,
+      "posting_age_analysis": {
+        "known": true,
+        "age_days": 3,
+        "category": "recent",
+        "label": "RECENT"
+      },
+      "urgency": "RECENT",
+      "first_seen": "2026-11-26T17:12:22Z",
+      "experience_required": null,
+      "german_requirement": "German requested; level/strictness unclear",
+      "skill_matches": {
+        "match": [
+          "application security",
+          "penetration testing",
+          "security testing",
+          "threat modeling"
+        ],
+        "partial": [
+          "git",
+          "github actions",
+          "nist"
+        ],
+        "missing": [
+          "bsi it-grundschutz",
+          "infrastructure as code",
+          "kubernetes",
+          "rust",
+          "terraform"
+        ],
+        "nice_to_have": []
+      },
+      "mandatory_gaps": [
+        {
+          "skill": "bsi it-grundschutz",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Regulatory Literacy: Enough familiarity with the German regulatory landscape to sit in a BSI / KassenSichV conversation without owning the programme."
+        },
+        {
+          "skill": "git",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "You have hands-on experience with Kyverno or OPA and with GitHub Actions."
+        },
+        {
+          "skill": "github actions",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "You have hands-on experience with Kyverno or OPA and with GitHub Actions."
+        },
+        {
+          "skill": "infrastructure as code",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Controls Shipped as Code: You have shipped security controls as code (policy, CI checks, IaC guardrails), not only advised on them."
+        },
+        {
+          "skill": "kubernetes",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Cloud & Kubernetes Fluency: You read Terraform/OpenTofu, Kubernetes manifests and Helm without assistance, and you know cloud IAM and Kubernetes security boundaries well enough to write a baseline engineers can actually implement."
+        },
+        {
+          "skill": "rust",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "First-Security-Hire Experience: You have been the first or only security person somewhere, ideally in a regulated or otherwise high-trust environment, and you can describe what you deliberately did not do."
+        },
+        {
+          "skill": "terraform",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Cloud & Kubernetes Fluency: You read Terraform/OpenTofu, Kubernetes manifests and Helm without assistance, and you know cloud IAM and Kubernetes security boundaries well enough to write a baseline engineers can actually implement."
+        }
+      ],
+      "potential_gaps": [],
+      "optional_gaps": [],
+      "score_breakdown": {
+        "role_alignment": 16,
+        "skills": 13,
+        "experience": 10,
+        "location": 15,
+        "language": 4,
+        "seniority": 4,
+        "education": 3
+      },
+      "match_reasons": [
+        "Role family: Security Engineering.",
+        "Berlin on-site role.",
+        "Evidenced matches include application security, penetration testing, security testing, threat modeling."
+      ],
+      "warnings": [
+        "German requested; level/strictness unclear",
+        "Mandatory gaps: bsi it-grundschutz, git, github actions, infrastructure as code, kubernetes, rust",
+        "Exposure only; do not claim deep expertise: git, github actions, nist",
+        "Multiple explicitly mandatory skills are not evidenced"
+      ],
+      "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
+      "description_excerpt": "Job Details Location: Warsaw, Berlin or Vienna Stack: Kubernetes, Terraform/OpenTofu, Helm, Kyverno/OPA, GitHub Actions, Cloud IAM Contract: B2B (Poland), Full-Time (Vienna or Berlin) 🚀 Join fiskaly! Help Us Build Trust in Compliance & Security Our squads ship fast, with AI-assisted tooling, on a regulated fiscalization platform that customers trust with their compliance. We want security to keep pace with that speed, not stand in front of it. We are looking for a Senior Security Engineer (Application & Platform Security) to be our founding security engineer in a company of about 150 people. This is a builder's role: you will write the controls that make the secure path the fast path, then prove they work. 💼 The Role As a Senior individual contributor, you will own the secure baseline for cloud, Kubernetes and application delivery, and you will express it as code rather than documents. You will bring threat modelling into squad design reviews, buy and steer external testing, and act as our named security incident commander. You will work closely with Compliance by supplying the technical facts they need, while the regulatory relationship stays with them. You will have read access…",
+      "full_description": "Job Details\n\nLocation: Warsaw, Berlin or Vienna\n\nStack: Kubernetes, Terraform/OpenTofu, Helm, Kyverno/OPA, GitHub Actions, Cloud IAM\n\nContract: B2B (Poland), Full-Time (Vienna or Berlin)\n\n🚀 Join fiskaly! Help Us Build Trust in Compliance & Security\n\nOur squads ship fast, with AI-assisted tooling, on a regulated fiscalization platform that customers trust with their compliance. We want security to keep pace with that speed, not stand in front of it. We are looking for a Senior Security Engineer (Application & Platform Security) to be our founding security engineer in a company of about 150 people. This is a builder's role: you will write the controls that make the secure path the fast path, then prove they work.\n\n💼 The Role\n\nAs a Senior individual contributor, you will own the secure baseline for cloud, Kubernetes and application delivery, and you will express it as code rather than documents. You will bring threat modelling into squad design reviews, buy and steer external testing, and act as our named security incident commander. You will work closely with Compliance by supplying the technical facts they need, while the regulatory relationship stays with them. You will have read access to all repositories and staging environments, with break-glass production access under audit. You will have no direct reports; you will influence through standards, coaching and well-argued written advice.\n\n🛠️ What You’ll Do\n\nSecure Baseline as Code: Define and maintain the secure baseline for cloud, Kubernetes and application delivery as policy-as-code and archetype defaults, so squads inherit the control instead of waiting for a review.\n\nThreat Modelling: Run threat modelling inside squad design reviews for changes that touch data flows, authentication, authorisation or cryptography.\n\nSecurity Assurance: Own assurance end to end: scope external tests, triage findings, drive remediation to a verified fix and run the retest.\n\nIncident Command: Act as named security incident commander. Maintain the severity model and runbook, coordinate response, preserve evidence and supply the facts for Compliance's notification decisions.\n\nAI-Assisted Testing: Operate our AI-assisted security testing programme: run it, score it, tune it, and decide when it is not worth the triage.\n\nChampions & Collaboration: Re-charter and run the security champions guild, and turn recurring squad friction into platform improvements together with Foundational Infrastructure, Observability, Compliance and Delivery.\n\nVendor & Data Review: Review external vendor changes that would put customer data in a new place.\n\nMeasure & Publish: Own the security metrics, including publishing the function's own misses, and measure the friction security adds to delivery.\n\n✨ What You Bring\n\nControls Shipped as Code: You have shipped security controls as code (policy, CI checks, IaC guardrails), not only advised on them. You have hands-on experience with Kyverno or OPA and with GitHub Actions.\n\nApplication Security Depth: Strong grounding in threat modelling, authentication, authorisation, cryptography misuse and injection classes, plus data classification and redaction design.\n\nCloud & Kubernetes Fluency: You read Terraform/OpenTofu, Kubernetes manifests and Helm without assistance, and you know cloud IAM and Kubernetes security boundaries well enough to write a baseline engineers can actually implement.\n\nPentest Ownership as the Client: Practical experience scoping and running penetration tests from the buying side: writing the scope, judging the report and driving remediation.\n\nFirst-Security-Hire Experience: You have been the first or only security person somewhere, ideally in a regulated or otherwise high-trust environment, and you can describe what you deliberately did not do.\n\nRegulatory Literacy: Enough familiarity with the German regulatory landscape to sit in a BSI / KassenSichV conversation without owning the programme.\n\nAI Literacy: You use AI tooling for drafting, triage and policy generation with review discipline, and you can say where it fails. You understand AI-specific attack surface: prompt injection against agents that read code, agent credential scope and model supply chain.\n\nWriting & Influence: You write more than you talk, and prefer a one-page decision note to a 20-slide deck. You bring a proposed control with an adoption plan and a cost, never a mandate. You are comfortable saying \"that is advice, not a veto\", and you build relationships with squad engineers before asking them to change anything.\n\n💡 What We Offer\n\nHigh-Impact Ownership: Administrative authority over cloud landing zones, network devices, bare-metal hosts, and core routing services to shape the foundation of our platform.\n\nA Culture of Engineering Excellence: An environment that values clean topology modeling, resilient routing, and automation over manual configuration.\n\nCross-Functional Collaboration: A highly collaborative setup working alongside Platform Engineering and product squads to deliver secure, foundational capabilities.\n\nStrategic Growth: Opportunities to lead massive infrastructure projects and migrations with high visibility and business impact.\n\nProactive Over Reactive Environment: A focus on scaling architecture and capacity proactively, ensuring the network remains stable without constant firefighting.\n\nFlexibility & Support: Modern tooling, structured operational readiness checks, and a strong culture of autonomy and professional development.\n\n🌍 Why fiskaly? \n\nWe’re not just building tech, we’re shaping the future of digital compliance. At fiskaly, we believe in trust, shared vision, and celebrating success together. If you want to grow your career where security meets innovation, we’d love to hear from you.\n\nFind Jobs in Germany on Arbeitnow",
+      "skill_requirements": [
+        {
+          "skill": "bsi it-grundschutz",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Regulatory Literacy: Enough familiarity with the German regulatory landscape to sit in a BSI / KassenSichV conversation without owning the programme."
+        },
+        {
+          "skill": "git",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "You have hands-on experience with Kyverno or OPA and with GitHub Actions."
+        },
+        {
+          "skill": "github actions",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "You have hands-on experience with Kyverno or OPA and with GitHub Actions."
+        },
+        {
+          "skill": "infrastructure as code",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Controls Shipped as Code: You have shipped security controls as code (policy, CI checks, IaC guardrails), not only advised on them."
+        },
+        {
+          "skill": "kubernetes",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Cloud & Kubernetes Fluency: You read Terraform/OpenTofu, Kubernetes manifests and Helm without assistance, and you know cloud IAM and Kubernetes security boundaries well enough to write a baseline engineers can actually implement."
+        },
+        {
+          "skill": "rust",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "First-Security-Hire Experience: You have been the first or only security person somewhere, ideally in a regulated or otherwise high-trust environment, and you can describe what you deliberately did not do."
+        },
+        {
+          "skill": "terraform",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Cloud & Kubernetes Fluency: You read Terraform/OpenTofu, Kubernetes manifests and Helm without assistance, and you know cloud IAM and Kubernetes security boundaries well enough to write a baseline engineers can actually implement."
+        },
+        {
+          "skill": "application security",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "Application Security Depth: Strong grounding in threat modelling, authentication, authorisation, cryptography misuse and injection classes, plus data classification and redaction design."
+        },
+        {
+          "skill": "nist",
+          "profile_status": "partial",
+          "requirement": "mentioned",
+          "evidence": "High-Impact Ownership: Administrative authority over cloud landing zones, network devices, bare-metal hosts, and core routing services to shape the foundation of our platform."
+        },
+        {
+          "skill": "penetration testing",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "Pentest Ownership as the Client: Practical experience scoping and running penetration tests from the buying side: writing the scope, judging the report and driving remediation."
+        },
+        {
+          "skill": "security testing",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "AI-Assisted Testing: Operate our AI-assisted security testing programme: run it, score it, tune it, and decide when it is not worth the triage."
+        },
+        {
+          "skill": "threat modeling",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "You will bring threat modelling into squad design reviews, buy and steer external testing, and act as our named security incident commander."
+        }
+      ],
+      "german_analysis": {
+        "category": "unspecified",
+        "level": "unspecified",
+        "mandatory": false,
+        "label": "German requested; level/strictness unclear",
+        "evidence": "Regulatory Literacy: Enough familiarity with the German regulatory landscape to sit in a BSI / KassenSichV conversation without owning the programme."
       },
       "experience_analysis": null
     }
