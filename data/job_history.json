@@ -11928,6 +11928,128 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-03T08:01:44Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 8177,
+      "security_title_candidates": 357,
+      "prefiltered_non_security_jobs": 7820,
+      "unique_jobs_after_deduplication": 250,
+      "duplicates_removed": 107,
+      "jobs_rejected_or_below_threshold": 8059,
+      "relevant_jobs_in_current_run": 11,
+      "new_jobs": 2,
+      "updated_jobs": 2,
+      "strong_matches": 1,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 1,
+      "report_jobs": 43,
+      "jobs_by_source": {
+        "arbeitnow": 2400,
+        "remotive": 16,
+        "linkedin_posts": 0,
+        "greenhouse": 5147,
+        "ashby": 339,
+        "lever": 101,
+        "personio": 171,
+        "recruitee": 3
+      },
+      "employer_mode": "daily",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 29.8,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2400,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 16,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 5147,
+          "requests": 57,
+          "errors": [],
+          "error": "",
+          "companies_checked": 57,
+          "companies_successful": 57,
+          "companies_failed": 0
+        },
+        "ashby": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 339,
+          "requests": 9,
+          "errors": [],
+          "error": "",
+          "companies_checked": 9,
+          "companies_successful": 9,
+          "companies_failed": 0
+        },
+        "lever": {
+          "status": "partial",
+          "ok": true,
+          "jobs": 101,
+          "requests": 3,
+          "errors": [
+            {
+              "source": "lever",
+              "company": "Saviynt",
+              "http_status": null,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://api.lever.co/v0/postings/saviynt?mode=json: The read operation timed out",
+              "message": "Lever | Saviynt | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/saviynt?mode=json: The read operation timed out"
+            }
+          ],
+          "error": "Lever | Saviynt | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/saviynt?mode=json: The read operation timed out",
+          "companies_checked": 3,
+          "companies_successful": 2,
+          "companies_failed": 1
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 171,
+          "requests": 6,
+          "errors": [],
+          "error": "",
+          "companies_checked": 6,
+          "companies_successful": 6,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 3,
+          "requests": 1,
+          "errors": [],
+          "error": "",
+          "companies_checked": 1,
+          "companies_successful": 1,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -19884,6 +20006,45 @@
       "company": "Prior Labs",
       "title": "Security Engineer",
       "score": 69
+    },
+    {
+      "at": "2026-12-03T08:01:44Z",
+      "job_key": "67b621333df62f532b95",
+      "event": "NEW",
+      "company": "N8N",
+      "title": "Sr Security Engineer | Remote | Europe",
+      "score": 59
+    },
+    {
+      "at": "2026-12-03T08:01:44Z",
+      "job_key": "9cd01f369159e28307b1",
+      "event": "NEW",
+      "company": "Duna",
+      "title": "(Senior) Infrastructure & Security Engineer",
+      "score": 59
+    },
+    {
+      "at": "2026-12-03T08:01:44Z",
+      "job_key": "2e0bc4a58933748effd2",
+      "event": "UPDATED",
+      "company": "getolo GmbH",
+      "title": "IT Security Engineer (all genders)",
+      "score": 59
+    },
+    {
+      "at": "2026-12-03T08:01:44Z",
+      "job_key": "087704670964d9ee0b7d",
+      "event": "UPDATED",
+      "company": "n8n",
+      "title": "Sr Security Engineer | Remote | Europe",
+      "score": 59
+    },
+    {
+      "at": "2026-12-03T08:01:44Z",
+      "job_key": "6943ccc7ff70c247e0a3",
+      "event": "REMOVED",
+      "company": "Menlosecurity",
+      "title": "AI Security Engineer"
     }
   ]
 }

@@ -1,18 +1,18 @@
 # Employer Watchlist Health
 
-**Generated:** 2026-12-02T03:19:59Z
+**Generated:** 2026-12-03T08:01:44Z
 **Scan mode:** Daily
 **Configured employers:** 200
-**Healthy after a completed check:** 191
-**Cooling down:** 8
+**Healthy after a completed check:** 190
+**Cooling down:** 9
 **Invalid identifiers:** 9
 
 ## Scan coverage
 
-- **Greenhouse:** 70/172 selected; 97 scheduled for another batch; 5 cooling down
+- **Greenhouse:** 57/172 selected; 107 scheduled for another batch; 8 cooling down
 - **Ashby:** 9/13 selected; 4 scheduled for another batch; 0 cooling down
-- **Lever:** 4/6 selected; 2 scheduled for another batch; 0 cooling down
-- **Personio:** 3/7 selected; 4 scheduled for another batch; 0 cooling down
+- **Lever:** 3/6 selected; 3 scheduled for another batch; 0 cooling down
+- **Personio:** 6/7 selected; 1 scheduled for another batch; 0 cooling down
 - **Recruitee:** 1/2 selected; 1 scheduled for another batch; 0 cooling down
 
 ## Verified security hiring watch
@@ -41,5 +41,6 @@
 - **Marqeta (greenhouse):** invalid_identifier; next retry 2026-12-03T14:31:48Z; Greenhouse | Marqeta | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/marqeta/jobs?content=true: HTTP Error 404: Not Found
 - **Parloa (greenhouse):** invalid_identifier; next retry 2026-12-06T14:29:32Z; Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found
 - **Postman (greenhouse):** invalid_identifier; next retry 2026-12-24T18:06:07Z; Greenhouse | Postman | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true: HTTP Error 404: Not Found
+- **Saviynt (lever):** temporarily_failed; next retry 2026-12-04T08:01:44Z; Lever | Saviynt | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/saviynt?mode=json: The read operation timed out
 - **Scout AI (greenhouse):** invalid_identifier; next retry 2026-12-22T14:59:26Z; Greenhouse | Scout AI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/scoutai/jobs?content=true: HTTP Error 404: Not Found
 - **xAI (greenhouse):** invalid_identifier; next retry 2027-01-01T03:19:59Z; Greenhouse | xAI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true: HTTP Error 404: Not Found
