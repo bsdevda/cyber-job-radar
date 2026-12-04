@@ -12050,6 +12050,146 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-04T15:13:01Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 8811,
+      "security_title_candidates": 281,
+      "prefiltered_non_security_jobs": 8530,
+      "unique_jobs_after_deduplication": 200,
+      "duplicates_removed": 81,
+      "jobs_rejected_or_below_threshold": 8719,
+      "relevant_jobs_in_current_run": 11,
+      "new_jobs": 3,
+      "updated_jobs": 0,
+      "strong_matches": 0,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 3,
+      "report_jobs": 45,
+      "jobs_by_source": {
+        "arbeitnow": 2400,
+        "remotive": 16,
+        "linkedin_posts": 0,
+        "greenhouse": 5995,
+        "ashby": 249,
+        "lever": 0,
+        "personio": 151,
+        "recruitee": 0
+      },
+      "employer_mode": "daily",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 28.1,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2400,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 16,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "partial",
+          "ok": true,
+          "jobs": 5995,
+          "requests": 59,
+          "errors": [
+            {
+              "source": "greenhouse",
+              "company": "GetYourGuide",
+              "http_status": 404,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found",
+              "message": "Greenhouse | GetYourGuide | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found"
+            }
+          ],
+          "error": "Greenhouse | GetYourGuide | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found",
+          "companies_checked": 59,
+          "companies_successful": 58,
+          "companies_failed": 1
+        },
+        "ashby": {
+          "status": "partial",
+          "ok": true,
+          "jobs": 249,
+          "requests": 9,
+          "errors": [
+            {
+              "source": "ashby",
+              "company": "Leapsome",
+              "http_status": 404,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found",
+              "message": "Ashby | Leapsome | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found"
+            }
+          ],
+          "error": "Ashby | Leapsome | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found",
+          "companies_checked": 9,
+          "companies_successful": 8,
+          "companies_failed": 1
+        },
+        "lever": {
+          "status": "partial",
+          "ok": true,
+          "jobs": 0,
+          "requests": 2,
+          "errors": [
+            {
+              "source": "lever",
+              "company": "Crypto.com",
+              "http_status": null,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out",
+              "message": "Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out"
+            }
+          ],
+          "error": "Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out",
+          "companies_checked": 2,
+          "companies_successful": 1,
+          "companies_failed": 1
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 151,
+          "requests": 3,
+          "errors": [],
+          "error": "",
+          "companies_checked": 3,
+          "companies_successful": 3,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "idle",
+          "ok": true,
+          "jobs": 0,
+          "requests": 0,
+          "errors": [],
+          "error": "",
+          "companies_checked": 0,
+          "companies_successful": 0,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -20045,6 +20185,37 @@
       "event": "REMOVED",
       "company": "Menlosecurity",
       "title": "AI Security Engineer"
+    },
+    {
+      "at": "2026-12-04T15:13:01Z",
+      "job_key": "ca9c56a648ac858e734d",
+      "event": "NEW",
+      "company": "LILT (Production)",
+      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
+      "score": 53
+    },
+    {
+      "at": "2026-12-04T15:13:01Z",
+      "job_key": "ecaf28ae20339d26ce75",
+      "event": "NEW",
+      "company": "LILT (Production)",
+      "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
+      "score": 62
+    },
+    {
+      "at": "2026-12-04T15:13:01Z",
+      "job_key": "a66908ebd474d87a199d",
+      "event": "NEW",
+      "company": "1Global",
+      "title": "Senior Cyber Security Engineer",
+      "score": 59
+    },
+    {
+      "at": "2026-12-04T15:13:01Z",
+      "job_key": "b8cd59fa1a90fef70e9e",
+      "event": "REMOVED",
+      "company": "Superhuman",
+      "title": "Corporate Security Engineer"
     }
   ]
 }
