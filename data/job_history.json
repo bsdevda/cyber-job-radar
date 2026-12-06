@@ -12190,6 +12190,153 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-06T16:03:30Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 25620,
+      "security_title_candidates": 899,
+      "prefiltered_non_security_jobs": 24721,
+      "unique_jobs_after_deduplication": 668,
+      "duplicates_removed": 231,
+      "jobs_rejected_or_below_threshold": 25374,
+      "relevant_jobs_in_current_run": 15,
+      "new_jobs": 1,
+      "updated_jobs": 5,
+      "strong_matches": 0,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 2,
+      "report_jobs": 43,
+      "jobs_by_source": {
+        "arbeitnow": 2400,
+        "remotive": 14,
+        "linkedin_posts": 0,
+        "greenhouse": 21266,
+        "ashby": 537,
+        "lever": 1206,
+        "personio": 188,
+        "recruitee": 9
+      },
+      "employer_mode": "full",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 41.8,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2400,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 14,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "partial",
+          "ok": true,
+          "jobs": 21266,
+          "requests": 165,
+          "errors": [
+            {
+              "source": "greenhouse",
+              "company": "Parloa",
+              "http_status": 404,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found",
+              "message": "Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found"
+            },
+            {
+              "source": "greenhouse",
+              "company": "Abnormal Security",
+              "http_status": 404,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true: HTTP Error 404: Not Found",
+              "message": "Greenhouse | Abnormal Security | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true: HTTP Error 404: Not Found"
+            },
+            {
+              "source": "greenhouse",
+              "company": "Marqeta",
+              "http_status": 404,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/marqeta/jobs?content=true: HTTP Error 404: Not Found",
+              "message": "Greenhouse | Marqeta | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/marqeta/jobs?content=true: HTTP Error 404: Not Found"
+            }
+          ],
+          "error": "Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found",
+          "companies_checked": 165,
+          "companies_successful": 162,
+          "companies_failed": 3
+        },
+        "ashby": {
+          "status": "partial",
+          "ok": true,
+          "jobs": 537,
+          "requests": 12,
+          "errors": [
+            {
+              "source": "ashby",
+              "company": "Choco",
+              "http_status": 404,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found",
+              "message": "Ashby | Choco | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found"
+            }
+          ],
+          "error": "Ashby | Choco | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found",
+          "companies_checked": 12,
+          "companies_successful": 11,
+          "companies_failed": 1
+        },
+        "lever": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 1206,
+          "requests": 6,
+          "errors": [],
+          "error": "",
+          "companies_checked": 6,
+          "companies_successful": 6,
+          "companies_failed": 0
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 188,
+          "requests": 7,
+          "errors": [],
+          "error": "",
+          "companies_checked": 7,
+          "companies_successful": 7,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 9,
+          "requests": 2,
+          "errors": [],
+          "error": "",
+          "companies_checked": 2,
+          "companies_successful": 2,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -20216,6 +20363,75 @@
       "event": "REMOVED",
       "company": "Superhuman",
       "title": "Corporate Security Engineer"
+    },
+    {
+      "at": "2026-12-06T16:03:30Z",
+      "job_key": "697670f71dcd9793a00c",
+      "event": "UPDATED",
+      "company": "Mozilla",
+      "title": "Senior Security GRC Engineer",
+      "score": 59
+    },
+    {
+      "at": "2026-12-06T16:03:30Z",
+      "job_key": "ca9c56a648ac858e734d",
+      "event": "UPDATED",
+      "company": "LILT (Production)",
+      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
+      "score": 53
+    },
+    {
+      "at": "2026-12-06T16:03:30Z",
+      "job_key": "ecaf28ae20339d26ce75",
+      "event": "UPDATED",
+      "company": "LILT (Production)",
+      "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
+      "score": 62
+    },
+    {
+      "at": "2026-12-06T16:03:30Z",
+      "job_key": "a66908ebd474d87a199d",
+      "event": "UPDATED",
+      "company": "1Global",
+      "title": "Senior Cyber Security Engineer",
+      "score": 59
+    },
+    {
+      "at": "2026-12-06T16:03:30Z",
+      "job_key": "ee26b5584b18ccd4bfad",
+      "event": "NEW",
+      "company": "vCluster Labs",
+      "title": "Senior Platform Security Engineer",
+      "score": 69
+    },
+    {
+      "at": "2026-12-06T16:03:30Z",
+      "job_key": "087704670964d9ee0b7d",
+      "event": "UPDATED",
+      "company": "n8n",
+      "title": "Sr Security Engineer | Remote | Europe",
+      "score": 59
+    },
+    {
+      "at": "2026-12-06T16:03:30Z",
+      "job_key": "adf40ac5904cb1b075ac",
+      "event": "REMOVED",
+      "company": "Qdrant",
+      "title": "Security Engineer"
+    },
+    {
+      "at": "2026-12-06T16:03:30Z",
+      "job_key": "855f35dfe9f06890eb91",
+      "event": "REMOVED",
+      "company": "RobCo",
+      "title": "Automation, IT Systems & Security Specialist (m/f/d)"
+    },
+    {
+      "at": "2026-12-06T16:03:30Z",
+      "job_key": "f1489c63de612c3b7228",
+      "event": "REMOVED",
+      "company": "Distribusion Technologies",
+      "title": "Senior Penetration Tester API, Web & Cloud – 6 Months Contract (all genders)"
     }
   ]
 }

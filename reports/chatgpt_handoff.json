@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T15:13:01Z",
+  "generated_at": "2026-12-06T16:03:30Z",
   "purpose": "Single-file private handoff for final human/ChatGPT vacancy analysis.",
   "privacy": "Contains sanitized professional evidence only; no CV, email, phone, photo, address or identity documents.",
   "candidate_profile": {
@@ -171,36 +171,36 @@
     "honesty_note": "Match means clearly evidenced professional capability. Partial means transferable experience, familiarity or limited project exposure. Missing means the supplied CV/profile does not support the claim."
   },
   "radar_summary": {
-    "generated_at": "2026-12-04T15:13:01Z",
+    "generated_at": "2026-12-06T16:03:30Z",
     "scoring_version": 2.2,
-    "jobs_collected": 8811,
-    "security_title_candidates": 281,
-    "prefiltered_non_security_jobs": 8530,
-    "unique_jobs_after_deduplication": 200,
-    "duplicates_removed": 81,
-    "jobs_rejected_or_below_threshold": 8719,
-    "relevant_jobs_in_current_run": 11,
-    "new_jobs": 3,
-    "updated_jobs": 0,
+    "jobs_collected": 25620,
+    "security_title_candidates": 899,
+    "prefiltered_non_security_jobs": 24721,
+    "unique_jobs_after_deduplication": 668,
+    "duplicates_removed": 231,
+    "jobs_rejected_or_below_threshold": 25374,
+    "relevant_jobs_in_current_run": 15,
+    "new_jobs": 1,
+    "updated_jobs": 5,
     "strong_matches": 0,
     "sources_checked": 8,
     "sources_failed": 0,
-    "sources_partial": 3,
-    "report_jobs": 45,
+    "sources_partial": 2,
+    "report_jobs": 43,
     "jobs_by_source": {
       "arbeitnow": 2400,
-      "remotive": 16,
+      "remotive": 14,
       "linkedin_posts": 0,
-      "greenhouse": 5995,
-      "ashby": 249,
-      "lever": 0,
-      "personio": 151,
-      "recruitee": 0
+      "greenhouse": 21266,
+      "ashby": 537,
+      "lever": 1206,
+      "personio": 188,
+      "recruitee": 9
     },
-    "employer_mode": "daily",
+    "employer_mode": "full",
     "quality_review_schema_version": 1,
     "stored_jobs_excluded_by_current_policy": 360,
-    "workflow_duration_seconds": 28.1
+    "workflow_duration_seconds": 41.8
   },
   "source_status": {
     "arbeitnow": {
@@ -214,7 +214,7 @@
     "remotive": {
       "status": "ok",
       "ok": true,
-      "jobs": 16,
+      "jobs": 14,
       "requests": 1,
       "errors": [],
       "error": ""
@@ -230,89 +230,315 @@
     "greenhouse": {
       "status": "partial",
       "ok": true,
-      "jobs": 5995,
-      "requests": 59,
+      "jobs": 21266,
+      "requests": 165,
       "errors": [
         {
           "source": "greenhouse",
-          "company": "GetYourGuide",
+          "company": "Parloa",
           "http_status": 404,
           "exception_type": "RuntimeError",
-          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found",
-          "message": "Greenhouse | GetYourGuide | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found"
+          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found",
+          "message": "Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found"
+        },
+        {
+          "source": "greenhouse",
+          "company": "Abnormal Security",
+          "http_status": 404,
+          "exception_type": "RuntimeError",
+          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true: HTTP Error 404: Not Found",
+          "message": "Greenhouse | Abnormal Security | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true: HTTP Error 404: Not Found"
+        },
+        {
+          "source": "greenhouse",
+          "company": "Marqeta",
+          "http_status": 404,
+          "exception_type": "RuntimeError",
+          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/marqeta/jobs?content=true: HTTP Error 404: Not Found",
+          "message": "Greenhouse | Marqeta | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/marqeta/jobs?content=true: HTTP Error 404: Not Found"
         }
       ],
-      "error": "Greenhouse | GetYourGuide | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found",
-      "companies_checked": 59,
-      "companies_successful": 58,
-      "companies_failed": 1
+      "error": "Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found",
+      "companies_checked": 165,
+      "companies_successful": 162,
+      "companies_failed": 3
     },
     "ashby": {
       "status": "partial",
       "ok": true,
-      "jobs": 249,
-      "requests": 9,
+      "jobs": 537,
+      "requests": 12,
       "errors": [
         {
           "source": "ashby",
-          "company": "Leapsome",
+          "company": "Choco",
           "http_status": 404,
           "exception_type": "RuntimeError",
-          "description": "Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found",
-          "message": "Ashby | Leapsome | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found"
+          "description": "Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found",
+          "message": "Ashby | Choco | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found"
         }
       ],
-      "error": "Ashby | Leapsome | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found",
-      "companies_checked": 9,
-      "companies_successful": 8,
+      "error": "Ashby | Choco | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found",
+      "companies_checked": 12,
+      "companies_successful": 11,
       "companies_failed": 1
     },
     "lever": {
-      "status": "partial",
+      "status": "ok",
       "ok": true,
-      "jobs": 0,
-      "requests": 2,
-      "errors": [
-        {
-          "source": "lever",
-          "company": "Crypto.com",
-          "http_status": null,
-          "exception_type": "RuntimeError",
-          "description": "Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out",
-          "message": "Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out"
-        }
-      ],
-      "error": "Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out",
-      "companies_checked": 2,
-      "companies_successful": 1,
-      "companies_failed": 1
+      "jobs": 1206,
+      "requests": 6,
+      "errors": [],
+      "error": "",
+      "companies_checked": 6,
+      "companies_successful": 6,
+      "companies_failed": 0
     },
     "personio": {
       "status": "ok",
       "ok": true,
-      "jobs": 151,
-      "requests": 3,
+      "jobs": 188,
+      "requests": 7,
       "errors": [],
       "error": "",
-      "companies_checked": 3,
-      "companies_successful": 3,
+      "companies_checked": 7,
+      "companies_successful": 7,
       "companies_failed": 0
     },
     "recruitee": {
-      "status": "idle",
+      "status": "ok",
       "ok": true,
-      "jobs": 0,
-      "requests": 0,
+      "jobs": 9,
+      "requests": 2,
       "errors": [],
       "error": "",
-      "companies_checked": 0,
-      "companies_successful": 0,
+      "companies_checked": 2,
+      "companies_successful": 2,
       "companies_failed": 0
     }
   },
   "jobs": [
     {
       "report_number": 1,
+      "job_key": "ee26b5584b18ccd4bfad",
+      "status": "NEW",
+      "application_status": "NEW",
+      "score": 69,
+      "raw_score": 70,
+      "score_cap": 69,
+      "score_cap_reasons": [
+        "Senior title is above the profile's current 2+ years",
+        "At least one explicitly mandatory skill has exposure only"
+      ],
+      "score_label": "REVIEW",
+      "title": "Senior Platform Security Engineer",
+      "company": "vCluster Labs",
+      "location": "EMEA | United States",
+      "location_analysis": {
+        "category": "eligible_europe_remote",
+        "eligible": true,
+        "score": 13,
+        "reason": "Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country",
+        "verification_required": true,
+        "score_cap": 89,
+        "scope": "Europe remote",
+        "work_model": "Remote"
+      },
+      "location_scope": "Europe remote",
+      "working_model": "Remote",
+      "role_family": {
+        "id": "cloud_devsecops",
+        "label": "Cloud Security / DevSecOps",
+        "priority": 2,
+        "confidence": "high",
+        "evidence": [
+          "platform security",
+          "cloud security",
+          "devsecops"
+        ]
+      },
+      "seniority": {
+        "level": "senior",
+        "label": "Senior",
+        "evidence": "senior"
+      },
+      "url": "https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b",
+      "apply_url": "https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b/application",
+      "canonical_url": "https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b",
+      "source": "Ashby",
+      "sources": [
+        "Ashby"
+      ],
+      "ats": "ashby",
+      "priority_employer": true,
+      "lead_type": "",
+      "post_author": "",
+      "feed_name": "",
+      "published_at": "2026-12-04T17:41:27Z",
+      "posting_age_days": 1,
+      "posting_age_analysis": {
+        "known": true,
+        "age_days": 1,
+        "category": "new",
+        "label": "NEW - APPLY QUICKLY"
+      },
+      "urgency": "NEW - APPLY QUICKLY",
+      "first_seen": "2026-12-06T16:03:30Z",
+      "experience_required": null,
+      "german_requirement": "No German requirement detected",
+      "skill_matches": {
+        "match": [
+          "application security",
+          "threat modeling",
+          "vulnerability management"
+        ],
+        "partial": [
+          "aws",
+          "cloud security",
+          "devsecops",
+          "git",
+          "github actions"
+        ],
+        "missing": [
+          "kubernetes",
+          "rust",
+          "terraform"
+        ],
+        "nice_to_have": []
+      },
+      "mandatory_gaps": [
+        {
+          "skill": "git",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "- Pipeline and supply chain security: Hands-on experience securing GitHub pipelines and the runners and infrastructure they execute on."
+        }
+      ],
+      "potential_gaps": [
+        {
+          "skill": "kubernetes",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
+        },
+        {
+          "skill": "rust",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "We're the #1 platform for AI infrastructure, trusted by the world's fastest-growing AI cloud builders."
+        },
+        {
+          "skill": "terraform",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
+        }
+      ],
+      "optional_gaps": [],
+      "score_breakdown": {
+        "role_alignment": 16,
+        "skills": 14,
+        "experience": 10,
+        "location": 13,
+        "language": 10,
+        "seniority": 4,
+        "education": 3
+      },
+      "match_reasons": [
+        "Role family: Cloud Security / DevSecOps.",
+        "Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country.",
+        "Evidenced matches include application security, threat modeling, vulnerability management."
+      ],
+      "warnings": [
+        "Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country",
+        "Mandatory gaps: git",
+        "Potential gaps: kubernetes, rust, terraform",
+        "Exposure only; do not claim deep expertise: aws, cloud security, devsecops, git, github actions",
+        "Senior title is above the profile's current 2+ years",
+        "At least one explicitly mandatory skill has exposure only"
+      ],
+      "recommendation": "REVIEW - material seniority, language, or skill risk",
+      "description_excerpt": "As a Senior Platform Security Engineer at vCluster Labs, you aren't just running scans and filing tickets; you are building the security platform the rest of engineering stands on. Our customers install and run our licensed product in their own environments, so the security of how we build, test and release it matters as much as the code itself. You will own the security services, pipelines and guardrails that keep our infrastructure and our agents safe, and make security something every team can use without slowing down. As a Senior Platform Security Engineer, your role will include: - CVE and vulnerability management: You will own vulnerability scanning and triage across our code and artifacts such as container images, and the infrastructure and process behind it. You will partner with the owning teams on fixes, alongside the remediation automation we already have. - Pipeline security: You will secure our build and release pipelines in GitHub Actions and the runners they execute on: short-lived credentials, runner isolation and artifact provenance. Our pipelines are complex because our product is licensed and tested in many ways; you will make them safe without making them slow.…",
+      "full_description": "As a Senior Platform Security Engineer at vCluster Labs, you aren't just running scans and filing tickets; you are building the security platform the rest of engineering stands on. Our customers install and run our licensed product in their own environments, so the security of how we build, test and release it matters as much as the code itself. You will own the security services, pipelines and guardrails that keep our infrastructure and our agents safe, and make security something every team can use without slowing down.\n\nAs a Senior Platform Security Engineer, your role will include:\n\n- CVE and vulnerability management: You will own vulnerability scanning and triage across our code and artifacts such as container images, and the infrastructure and process behind it. You will partner with the owning teams on fixes, alongside the remediation automation we already have.\n\n- Pipeline security: You will secure our build and release pipelines in GitHub Actions and the runners they execute on: short-lived credentials, runner isolation and artifact provenance. Our pipelines are complex because our product is licensed and tested in many ways; you will make them safe without making them slow.\n\n- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online.\n\n- Agentic and AI security: You will build guardrails for the agents our teams run every day: scoped tool permissions, approval for sensitive actions, prompt injection testing, and auditable policy that doesn't depend on reading transcripts.\n\n- Security as a platform service: You will choose and integrate security tools and processes, document them, and help other teams adopt them, working closely with our application security team.\n\nThis role could be a fit for you if you bring:\n\n- Security engineering depth: 5+ years in security engineering, platform security, DevSecOps or a similar hands-on role.\n\n- CVE management expertise: You know how CVEs work and have run vulnerability management at scale, including scanning vendors such as Mend, Snyk or similar.\n\n- Pipeline and supply chain security: Hands-on experience securing GitHub pipelines and the runners and infrastructure they execute on.\n\n- Infrastructure and cloud security: Experience securing Terraform, Kubernetes and public cloud environments such as AWS or GCP.\n\n- Strong security fundamentals: Risk assessment, threat modelling and the judgment to prioritize what actually matters.\n\nBonus points for:\n\n- AI security tooling: You have worked with prompt injection defences, policy engines or other security tools for AI and agents.\n\n- Automation: You build automation, including with AI, rather than handling security work by hand.\n\n- Open source: Contributions to security or cloud native projects.\n\n- Licensed software: Experience securing the build and release of software that customers install themselves.\n\n- GPU infrastructure: Experience securing GPU infrastructure, as our own data center with NVIDIA B300s comes online.\n\nABOUT VCLUSTER LABS\n\nWe're the #1 platform for AI infrastructure, trusted by the world's fastest-growing AI cloud builders. We're a venture-backed startup that's raised over $28M from top-tier investors including Khosla Ventures (first investor in OpenAI, GitLab, Stripe, and DoorDash), and we're in a hyper-growth phase looking for motivated people to join our team. Our headquarters are in San Francisco (Salesforce Tower), but our team is distributed around the globe with a remote-first culture.\n\nWe give AI Cloud providers and AI factories a hyperscaler-like experience on their own GPU infrastructure. Our platform runs the full stack an operator needs, from bare metal provisioning and node lifecycle management up through managed Kubernetes, Slurm, Ray, and inference clusters, so they can turn raw GPUs into cluster products they can sell in days instead of spending 12+ months building it themselves. Today we power over 100,000 GPUs and 1 million CPUs across 50+ AI clouds and Fortune 500 companies, backed by a team of 40+ infrastructure engineers who build alongside our customers rather than just shipping them software.\n\nWe're the company behind vCluster, the open source technology for tenant isolation on Kubernetes, with 11,000+ GitHub stars and 40M+ tenant clusters created since 2021. Open source is part of our DNA. At KubeCon North America 2025, we launched our Infrastructure Tenancy Platform for AI, a Kubernetes-native framework built for running AI, ML, and GPU-intensive workloads anywhere, with an NVIDIA-validated reference architecture for DGX systems.\n\nBenefits\n\nWe offer the following benefits:\n\n- Competitive Salary: We offer a competitive compensation package, including equity.\n\n- Premium Insurance: Health, dental, vision, and life Insurance, including plans for you and eligible dependents (benefits vary depending on country).\n\n- Flexible Working Schedule: You have a doctor’s appointment or need to head to the supermarket to get groceries at 2pm? We won’t have an issue with that. To us, results matter more than clocking in and out at the same time every day.\n\n- Workplace Flexibility: We’re very flexible about where you work. We know things can change in life and we’re happy to adjust the work environment for you along the way.\n\nCULTURE & VALUES\n\nAt vCluster Labs, we value and stand for:\n\n1. Make it Happen: We have a relentless bias for action and the grit to push through obstacles. We do whatever it takes to figure it out, put in the work, and ruthlessly prioritize the actions that drive measurable impact for the business.\n\n2. Own the Outcome: We understand that our responsibility doesn't end when a task is checked off; it ends when the value is delivered. We connect our daily individual actions to the broader success of the company and our customers.\n\n3. Create Wow: We measure success by the experience we generate, both inside and outside the company. For our customers, this means impressive speed and intuitive experiences. For our team, this means going the extra mile to support one another and to continuously drive each other to new heights.\n\n4. Open Source, Open Mind: We are actively contributing to and maintaining open-source projects. Internally, we foster meritocracy — the strongest ideas win, no matter who or where they come from.\n\n5. Build Tomorrow’s Standards, Intentionally: We don't just ship software; we define the state-of-the-art of tomorrow. We are fearless in tearing down old approaches to build something better, but we are disciplined in how we do it because we know our users rely on our technology to run mission-critical infrastructure platforms.",
+      "skill_requirements": [
+        {
+          "skill": "git",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "- Pipeline and supply chain security: Hands-on experience securing GitHub pipelines and the runners and infrastructure they execute on."
+        },
+        {
+          "skill": "application security",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "- Security as a platform service: You will choose and integrate security tools and processes, document them, and help other teams adopt them, working closely with our application security team."
+        },
+        {
+          "skill": "aws",
+          "profile_status": "partial",
+          "requirement": "mentioned",
+          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
+        },
+        {
+          "skill": "cloud security",
+          "profile_status": "partial",
+          "requirement": "mentioned",
+          "evidence": "- Infrastructure and cloud security: Experience securing Terraform, Kubernetes and public cloud environments such as AWS or GCP."
+        },
+        {
+          "skill": "devsecops",
+          "profile_status": "partial",
+          "requirement": "mentioned",
+          "evidence": "- Security engineering depth: 5+ years in security engineering, platform security, DevSecOps or a similar hands-on role."
+        },
+        {
+          "skill": "github actions",
+          "profile_status": "partial",
+          "requirement": "mentioned",
+          "evidence": "- Pipeline security: You will secure our build and release pipelines in GitHub Actions and the runners they execute on: short-lived credentials, runner isolation and artifact provenance."
+        },
+        {
+          "skill": "kubernetes",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
+        },
+        {
+          "skill": "rust",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "We're the #1 platform for AI infrastructure, trusted by the world's fastest-growing AI cloud builders."
+        },
+        {
+          "skill": "terraform",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
+        },
+        {
+          "skill": "threat modeling",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "- Strong security fundamentals: Risk assessment, threat modelling and the judgment to prioritize what actually matters."
+        },
+        {
+          "skill": "vulnerability management",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "- CVE and vulnerability management: You will own vulnerability scanning and triage across our code and artifacts such as container images, and the infrastructure and process behind it."
+        }
+      ],
+      "german_analysis": {
+        "category": "none",
+        "level": "none",
+        "mandatory": false,
+        "label": "No German requirement detected",
+        "evidence": ""
+      },
+      "experience_analysis": null
+    },
+    {
+      "report_number": 2,
       "job_key": "5905ac43fe0eb9144bfd",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -513,7 +739,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 2,
+      "report_number": 3,
       "job_key": "2bdb63fd55a8fd190ab4",
       "status": "NEW",
       "application_status": "NEW",
@@ -721,7 +947,7 @@
       }
     },
     {
-      "report_number": 3,
+      "report_number": 4,
       "job_key": "97e10fb205544ff97e76",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -879,7 +1105,7 @@
       }
     },
     {
-      "report_number": 4,
+      "report_number": 5,
       "job_key": "d109d27448fdf0dc0ee1",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1146,183 +1372,6 @@
         "mandatory": false,
         "label": "No German requirement detected",
         "evidence": ""
-      },
-      "experience_analysis": null
-    },
-    {
-      "report_number": 5,
-      "job_key": "855f35dfe9f06890eb91",
-      "status": "UPDATED",
-      "application_status": "NEW",
-      "score": 69,
-      "raw_score": 74,
-      "score_cap": 69,
-      "score_cap_reasons": [
-        "One explicitly mandatory skill is not evidenced"
-      ],
-      "score_label": "REVIEW",
-      "title": "Automation, IT Systems & Security Specialist (m/f/d)",
-      "company": "RobCo",
-      "location": "Munich, Germany",
-      "location_analysis": {
-        "category": "eligible_germany_remote",
-        "eligible": true,
-        "score": 15,
-        "reason": "Remote work from Germany is explicitly available",
-        "verification_required": false,
-        "score_cap": null,
-        "scope": "Germany remote",
-        "work_model": "Remote"
-      },
-      "location_scope": "Germany remote",
-      "working_model": "Remote",
-      "role_family": {
-        "id": "security_engineering",
-        "label": "Security Engineering",
-        "priority": 2,
-        "confidence": "medium",
-        "evidence": [
-          "security architecture"
-        ]
-      },
-      "seniority": {
-        "level": "mid_unspecified",
-        "label": "Mid-level or unspecified",
-        "evidence": "No explicit seniority marker in title"
-      },
-      "url": "https://www.arbeitnow.com/jobs/companies/robco/automation-it-systems-security-specialist-munich-215510",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/robco/automation-it-systems-security-specialist-munich-215510",
-      "canonical_url": "https://www.arbeitnow.com/jobs/companies/robco/automation-it-systems-security-specialist-munich-215510",
-      "source": "Arbeitnow",
-      "sources": [
-        "Arbeitnow"
-      ],
-      "ats": "",
-      "priority_employer": false,
-      "lead_type": "",
-      "post_author": "",
-      "feed_name": "",
-      "published_at": "2026-11-02T18:40:13Z",
-      "posting_age_days": 2,
-      "posting_age_analysis": {
-        "known": true,
-        "age_days": 2,
-        "category": "new",
-        "label": "NEW - APPLY QUICKLY"
-      },
-      "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-11-03T14:31:48Z",
-      "experience_required": null,
-      "german_requirement": "German is preferred/nice-to-have",
-      "skill_matches": {
-        "match": [],
-        "partial": [
-          "aws",
-          "network security",
-          "nist"
-        ],
-        "missing": [
-          "rust",
-          "secrets management",
-          "system administration"
-        ],
-        "nice_to_have": []
-      },
-      "mandatory_gaps": [
-        {
-          "skill": "nist",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Several years of experience in system administration, network architecture, or IT security in cloud environments"
-        },
-        {
-          "skill": "system administration",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Several years of experience in system administration, network architecture, or IT security in cloud environments"
-        }
-      ],
-      "potential_gaps": [
-        {
-          "skill": "rust",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "AWS, Zero Trust principles)"
-        },
-        {
-          "skill": "secrets management",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Ensuring highest standards in Identity & Access Management (IAM), SSO, and secrets management"
-        }
-      ],
-      "optional_gaps": [],
-      "score_breakdown": {
-        "role_alignment": 16,
-        "skills": 9,
-        "experience": 10,
-        "location": 15,
-        "language": 9,
-        "seniority": 10,
-        "education": 5
-      },
-      "match_reasons": [
-        "Role family: Security Engineering.",
-        "Remote work from Germany is explicitly available."
-      ],
-      "warnings": [
-        "Mandatory gaps: nist, system administration",
-        "Potential gaps: rust, secrets management",
-        "Exposure only; do not claim deep expertise: aws, network security, nist",
-        "One explicitly mandatory skill is not evidenced"
-      ],
-      "recommendation": "REVIEW - material seniority, language, or skill risk",
-      "description_excerpt": "About the Role at RobCo RobCo is building the category of Autonomous Industrial Robotics and we're doing it fast. We believe that automating the ordinary frees humans to do the extraordinary, and we're building the end-to-end robotics infrastructure to make that possible - hardware, software, and AI in one stack that just works. At RobCo, we automate the ordinary, so humans can do the extraordinary. To achieve this, we are looking for an ambitious Automation, IT Systems & Security Specialist (m/f/d) to help us establish RobCo as leading provider of automation solutions. In this key role, you act as the architect and guardian of our internal IT infrastructure. Your focus is not on maintaining the status quo, but on building a highly secure, automated, and scalable system landscape. You eliminate manual effort through intelligent IT automation and ensure that our network and security architecture keeps pace with our global growth. Your Responsibilities Design and implementation of a secure, cloud-aligned IT and network landscape (e.g. AWS, Zero Trust principles) Ensuring highest standards in Identity & Access Management (IAM), SSO, and secrets management Protection of endpoints and…",
-      "full_description": "About the Role at RobCo\n\nRobCo is building the category of Autonomous Industrial Robotics and we're doing it fast. We believe that automating the ordinary frees humans to do the extraordinary, and we're building the end-to-end robotics infrastructure to make that possible - hardware, software, and AI in one stack that just works. \n\nAt RobCo, we automate the ordinary, so humans can do the extraordinary. To achieve this, we are looking for an ambitious Automation, IT Systems & Security Specialist (m/f/d) to help us establish RobCo as leading provider of automation solutions.\n\nIn this key role, you act as the architect and guardian of our internal IT infrastructure. Your focus is not on maintaining the status quo, but on building a highly secure, automated, and scalable system landscape. You eliminate manual effort through intelligent IT automation and ensure that our network and security architecture keeps pace with our global growth.\n\nYour Responsibilities\n\nDesign and implementation of a secure, cloud-aligned IT and network landscape (e.g. AWS, Zero Trust principles)\n\nEnsuring highest standards in Identity & Access Management (IAM), SSO, and secrets management\n\nProtection of endpoints and continuous monitoring of system integrity across all teams\n\nIdentification and automation of repetitive IT processes (e.g. automated onboarding/offboarding, asset management)\n\nSelection and integration of tools that connect and streamline internal workflows across Finance, HR, and Engineering\n\nActive use of modern automation tools, including AI-supported solutions, to sustainably reduce manual support effort\n\nOwnership of global device and lifecycle management, including rollout processes\n\nActing as a technical lead for complex first- and second-level support topics\n\nClose collaboration with Engineering and Cloud teams on infrastructure, security, and automation topics\n\nWe're looking for someone who has:\n\nCompleted vocational training or a degree in Computer Science, IT Systems, Security or a comparable field\n\nSeveral years of experience in system administration, network architecture, or IT security in cloud environments\n\nStrong ownership mindset: you take responsibility, proactively identify gaps, and close them independently\n\nA strong automation mindset: you are driven by the principle of not doing things twice manually and actively use scripting or tools to improve processes\n\nDeep understanding of cloud architectures, modern identity models, and network security concepts\n\nA structured and pragmatic working style, combined with a strong ownership mindset and focus on scalable systems\n\nVery good English skills (German is a plus)\n\nWhy join RobCo?\n\nDevelop modular, software-defined robotics solutions with us that set new standards in automation.\n\nHelp us build robots equipped with state-of-the-art AI that perceive their environment, analyze data, and make intelligent decisions in real time.\n\nAs part of a very dynamic and fast-growing scale-up, you will take on responsibility from day one, drive your own projects, and see the direct impact of your work.\n\nFlat hierarchies, open communication, and regular 360° feedback enable fast decisions and support your professional and personal development.\n\nWork out across Germany in over 7,200 studios with our subsidized Wellpass membership.\n\nFlexible working hours, a modern office, and—depending on the role—the option to work from home.\n\nRegular team events—from relaxed beer & pizza nights on the rooftop terrace to shared experiences on ski trips or at Oktoberfest.\n\nAbout RobCo\n\nFounded in Munich in 2020, RobCo leads the transition toward fully Autonomous Industrial Robotics. Our mission is to deploy RobCo in every factory - solving the industrial labor shortage through end-to-end robotics that just works. Powered by Physical AI, our solutions combine a scalable modular hardware architecture with intelligent software that continuously learns and improves, requiring zero upfront investment through our Robotics-as-a-Service (RaaS) model.\n\nWe solve our customers' most pressing pain points - labor shortage, cost pressure, workplace safety, and national reshoring - across the full spectrum of Autonomous Industrial Robotics. In October 2026, RobCo reached unicorn status with a valuation exceeding one billion US dollars, with its valuation doubling in less than nine months. With $200M raised from investors including Sequoia, Lightspeed, Lingotto, Kindred, Cherry Ventures, and the European Tech Collective, 225+ people globally, and 3.5M+ operating hours in the field, we are deploying robots in factories across Europe and the United States - with our US operations headquartered in Austin, TX, and our Bay Area Lab in San Francisco.\n\nDon’t meet every single requirement? If you’re excited about this role but your past experience doesn’t align perfectly with every qualification in the job description, we encourage you to apply anyway. You may be just the right candidate for this or other roles.\n\nAt RobCo, applicants are selected regardless of ethnic origin, religion, gender, age, disability, or sexual orientation. All decisions throughout the recruitment process are based solely on applicants’ qualifications, skills, knowledge, and experience, as well as relevant business requirements.\n\nFind Jobs in Germany on Arbeitnow",
-      "skill_requirements": [
-        {
-          "skill": "nist",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Several years of experience in system administration, network architecture, or IT security in cloud environments"
-        },
-        {
-          "skill": "system administration",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Several years of experience in system administration, network architecture, or IT security in cloud environments"
-        },
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "AWS, Zero Trust principles)"
-        },
-        {
-          "skill": "network security",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "Deep understanding of cloud architectures, modern identity models, and network security concepts"
-        },
-        {
-          "skill": "rust",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "AWS, Zero Trust principles)"
-        },
-        {
-          "skill": "secrets management",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Ensuring highest standards in Identity & Access Management (IAM), SSO, and secrets management"
-        }
-      ],
-      "german_analysis": {
-        "category": "nice",
-        "level": "unspecified",
-        "mandatory": false,
-        "label": "German is preferred/nice-to-have",
-        "evidence": "Very good English skills (German is a plus)"
       },
       "experience_analysis": null
     },
@@ -1776,7 +1825,7 @@
     {
       "report_number": 8,
       "job_key": "ecaf28ae20339d26ce75",
-      "status": "NEW",
+      "status": "UPDATED",
       "application_status": "NEW",
       "score": 62,
       "raw_score": 62,
@@ -1825,10 +1874,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-12-04T12:40:13Z",
-      "posting_age_days": 0,
+      "posting_age_days": 2,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 0,
+        "age_days": 2,
         "category": "new",
         "label": "NEW - APPLY QUICKLY"
       },
@@ -1866,7 +1915,7 @@
       ],
       "recommendation": "REVIEW - material seniority, language, or skill risk",
       "description_excerpt": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). We're building a team of native linguists to review machine-translated content in the LILT platform (MTPE) so that it reads accurately and naturally in each market. What you'll do Review and post-edit machine-translated technical content: AI research articles, engineering posts and cybersecurity and threat intelligence reports. Ensure technical terminology is accurate and consistent with the project glossary and style guide. Flag ambiguous source content or terminology questions to the project team. What we're looking for Native speaker of one of the target locales above, in that exact regional variant. Background in AI/ML, data science or cybersecurity, through work, study or extensive translation in the field. Software development experience is a strong plus. Translation or MTPE experience is preferred. Comfortable with dense technical writing and able to keep a steady daily pace. Project details Volume: around 55,000 words per linguist, at roughly 3,800 words per…",
-      "full_description": "About the project\n\nLILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). We're building a team of native linguists to review machine-translated content in the LILT platform (MTPE) so that it reads accurately and naturally in each market.\n\nWhat you'll do\n\nReview and post-edit machine-translated technical content: AI research articles, engineering posts and cybersecurity and threat intelligence reports.\n\nEnsure technical terminology is accurate and consistent with the project glossary and style guide.\n\nFlag ambiguous source content or terminology questions to the project team.\n\nWhat we're looking for\n\nNative speaker of one of the target locales above, in that exact regional variant.\n\nBackground in AI/ML, data science or cybersecurity, through work, study or extensive translation in the field.\n\nSoftware development experience is a strong plus.\n\nTranslation or MTPE experience is preferred.\n\nComfortable with dense technical writing and able to keep a steady daily pace.\n\nProject details\n\nVolume: around 55,000 words per linguist, at roughly 3,800 words per working day.\n\nDuration: about 15 working days.\n\nLocation: fully remote; work is done in the LILT platform.\n\nAI is changing how the world communicates — and LILT is leading that transformation.\n\nLILT's mission is to make the world's information available to everyone, no matter the language they speak. Join our global community who thrive on innovation and excellence. Our collective knowledge, uniqueness, and skills deliver multilingual AI and human-verified services to Enterprises, Governments, and AI Developers around the world.\n\nEarn money. Have fun. Advance human knowledge. Work on diverse projects from anywhere, any time you want. Get paid quickly and fairly, and build your professional network in a supportive community—all through a streamlined application process tailored to your expertise.\n\nInformation collected and processed as part of your application process, including any job applications you choose to submit, is subject to LILT's Privacy Policy at https://lilt.com/legal/privacy.\n\nAt LILT, we are committed to a fair, inclusive, and transparent hiring process. As part of our recruitment efforts, we may use artificial intelligence (AI) and automated tools to assist in the evaluation of applications, including résumé screening, assessment scoring, and interview analysis. These tools are designed to support human decision-making and help us identify qualified candidates efficiently and objectively. All final hiring decisions are made by people. If you have any concerns, require accommodations, or would like to opt-out of the use of AI in our hiring process, please let us know at ----- style=\"min-height:1.5em\">\n\nLILT is an equal opportunity employer. We extend equal opportunity to all individuals without regard to an individual’s race, religion, color, national origin, ancestry, sex, sexual orientation, gender identity, age, physical or mental disability, medical condition, genetic characteristics, veteran or marital status, pregnancy, or any other classification protected by applicable local, state or federal laws. We are committed to the principles of fair employment and the elimination of all discriminatory practices.\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "full_description": "About the project\n\nLILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). We're building a team of native linguists to review machine-translated content in the LILT platform (MTPE) so that it reads accurately and naturally in each market.\n\nWhat you'll do\n\nReview and post-edit machine-translated technical content: AI research articles, engineering posts and cybersecurity and threat intelligence reports.\n\nEnsure technical terminology is accurate and consistent with the project glossary and style guide.\n\nFlag ambiguous source content or terminology questions to the project team.\n\nWhat we're looking for\n\nNative speaker of one of the target locales above, in that exact regional variant.\n\nBackground in AI/ML, data science or cybersecurity, through work, study or extensive translation in the field.\n\nSoftware development experience is a strong plus.\n\nTranslation or MTPE experience is preferred.\n\nComfortable with dense technical writing and able to keep a steady daily pace.\n\nProject details\n\nVolume: around 55,000 words per linguist, at roughly 3,800 words per working day.\n\nDuration: about 15 working days.\n\nLocation: fully remote; work is done in the LILT platform.\n\nAI is changing how the world communicates — and LILT is leading that transformation.\n\nLILT's mission is to make the world's information available to everyone, no matter the language they speak. Join our global community who thrive on innovation and excellence. Our collective knowledge, uniqueness, and skills deliver multilingual AI and human-verified services to Enterprises, Governments, and AI Developers around the world.\n\nEarn money. Have fun. Advance human knowledge. Work on diverse projects from anywhere, any time you want. Get paid quickly and fairly, and build your professional network in a supportive community—all through a streamlined application process tailored to your expertise.\n\nInformation collected and processed as part of your application process, including any job applications you choose to submit, is subject to LILT's Privacy Policy at https://lilt.com/legal/privacy.\n\nAt LILT, we are committed to a fair, inclusive, and transparent hiring process. As part of our recruitment efforts, we may use artificial intelligence (AI) and automated tools to assist in the evaluation of applications, including résumé screening, assessment scoring, and interview analysis. These tools are designed to support human decision-making and help us identify qualified candidates efficiently and objectively. All final hiring decisions are made by people. If you have any concerns, require accommodations, or would like to opt-out of the use of AI in our hiring process, please let us know at ----- style=\"min-height:1.5em\">\n\nLILT is an equal opportunity employer. We extend equal opportunity to all individuals without regard to an individual’s race, religion, color, national origin, ancestry, sex, sexual orientation, gender identity, age, physical or mental disability, medical condition, genetic characteristics, veteran or marital status, pregnancy, or any other classification protected by applicable local, state or federal laws. We are committed to the principles of fair employment and the elimination of all discriminatory practices.\n\nFind Jobs in Germany on Arbeitnow",
       "skill_requirements": [
         {
           "skill": "software development",
@@ -1886,6 +1935,215 @@
     },
     {
       "report_number": 9,
+      "job_key": "697670f71dcd9793a00c",
+      "status": "UPDATED",
+      "application_status": "NEW",
+      "score": 59,
+      "raw_score": 76,
+      "score_cap": 59,
+      "score_cap_reasons": [
+        "Multiple explicitly mandatory skills are not evidenced"
+      ],
+      "score_label": "STRETCH",
+      "title": "Senior Security GRC Engineer",
+      "company": "Mozilla",
+      "location": "Remote Germany",
+      "location_analysis": {
+        "category": "eligible_germany_remote",
+        "eligible": true,
+        "score": 15,
+        "reason": "Remote work from Germany is explicitly available",
+        "verification_required": false,
+        "score_cap": null,
+        "scope": "Germany remote",
+        "work_model": "Remote"
+      },
+      "location_scope": "Germany remote",
+      "working_model": "Remote",
+      "role_family": {
+        "id": "it_audit_grc",
+        "label": "IT Audit / GRC",
+        "priority": 3,
+        "confidence": "high",
+        "evidence": [
+          "grc",
+          "iso 27001",
+          "risk assessment",
+          "compliance"
+        ]
+      },
+      "seniority": {
+        "level": "senior",
+        "label": "Senior",
+        "evidence": "senior"
+      },
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8122100",
+      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8122100",
+      "canonical_url": "https://job-boards.greenhouse.io/mozilla/jobs/8122100",
+      "source": "Greenhouse",
+      "sources": [
+        "Arbeitnow",
+        "Greenhouse"
+      ],
+      "ats": "greenhouse",
+      "priority_employer": true,
+      "lead_type": "",
+      "post_author": "",
+      "feed_name": "",
+      "published_at": "2026-12-03T22:11:46Z",
+      "posting_age_days": 2,
+      "posting_age_analysis": {
+        "known": true,
+        "age_days": 2,
+        "category": "new",
+        "label": "NEW - APPLY QUICKLY"
+      },
+      "urgency": "NEW - APPLY QUICKLY",
+      "first_seen": "2026-10-16T10:02:11Z",
+      "experience_required": "2-4 years",
+      "german_requirement": "No German requirement detected",
+      "skill_matches": {
+        "match": [
+          "penetration testing",
+          "python",
+          "sast",
+          "secure sdlc",
+          "stakeholder communication",
+          "vulnerability management"
+        ],
+        "partial": [
+          "nist",
+          "software development"
+        ],
+        "missing": [
+          "iso 27001",
+          "rust"
+        ],
+        "nice_to_have": []
+      },
+      "mandatory_gaps": [
+        {
+          "skill": "iso 27001",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Working knowledge of security and compliance frameworks such as SOC 2, ISO 27001, or NIST"
+        },
+        {
+          "skill": "nist",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Working knowledge of security and compliance frameworks such as SOC 2, ISO 27001, or NIST"
+        },
+        {
+          "skill": "rust",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Hands-on experience with a GRC platform (e.g., Vanta, Drata, OneTrust, ServiceNow GRC, or similar)"
+        }
+      ],
+      "potential_gaps": [],
+      "optional_gaps": [],
+      "score_breakdown": {
+        "role_alignment": 12,
+        "skills": 17,
+        "experience": 15,
+        "location": 15,
+        "language": 10,
+        "seniority": 4,
+        "education": 3
+      },
+      "match_reasons": [
+        "Remote work from Germany is explicitly available.",
+        "Evidenced matches include penetration testing, python, sast, secure sdlc, stakeholder communication.",
+        "The detected experience requirement is within or close to the 2+ year profile."
+      ],
+      "warnings": [
+        "Mandatory gaps: iso 27001, nist, rust",
+        "Exposure only; do not claim deep expertise: nist, software development",
+        "Multiple explicitly mandatory skills are not evidenced"
+      ],
+      "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
+      "description_excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we're shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we're doing this while never losing our focus on our core mission – to make the internet better for people. The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren't beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute open-source software that enables people to enjoy the internet on their terms. About this team and role: The role is part of the Security Function within the broader Mozilla Infrastructure team. The Security team supports Product, Enterprise and GRC functions across the organization aligned with the miss…",
+      "full_description": "Why Mozilla?\n\nMozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we're shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we're doing this while never losing our focus on our core mission – to make the internet better for people.\n\nThe Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren't beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute open-source software that enables people to enjoy the internet on their terms.\n\nAbout this team and role:\n\nThe role is part of the Security Function within the broader Mozilla Infrastructure team. The Security team supports Product, Enterprise and GRC functions across the organization aligned with the mission to build a safe & secure internet. This role is responsible for defining, developing and helping implement a Governance, Risk and Compliance framework for both Enterprise and Product verticals. The ideal candidate will be responsible to deliver an integrated framework that aligns security, privacy, regulatory, and risk management initiatives across the organization. This is an ideal role for someone early in their GRC or security career who is curious, organized, and eager to take on a wide range of work. You’ll get broad exposure across risk, audit, and a growing set of security programs.\n\nWhat you'll do:\n\nRisk Management\n\nPerform risk assessments and process incoming risk questions and intake requests\n\nMaintain the risk register, keeping entries accurate, current, and well documented\n\nTrack risk treatment plans and follow up with owners on progress\n\nManage the exceptions and issues tracking process, including intake, documentation, expiration follow-up, and reporting\n\nSupport third-party risk activities, such as vendor assessments, questionnaire review, and tracking remediation\n\nCompliance and Audit\n\nCoordinate evidence collection from control owners and chase outstanding requests\n\nHelp prepare control owners and stakeholders for audit interviews\n\nKeep the SOC 2 system description, ISMS documentation, and Statement of Applicability (SoA) up to date\n\nTrack audit gaps and findings and drive remediation to closure with control owners\n\nSecurity Program Support\n\nHelp GRC and partner teams run governance for the Secure Software Development Lifecycle (SSDLC), including tracking adoption, gathering evidence, and maintaining supporting standards\n\nSupport data classification and data governance efforts by maintaining documentation, tracking adoption, and coordinating with data owners\n\nAssist with business impact analysis (BIA) and business continuity/disaster recovery (BC/DR) activities, including plan maintenance, exercise coordination, and follow-up on gaps\n\nTrack vulnerability management metrics and remediation status, and follow up with system owners on overdue items\n\nHelp coordinate penetration testing engagements, from scoping and scheduling through findings tracking and remediation follow-up\n\nGRC Operations and Tooling\n\nServe as an administrator for our GRC platform, including users, workflows, integrations, and reporting\n\nIdentify opportunities to streamline processes and automate repetitive GRC work\n\nHelp maintain policies, standards, and supporting documentation\n\nWhat you'll bring:\n\nExperience in cybersecurity, GRC, IT audit, or a related field (typically 2-4 years)\n\nWorking knowledge of security and compliance frameworks such as SOC 2, ISO 27001, or NIST\n\nFamiliarity with risk assessment concepts and the risk management lifecycle\n\nStrong organization and follow-through, with the ability to juggle many workstreams and deadlines at once\n\nClear written and verbal communication, and comfort working with technical and non-technical stakeholders\n\nA collaborative, curious mindset and a genuine desire to learn and take on new challenges\n\nHands-on experience with a GRC platform (e.g., Vanta, Drata, OneTrust, ServiceNow GRC, or similar)\n\nExperience supporting an audit (SOC 2, ISO 27001, or similar)\n\nExposure to any of: vulnerability management, third-party risk, BC/DR, secure development practices, or penetration test coordination\n\nScripting or automation skills (e.g., Python, SQL, or workflow tools) to improve GRC processes\n\nA relevant certification or one in progress (e.g., Security+, CISA, CISM, CISSP)\n\nWhat you'll get:\n\nGenerous performance-based bonus plans to all eligible employees—we share in our success as one team.\n\nRich medical, dental, and vision coverage.\n\nGenerous retirement contributions with 100% immediate vesting (regardless of whether you contribute).\n\nQuarterly all-company wellness days where everyone takes a pause together.\n\nCountry-specific holidays plus a day off for your birthday.\n\nOne-time home office stipend.\n\nAnnual professional development budget.\n\nQuarterly well-being stipend.\n\nConsiderable paid parental leave.\n\nEmployee referral bonus program.\n\nOther benefits (life/AD&D, disability, EAP, etc.—varies by country).\n\nAbout Mozilla \n\nMozilla exists to build the Internet as a public resource accessible to all because we believe that open and free is better than closed and controlled. When you work at Mozilla, you give yourself a chance to make a difference in the lives of Web users everywhere. And you give us a chance to make a difference in your life every single day. Join us to work on the Web as the platform and help create more opportunity and innovation for everyone online.\n\nCommitment to diversity, equity, inclusion, and belonging\n\nMozilla understands that valuing diverse creative practices and forms of knowledge are crucial to and enrich the company’s core mission. We encourage applications from everyone, including members of all equity-seeking communities, such as (but certainly not limited to) women, racialized and Indigenous persons, persons with disabilities, persons of all sexual orientations, gender identities, and expressions.\n\nWe will ensure that qualified individuals with disabilities are provided reasonable accommodations to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment, as appropriate. Please contact us at hiringaccommodation@mozilla.com to request accommodation.\n\nWe are an equal opportunity employer. We do not discriminate on the basis of race (including hairstyle and texture), religion (including religious grooming and dress practices), gender, gender identity, gender expression, color, national origin, pregnancy, ancestry, domestic partner status, disability, sexual orientation, age, genetic predisposition, medical condition, marital status, citizenship status, military or veteran status, or any other basis covered by applicable laws. Mozilla will not tolerate discrimination or harassment based on any of these characteristics or any other unlawful behavior, conduct, or purpose.\n\nGroup: C\n\n#LI-REMOTE\n\nReq ID: R3197\n\nHiring Ranges:\n\nUS Tier 1 Locations\n\n$137,000—$183,000 USD\n\nUS Tier 2 Locations\n\n$126,000—$168,000 USD\n\nUS Tier 3 Locations\n\n$116,000—$155,000 USD",
+      "skill_requirements": [
+        {
+          "skill": "iso 27001",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Working knowledge of security and compliance frameworks such as SOC 2, ISO 27001, or NIST"
+        },
+        {
+          "skill": "nist",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Working knowledge of security and compliance frameworks such as SOC 2, ISO 27001, or NIST"
+        },
+        {
+          "skill": "rust",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Hands-on experience with a GRC platform (e.g., Vanta, Drata, OneTrust, ServiceNow GRC, or similar)"
+        },
+        {
+          "skill": "penetration testing",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "Help coordinate penetration testing engagements, from scoping and scheduling through findings tracking and remediation follow-up"
+        },
+        {
+          "skill": "python",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "Scripting or automation skills (e.g., Python, SQL, or workflow tools) to improve GRC processes"
+        },
+        {
+          "skill": "sast",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "Assist with business impact analysis (BIA) and business continuity/disaster recovery (BC/DR) activities, including plan maintenance, exercise coordination, and follow-up on gaps"
+        },
+        {
+          "skill": "secure sdlc",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "Help GRC and partner teams run governance for the Secure Software Development Lifecycle (SSDLC), including tracking adoption, gathering evidence, and maintaining supporting standards"
+        },
+        {
+          "skill": "software development",
+          "profile_status": "partial",
+          "requirement": "mentioned",
+          "evidence": "Help GRC and partner teams run governance for the Secure Software Development Lifecycle (SSDLC), including tracking adoption, gathering evidence, and maintaining supporting standards"
+        },
+        {
+          "skill": "stakeholder communication",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "Clear written and verbal communication, and comfort working with technical and non-technical stakeholders"
+        },
+        {
+          "skill": "vulnerability management",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "Track vulnerability management metrics and remediation status, and follow up with system owners on overdue items"
+        }
+      ],
+      "german_analysis": {
+        "category": "none",
+        "level": "none",
+        "mandatory": false,
+        "label": "No German requirement detected",
+        "evidence": ""
+      },
+      "experience_analysis": {
+        "min_years": 2,
+        "max_years": 4,
+        "optional": false,
+        "display": "2-4 years",
+        "evidence": "Experience in cybersecurity, GRC, IT audit, or a related field (typically 2-4 years)"
+      }
+    },
+    {
+      "report_number": 10,
       "job_key": "240800e330239220c3d1",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -2096,292 +2354,6 @@
         "optional": false,
         "display": "5+ years",
         "evidence": "5+ years of demonstrated ability managing security incidents at a global scale and/or experience working in Security Operations Centers (SOC), Product Security Incident Response Teams (PSIRT), and Computer Security Incident Response Teams (CSIRT)."
-      }
-    },
-    {
-      "report_number": 10,
-      "job_key": "a66908ebd474d87a199d",
-      "status": "NEW",
-      "application_status": "NEW",
-      "score": 59,
-      "raw_score": 64,
-      "score_cap": 59,
-      "score_cap_reasons": [
-        "Mandatory experience requirement is 6+ years"
-      ],
-      "score_label": "STRETCH",
-      "title": "Senior Cyber Security Engineer",
-      "company": "1Global",
-      "location": "Berlin, Germany",
-      "location_analysis": {
-        "category": "eligible_berlin",
-        "eligible": true,
-        "score": 15,
-        "reason": "Berlin remote role",
-        "verification_required": false,
-        "score_cap": null,
-        "scope": "Berlin",
-        "work_model": "Remote"
-      },
-      "location_scope": "Berlin",
-      "working_model": "Remote",
-      "role_family": {
-        "id": "security_engineering",
-        "label": "Security Engineering",
-        "priority": 2,
-        "confidence": "high",
-        "evidence": [
-          "security engineer",
-          "cyber security engineer",
-          "security engineering",
-          "security controls",
-          "vulnerability"
-        ]
-      },
-      "seniority": {
-        "level": "senior",
-        "label": "Senior",
-        "evidence": "senior"
-      },
-      "url": "https://www.arbeitnow.com/jobs/companies/1global/senior-cyber-security-engineer-berlin-429117",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/1global/senior-cyber-security-engineer-berlin-429117",
-      "canonical_url": "https://www.arbeitnow.com/jobs/companies/1global/senior-cyber-security-engineer-berlin-429117",
-      "source": "Arbeitnow",
-      "sources": [
-        "Arbeitnow"
-      ],
-      "ats": "",
-      "priority_employer": false,
-      "lead_type": "",
-      "post_author": "",
-      "feed_name": "",
-      "published_at": "2026-12-04T09:20:18Z",
-      "posting_age_days": 0,
-      "posting_age_analysis": {
-        "known": true,
-        "age_days": 0,
-        "category": "new",
-        "label": "NEW - APPLY QUICKLY"
-      },
-      "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-12-04T15:13:01Z",
-      "experience_required": "6+ years",
-      "german_requirement": "No German requirement detected",
-      "skill_matches": {
-        "match": [
-          "penetration testing",
-          "python",
-          "security automation",
-          "stakeholder communication",
-          "vulnerability management"
-        ],
-        "partial": [
-          "aws",
-          "cloud security",
-          "incident response",
-          "network security",
-          "siem",
-          "software development"
-        ],
-        "missing": [
-          "bash",
-          "detection engineering",
-          "edr",
-          "iso 27001",
-          "powershell"
-        ],
-        "nice_to_have": []
-      },
-      "mandatory_gaps": [
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with AWS cloud security"
-        },
-        {
-          "skill": "cloud security",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with AWS cloud security"
-        },
-        {
-          "skill": "detection engineering",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with SIEM platforms, including integration of data sources, development of detection rules, configuration of alerts and dashboards"
-        },
-        {
-          "skill": "siem",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with SIEM platforms, including integration of data sources, development of detection rules, configuration of alerts and dashboards"
-        }
-      ],
-      "potential_gaps": [
-        {
-          "skill": "bash",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Python, Bash or PowerShell)"
-        },
-        {
-          "skill": "iso 27001",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Provide technical assistance to support compliance with ISO 27001, ISO 22301 and GSMA certifications"
-        },
-        {
-          "skill": "powershell",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Python, Bash or PowerShell)"
-        }
-      ],
-      "optional_gaps": [
-        {
-          "skill": "edr",
-          "profile_status": "missing",
-          "requirement": "optional",
-          "evidence": "Experience with CrowdStrike Falcon, including Falcon Exposure Management, and/or Elastic SIEM"
-        }
-      ],
-      "score_breakdown": {
-        "role_alignment": 16,
-        "skills": 14,
-        "experience": 0,
-        "location": 15,
-        "language": 10,
-        "seniority": 4,
-        "education": 5
-      },
-      "match_reasons": [
-        "Role family: Security Engineering.",
-        "Berlin remote role.",
-        "Evidenced matches include penetration testing, python, security automation, stakeholder communication, vulnerability management."
-      ],
-      "warnings": [
-        "Requests 6+ years versus approximately 2.1 years in the profile.",
-        "Mandatory gaps: aws, cloud security, detection engineering, siem",
-        "Potential gaps: bash, iso 27001, powershell",
-        "Optional gaps: edr",
-        "Exposure only; do not claim deep expertise: aws, cloud security, incident response, network security, siem, software development",
-        "Mandatory experience requirement is 6+ years"
-      ],
-      "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
-      "description_excerpt": "About Us 1GLOBAL is a technology-driven global mobile communications provider helping enterprises and consumer brands deliver seamless connectivity worldwide. Powered by a best-in-class telecom platform, proprietary eSIM technology, and its own mobile core network across 15 countries, 1GLOBAL operates as a fully regulated telecommunications provider in 43 countries. Founded in 2022, 1GLOBAL has rapidly become one of Europe's fastest-growing telecom technology companies, connecting more than 80 million people and devices globally. Our customers include leading banks, multinational enterprises, global retailers, travel companies, payment service providers, and digital-first businesses. Headquartered in the Netherlands, with R&D hubs in Lisbon, Berlin, and São Paulo, 1GLOBAL employs over 550 professionals across 16 countries. With annual revenues exceeding US$200 million and a strong track record of profitability, we continue to invest in innovation, infrastructure, and international expansion as we redefine the future of global mobile connectivity. About the Role We are looking for an experienced Senior Cyber Security Engineer to join our Cyber Defence team in Berlin. In this hands-…",
-      "full_description": "About Us\n\n1GLOBAL is a technology-driven global mobile communications provider helping enterprises and consumer brands deliver seamless connectivity worldwide. Powered by a best-in-class telecom platform, proprietary eSIM technology, and its own mobile core network across 15 countries, 1GLOBAL operates as a fully regulated telecommunications provider in 43 countries.\n\nFounded in 2022, 1GLOBAL has rapidly become one of Europe's fastest-growing telecom technology companies, connecting more than 80 million people and devices globally. Our customers include leading banks, multinational enterprises, global retailers, travel companies, payment service providers, and digital-first businesses.\n\nHeadquartered in the Netherlands, with R&D hubs in Lisbon, Berlin, and São Paulo, 1GLOBAL employs over 550 professionals across 16 countries. With annual revenues exceeding US$200 million and a strong track record of profitability, we continue to invest in innovation, infrastructure, and international expansion as we redefine the future of global mobile connectivity.\n\nAbout the Role\n\nWe are looking for an experienced Senior Cyber Security Engineer to join our Cyber Defence team in Berlin.\n\nIn this hands-on engineering role, you will help secure and continuously improve our global cloud and on-premises infrastructure. You will build and enhance security monitoring and detection capabilities, investigate and respond to security incidents, manage vulnerabilities and contribute to the security architecture of our systems and services.\n\nWe are looking for a technically strong, proactive and autonomous individual who goes beyond operating existing security tools — someone who can identify security gaps, recommend solutions and take ownership of their implementation.\n\nAbout the Responsibilities \n\nSecurity Monitoring \n\nConfigure and integrate infrastructure, applications and services with enterprise SIEM and security platforms;\n\nDevelop, maintain and optimise detection rules, custom dashboards and alerting capabilities;\n\nImprove security monitoring coverage, detection accuracy and alert quality;\n\nContribute to the migration from Elastic SIEM to CrowdStrike and the continuous development of our security tooling and capabilities.\n\nIncident Response \n\nInvestigate, categorise and respond to escalated security events and incidents, working closely with our external 24/7 security monitoring provider;\n\nLead the technical response to critical security incidents and conduct root cause analysis to drive improvements;\n\nDevelop and improve incident response playbooks, processes and automations;\n\nIdentify opportunities to strengthen detection, prevention and response capabilities.\n\nVulnerability Management \n\nManage and improve the vulnerability management programme \n\nMaintain and operate tools for host and network vulnerability scanning \n\nCollaborate with service owners and technical teams to carry out risk assessment and ensure vulnerabilities are closed within agreed timeframes \n\nThreat Management & Penetration Testing \n\nAssess emerging threats, attack techniques and vulnerabilities to evaluate their potential impact on our infrastructure and services;\n\nCoordinate the annual penetration testing programme conducted by external security specialists;\n\nReview findings, assess associated risks and coordinate remediation with relevant technical teams.\n\nSecurity Design and Architecture \n\nContribute to the security design and architecture of new and existing services across cloud and on-premises environments;\n\nProvide technical security guidance and recommendations to infrastructure, network and software engineering teams;\n\nProactively identify security gaps and propose practical, scalable solutions;\n\nDrive the implementation of security improvements in collaboration with relevant technical teams;\n\nEnsure appropriate security controls are in place to protect system and data confidentiality, availability and integrity.\n\nThird-Party Security Evaluation \n\nConduct technical evaluations of third-party products, services, and suppliers to ensure compliance with security standards and compatibility \n\nEnsure that systems are integrated and configured in a secure manner \n\nSupport for Organisation Certifications \n\nProvide technical assistance to support compliance with ISO 27001, ISO 22301 and GSMA certifications \n\nOn-Call Support \n\nThis role includes participation in an on-call rotation for the escalation of potential security issues. Employees will be expected to provide support outside regular working hours when needed. Additional compensation will be provided for on-call work. \n\nRequirements\n\nAbout You\n\nMust Have\n\n6+ years of professional experience in cybersecurity, with a strong technical and hands-on background;\n\nHands-on security engineering experience, including designing, building, integrating and improving security solutions;\n\nExperience in security architecture, with the ability to design secure solutions and provide technical security guidance to engineering teams;\n\nHands-on experience with SIEM platforms, including integration of data sources, development of detection rules, configuration of alerts and dashboards;\n\nStrong experience in security incident investigation and response;\n\nHands-on experience with AWS cloud security;\n\nExperience securing both cloud and on-premises infrastructure;\n\nStrong technical knowledge of both Linux and Windows operating systems;\n\nDeep understanding of networking and network security principles, including firewalls, intrusion detection and prevention, and encryption;\n\nExperience with host and network vulnerability scanning, vulnerability management and exposure assessment;\n\nScripting and security automation skills (e.g. Python, Bash or PowerShell);\n\nExperience supporting ISO 27001 compliance and certification requirements;\n\nProactive and solution-oriented mindset, with the ability to independently identify security gaps, recommend solutions and drive their implementation;\n\nStrong ownership, organisational skills and attention to detail, with the ability to plan, prioritise and execute multiple projects autonomously;\n\nExcellent verbal and written communication skills in English, with the ability to communicate technical risks and recommendations to both technical and non-technical stakeholders.\n\nAbility to leverage AI tools and technologies (e.g. ChatGPT, Claude, Microsoft Copilot, or similar) to improve productivity, streamline workflows, and enhance day-to-day tasks.\n\nNice to Have\n\nExperience with CrowdStrike Falcon, including Falcon Exposure Management, and/or Elastic SIEM;\n\nExperience supporting GSMA and/or ISO 22301 certification requirements;\n\nExperience coordinating external penetration testing and subsequent remediation activities.\n\nBenefits\n\nWhy 1GLOBAL?\n\nGrowth Opportunities: Advance your career in one of the fastest growing telecommunications companies, expanding over 50% year-on-year under the leadership of successful tech entrepreneurs.\n\nMajor Transaction Exposure: Be in the driver’s seat for transactions that will have an impact on the future telco industry.\n\nWork with a Talented Team: From the Board and the Founders to the Senior Management Team, you will collaborate daily with the most capable and renowned external advisors and constantly being exposed to talented and driven individuals.\n\nDynamic Work Environment: Thrive in a collaborative, fast-paced workplace where innovation is encouraged, and every contribution counts.\n\nProfessional Development: Work alongside industry experts to enhance your skills and knowledge in a cutting-edge field.\n\nInternational Experience: Gain opportunities to work in different 1GLOBAL offices around the world as you grow within the company.\n\nOpen Communication Culture: Join a team where your ideas are heard, and open dialogue is encouraged, fostering a supportive and transparent work environment.\n\nGet Things Done Attitude: Be part of a results-driven team that values efficiency, creativity, and the drive to make a tangible impact in the industry.\n\n1GLOBAL is an equal opportunity employer, we value your character as much as your talent. Diversity drives our innovation, and we offer a collaborative, dynamic, and international work environment. We are excited for you to join our mission to revolutionise connectivity globally.\n\nLegal Notice\n\nThis job advert and its content are the property of 1GLOBAL and are protected by copyright and other intellectual property rights. Copying, reproducing, republishing or distributing this advert, in whole or in part, without 1GLOBAL’s prior written consent is prohibited. 1GLOBAL reserves all rights and may take appropriate action against any unauthorised use.\n\nLegitimate 1GLOBAL vacancies only redirect candidates to its official application channels, including LinkedIn and Workable, and 1GLOBAL never charges fees or request payments as part of our recruitment process. If you are unsure whether a vacancy is genuine, please refer to 1GLOBAL careers page at ​https://www.1global.com/vacancies‌ or contact Find Jobs in Germany on Arbeitnow",
-      "skill_requirements": [
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with AWS cloud security"
-        },
-        {
-          "skill": "cloud security",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with AWS cloud security"
-        },
-        {
-          "skill": "detection engineering",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with SIEM platforms, including integration of data sources, development of detection rules, configuration of alerts and dashboards"
-        },
-        {
-          "skill": "siem",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with SIEM platforms, including integration of data sources, development of detection rules, configuration of alerts and dashboards"
-        },
-        {
-          "skill": "stakeholder communication",
-          "profile_status": "match",
-          "requirement": "mandatory",
-          "evidence": "Excellent verbal and written communication skills in English, with the ability to communicate technical risks and recommendations to both technical and non-technical stakeholders."
-        },
-        {
-          "skill": "vulnerability management",
-          "profile_status": "match",
-          "requirement": "mandatory",
-          "evidence": "Experience with host and network vulnerability scanning, vulnerability management and exposure assessment"
-        },
-        {
-          "skill": "bash",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Python, Bash or PowerShell)"
-        },
-        {
-          "skill": "incident response",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "Incident Response"
-        },
-        {
-          "skill": "iso 27001",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Provide technical assistance to support compliance with ISO 27001, ISO 22301 and GSMA certifications"
-        },
-        {
-          "skill": "network security",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "Deep understanding of networking and network security principles, including firewalls, intrusion detection and prevention, and encryption"
-        },
-        {
-          "skill": "powershell",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Python, Bash or PowerShell)"
-        },
-        {
-          "skill": "python",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "Python, Bash or PowerShell)"
-        },
-        {
-          "skill": "security automation",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "Scripting and security automation skills (e.g."
-        },
-        {
-          "skill": "software development",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "Provide technical security guidance and recommendations to infrastructure, network and software engineering teams"
-        },
-        {
-          "skill": "edr",
-          "profile_status": "missing",
-          "requirement": "optional",
-          "evidence": "Experience with CrowdStrike Falcon, including Falcon Exposure Management, and/or Elastic SIEM"
-        },
-        {
-          "skill": "penetration testing",
-          "profile_status": "match",
-          "requirement": "optional",
-          "evidence": "Experience coordinating external penetration testing and subsequent remediation activities."
-        }
-      ],
-      "german_analysis": {
-        "category": "none",
-        "level": "none",
-        "mandatory": false,
-        "label": "No German requirement detected",
-        "evidence": ""
-      },
-      "experience_analysis": {
-        "min_years": 6,
-        "max_years": null,
-        "optional": false,
-        "display": "6+ years",
-        "evidence": "6+ years of professional experience in cybersecurity, with a strong technical and hands-on background"
       }
     }
   ],

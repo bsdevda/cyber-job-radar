@@ -1,41 +1,183 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T15:13:01Z",
+  "generated_at": "2026-12-06T16:03:30Z",
   "summary": {
-    "generated_at": "2026-12-04T15:13:01Z",
+    "generated_at": "2026-12-06T16:03:30Z",
     "scoring_version": 2.2,
-    "jobs_collected": 8811,
-    "security_title_candidates": 281,
-    "prefiltered_non_security_jobs": 8530,
-    "unique_jobs_after_deduplication": 200,
-    "duplicates_removed": 81,
-    "jobs_rejected_or_below_threshold": 8719,
-    "relevant_jobs_in_current_run": 11,
-    "new_jobs": 3,
-    "updated_jobs": 0,
+    "jobs_collected": 25620,
+    "security_title_candidates": 899,
+    "prefiltered_non_security_jobs": 24721,
+    "unique_jobs_after_deduplication": 668,
+    "duplicates_removed": 231,
+    "jobs_rejected_or_below_threshold": 25374,
+    "relevant_jobs_in_current_run": 15,
+    "new_jobs": 1,
+    "updated_jobs": 5,
     "strong_matches": 0,
     "sources_checked": 8,
     "sources_failed": 0,
-    "sources_partial": 3,
-    "report_jobs": 45,
+    "sources_partial": 2,
+    "report_jobs": 43,
     "jobs_by_source": {
       "arbeitnow": 2400,
-      "remotive": 16,
+      "remotive": 14,
       "linkedin_posts": 0,
-      "greenhouse": 5995,
-      "ashby": 249,
-      "lever": 0,
-      "personio": 151,
-      "recruitee": 0
+      "greenhouse": 21266,
+      "ashby": 537,
+      "lever": 1206,
+      "personio": 188,
+      "recruitee": 9
     },
-    "employer_mode": "daily",
+    "employer_mode": "full",
     "quality_review_schema_version": 1,
     "stored_jobs_excluded_by_current_policy": 360,
-    "workflow_duration_seconds": 28.1
+    "workflow_duration_seconds": 41.8
   },
   "jobs": [
     {
       "report_number": 1,
+      "job_key": "ee26b5584b18ccd4bfad",
+      "status": "NEW",
+      "application_status": "NEW",
+      "score": 69,
+      "raw_score": 70,
+      "score_cap": 69,
+      "score_cap_reasons": [
+        "Senior title is above the profile's current 2+ years",
+        "At least one explicitly mandatory skill has exposure only"
+      ],
+      "score_label": "REVIEW",
+      "title": "Senior Platform Security Engineer",
+      "company": "vCluster Labs",
+      "location": "EMEA | United States",
+      "location_analysis": {
+        "category": "eligible_europe_remote",
+        "eligible": true,
+        "score": 13,
+        "reason": "Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country",
+        "verification_required": true,
+        "score_cap": 89,
+        "scope": "Europe remote",
+        "work_model": "Remote"
+      },
+      "location_scope": "Europe remote",
+      "working_model": "Remote",
+      "role_family": {
+        "id": "cloud_devsecops",
+        "label": "Cloud Security / DevSecOps",
+        "priority": 2,
+        "confidence": "high",
+        "evidence": [
+          "platform security",
+          "cloud security",
+          "devsecops"
+        ]
+      },
+      "seniority": {
+        "level": "senior",
+        "label": "Senior",
+        "evidence": "senior"
+      },
+      "url": "https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b",
+      "apply_url": "https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b/application",
+      "canonical_url": "https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b",
+      "source": "Ashby",
+      "sources": [
+        "Ashby"
+      ],
+      "ats": "ashby",
+      "priority_employer": true,
+      "lead_type": "",
+      "post_author": "",
+      "feed_name": "",
+      "published_at": "2026-12-04T17:41:27Z",
+      "posting_age_days": 1,
+      "posting_age_analysis": {
+        "known": true,
+        "age_days": 1,
+        "category": "new",
+        "label": "NEW - APPLY QUICKLY"
+      },
+      "urgency": "NEW - APPLY QUICKLY",
+      "first_seen": "2026-12-06T16:03:30Z",
+      "experience_required": null,
+      "german_requirement": "No German requirement detected",
+      "skill_matches": {
+        "match": [
+          "application security",
+          "threat modeling",
+          "vulnerability management"
+        ],
+        "partial": [
+          "aws",
+          "cloud security",
+          "devsecops",
+          "git",
+          "github actions"
+        ],
+        "missing": [
+          "kubernetes",
+          "rust",
+          "terraform"
+        ],
+        "nice_to_have": []
+      },
+      "mandatory_gaps": [
+        {
+          "skill": "git",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "- Pipeline and supply chain security: Hands-on experience securing GitHub pipelines and the runners and infrastructure they execute on."
+        }
+      ],
+      "potential_gaps": [
+        {
+          "skill": "kubernetes",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
+        },
+        {
+          "skill": "rust",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "We're the #1 platform for AI infrastructure, trusted by the world's fastest-growing AI cloud builders."
+        },
+        {
+          "skill": "terraform",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
+        }
+      ],
+      "optional_gaps": [],
+      "score_breakdown": {
+        "role_alignment": 16,
+        "skills": 14,
+        "experience": 10,
+        "location": 13,
+        "language": 10,
+        "seniority": 4,
+        "education": 3
+      },
+      "match_reasons": [
+        "Role family: Cloud Security / DevSecOps.",
+        "Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country.",
+        "Evidenced matches include application security, threat modeling, vulnerability management."
+      ],
+      "warnings": [
+        "Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country",
+        "Mandatory gaps: git",
+        "Potential gaps: kubernetes, rust, terraform",
+        "Exposure only; do not claim deep expertise: aws, cloud security, devsecops, git, github actions",
+        "Senior title is above the profile's current 2+ years",
+        "At least one explicitly mandatory skill has exposure only"
+      ],
+      "recommendation": "REVIEW - material seniority, language, or skill risk",
+      "description_excerpt": "As a Senior Platform Security Engineer at vCluster Labs, you aren't just running scans and filing tickets; you are building the security platform the rest of engineering stands on. Our customers install and run our licensed product in their own environments, so the security of how we build, test and release it matters as much as the code itself. You will own the security services, pipelines and guardrails that keep our infrastructure and our agents safe, and make security something every team can use without slowing down. As a Senior Platform Security Engineer, your role will include: - CVE and vulnerability management: You will own vulnerability scanning and triage across our code and artifacts such as container images, and the infrastructure and process behind it. You will partner with the owning teams on fixes, alongside the remediation automation we already have. - Pipeline security: You will secure our build and release pipelines in GitHub Actions and the runners they execute on: short-lived credentials, runner isolation and artifact provenance. Our pipelines are complex because our product is licensed and tested in many ways; you will make them safe without making them slow.…"
+    },
+    {
+      "report_number": 2,
       "job_key": "5905ac43fe0eb9144bfd",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -171,7 +313,7 @@
       "description_excerpt": "Who we are Foundation models transformed text and images. Structured data - the largest and most consequential data format in the world - stayed untouched, until now. What LLMs did for language, we're doing for tables. We pioneered tabular foundation models: TabPFN v2 was a Nature cover story, has passed 3.5M+ downloads and 7,500+ GitHub stars, and runs in production from detecting lung disease with Oxford Cancer Analytics to preventing train failures with Hitachi. The hardest problems - millions of rows, real-time inference, entirely new modalities - are still open, and no one else is working on them at this level. We're a small, highly selective team of 40+ with backgrounds from Google, DeepMind, Meta, Apple, Amazon, Jane Street, and CERN, led by Frank Hutter, Noah Hollmann, and Sauraj Gambhir, and advised by Bernhard Schölkopf and Turing Award winner Yann LeCun. In July 2026, less than 18 months after our €9M pre-seed, we joined SAP as an independent frontier AI lab - same team, mission, and open-weights models, now backed by more than €1 billion over four years. The role We're hiring our first dedicated Security Engineer to protect our technology and our customers' data. You'l…"
     },
     {
-      "report_number": 2,
+      "report_number": 3,
       "job_key": "2bdb63fd55a8fd190ab4",
       "status": "NEW",
       "application_status": "NEW",
@@ -308,7 +450,7 @@
       "description_excerpt": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable generation, building a more intelligent grid, and empowering utilities to deliver an exceptional customer experience, our operating system is transforming the industry worldwide. It’s an incredibly exciting time to work in energy. Join us on our mission to improve the lives of ONE BILLION humans within the decade and shape a cleaner, better future for everyone. Kraken Customer What we do: build the most AI-driven, innovative, forward-thinking platform for energy management. From optimizing resources to delivering cost-effective, exceptional customer experiences through advanced Customer Information Systems (CIS), billing, meter data management, CRM, and AI-driven communications, Kraken is powering the next wave of innovation in the energy industry. We're an innovative and customer-focussed company, helping to drag the utilities industry into the 21st century. Why we do it: future energy will not look like energy as we know it…"
     },
     {
-      "report_number": 3,
+      "report_number": 4,
       "job_key": "97e10fb205544ff97e76",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -431,7 +573,7 @@
       "description_excerpt": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Security Engineer, Incident Response About the job The Security Incident Response Team (SIRT) is looking for a Security Engineer who is passionate about solving Twi…"
     },
     {
-      "report_number": 4,
+      "report_number": 5,
       "job_key": "d109d27448fdf0dc0ee1",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -581,136 +723,6 @@
       ],
       "recommendation": "REVIEW - material seniority, language, or skill risk",
       "description_excerpt": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide, including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform. We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team. Named GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies, We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep readin…"
-    },
-    {
-      "report_number": 5,
-      "job_key": "855f35dfe9f06890eb91",
-      "status": "UPDATED",
-      "application_status": "NEW",
-      "score": 69,
-      "raw_score": 74,
-      "score_cap": 69,
-      "score_cap_reasons": [
-        "One explicitly mandatory skill is not evidenced"
-      ],
-      "score_label": "REVIEW",
-      "title": "Automation, IT Systems & Security Specialist (m/f/d)",
-      "company": "RobCo",
-      "location": "Munich, Germany",
-      "location_analysis": {
-        "category": "eligible_germany_remote",
-        "eligible": true,
-        "score": 15,
-        "reason": "Remote work from Germany is explicitly available",
-        "verification_required": false,
-        "score_cap": null,
-        "scope": "Germany remote",
-        "work_model": "Remote"
-      },
-      "location_scope": "Germany remote",
-      "working_model": "Remote",
-      "role_family": {
-        "id": "security_engineering",
-        "label": "Security Engineering",
-        "priority": 2,
-        "confidence": "medium",
-        "evidence": [
-          "security architecture"
-        ]
-      },
-      "seniority": {
-        "level": "mid_unspecified",
-        "label": "Mid-level or unspecified",
-        "evidence": "No explicit seniority marker in title"
-      },
-      "url": "https://www.arbeitnow.com/jobs/companies/robco/automation-it-systems-security-specialist-munich-215510",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/robco/automation-it-systems-security-specialist-munich-215510",
-      "canonical_url": "https://www.arbeitnow.com/jobs/companies/robco/automation-it-systems-security-specialist-munich-215510",
-      "source": "Arbeitnow",
-      "sources": [
-        "Arbeitnow"
-      ],
-      "ats": "",
-      "priority_employer": false,
-      "lead_type": "",
-      "post_author": "",
-      "feed_name": "",
-      "published_at": "2026-11-02T18:40:13Z",
-      "posting_age_days": 2,
-      "posting_age_analysis": {
-        "known": true,
-        "age_days": 2,
-        "category": "new",
-        "label": "NEW - APPLY QUICKLY"
-      },
-      "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-11-03T14:31:48Z",
-      "experience_required": null,
-      "german_requirement": "German is preferred/nice-to-have",
-      "skill_matches": {
-        "match": [],
-        "partial": [
-          "aws",
-          "network security",
-          "nist"
-        ],
-        "missing": [
-          "rust",
-          "secrets management",
-          "system administration"
-        ],
-        "nice_to_have": []
-      },
-      "mandatory_gaps": [
-        {
-          "skill": "nist",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Several years of experience in system administration, network architecture, or IT security in cloud environments"
-        },
-        {
-          "skill": "system administration",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Several years of experience in system administration, network architecture, or IT security in cloud environments"
-        }
-      ],
-      "potential_gaps": [
-        {
-          "skill": "rust",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "AWS, Zero Trust principles)"
-        },
-        {
-          "skill": "secrets management",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Ensuring highest standards in Identity & Access Management (IAM), SSO, and secrets management"
-        }
-      ],
-      "optional_gaps": [],
-      "score_breakdown": {
-        "role_alignment": 16,
-        "skills": 9,
-        "experience": 10,
-        "location": 15,
-        "language": 9,
-        "seniority": 10,
-        "education": 5
-      },
-      "match_reasons": [
-        "Role family: Security Engineering.",
-        "Remote work from Germany is explicitly available."
-      ],
-      "warnings": [
-        "Mandatory gaps: nist, system administration",
-        "Potential gaps: rust, secrets management",
-        "Exposure only; do not claim deep expertise: aws, network security, nist",
-        "One explicitly mandatory skill is not evidenced"
-      ],
-      "recommendation": "REVIEW - material seniority, language, or skill risk",
-      "description_excerpt": "About the Role at RobCo RobCo is building the category of Autonomous Industrial Robotics and we're doing it fast. We believe that automating the ordinary frees humans to do the extraordinary, and we're building the end-to-end robotics infrastructure to make that possible - hardware, software, and AI in one stack that just works. At RobCo, we automate the ordinary, so humans can do the extraordinary. To achieve this, we are looking for an ambitious Automation, IT Systems & Security Specialist (m/f/d) to help us establish RobCo as leading provider of automation solutions. In this key role, you act as the architect and guardian of our internal IT infrastructure. Your focus is not on maintaining the status quo, but on building a highly secure, automated, and scalable system landscape. You eliminate manual effort through intelligent IT automation and ensure that our network and security architecture keeps pace with our global growth. Your Responsibilities Design and implementation of a secure, cloud-aligned IT and network landscape (e.g. AWS, Zero Trust principles) Ensuring highest standards in Identity & Access Management (IAM), SSO, and secrets management Protection of endpoints and…"
     },
     {
       "report_number": 6,
@@ -1008,7 +1020,7 @@
     {
       "report_number": 8,
       "job_key": "ecaf28ae20339d26ce75",
-      "status": "NEW",
+      "status": "UPDATED",
       "application_status": "NEW",
       "score": 62,
       "raw_score": 62,
@@ -1057,10 +1069,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-12-04T12:40:13Z",
-      "posting_age_days": 0,
+      "posting_age_days": 2,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 0,
+        "age_days": 2,
         "category": "new",
         "label": "NEW - APPLY QUICKLY"
       },
@@ -1101,6 +1113,138 @@
     },
     {
       "report_number": 9,
+      "job_key": "697670f71dcd9793a00c",
+      "status": "UPDATED",
+      "application_status": "NEW",
+      "score": 59,
+      "raw_score": 76,
+      "score_cap": 59,
+      "score_cap_reasons": [
+        "Multiple explicitly mandatory skills are not evidenced"
+      ],
+      "score_label": "STRETCH",
+      "title": "Senior Security GRC Engineer",
+      "company": "Mozilla",
+      "location": "Remote Germany",
+      "location_analysis": {
+        "category": "eligible_germany_remote",
+        "eligible": true,
+        "score": 15,
+        "reason": "Remote work from Germany is explicitly available",
+        "verification_required": false,
+        "score_cap": null,
+        "scope": "Germany remote",
+        "work_model": "Remote"
+      },
+      "location_scope": "Germany remote",
+      "working_model": "Remote",
+      "role_family": {
+        "id": "it_audit_grc",
+        "label": "IT Audit / GRC",
+        "priority": 3,
+        "confidence": "high",
+        "evidence": [
+          "grc",
+          "iso 27001",
+          "risk assessment",
+          "compliance"
+        ]
+      },
+      "seniority": {
+        "level": "senior",
+        "label": "Senior",
+        "evidence": "senior"
+      },
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8122100",
+      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8122100",
+      "canonical_url": "https://job-boards.greenhouse.io/mozilla/jobs/8122100",
+      "source": "Greenhouse",
+      "sources": [
+        "Arbeitnow",
+        "Greenhouse"
+      ],
+      "ats": "greenhouse",
+      "priority_employer": true,
+      "lead_type": "",
+      "post_author": "",
+      "feed_name": "",
+      "published_at": "2026-12-03T22:11:46Z",
+      "posting_age_days": 2,
+      "posting_age_analysis": {
+        "known": true,
+        "age_days": 2,
+        "category": "new",
+        "label": "NEW - APPLY QUICKLY"
+      },
+      "urgency": "NEW - APPLY QUICKLY",
+      "first_seen": "2026-10-16T10:02:11Z",
+      "experience_required": "2-4 years",
+      "german_requirement": "No German requirement detected",
+      "skill_matches": {
+        "match": [
+          "penetration testing",
+          "python",
+          "sast",
+          "secure sdlc",
+          "stakeholder communication",
+          "vulnerability management"
+        ],
+        "partial": [
+          "nist",
+          "software development"
+        ],
+        "missing": [
+          "iso 27001",
+          "rust"
+        ],
+        "nice_to_have": []
+      },
+      "mandatory_gaps": [
+        {
+          "skill": "iso 27001",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Working knowledge of security and compliance frameworks such as SOC 2, ISO 27001, or NIST"
+        },
+        {
+          "skill": "nist",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Working knowledge of security and compliance frameworks such as SOC 2, ISO 27001, or NIST"
+        },
+        {
+          "skill": "rust",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Hands-on experience with a GRC platform (e.g., Vanta, Drata, OneTrust, ServiceNow GRC, or similar)"
+        }
+      ],
+      "potential_gaps": [],
+      "optional_gaps": [],
+      "score_breakdown": {
+        "role_alignment": 12,
+        "skills": 17,
+        "experience": 15,
+        "location": 15,
+        "language": 10,
+        "seniority": 4,
+        "education": 3
+      },
+      "match_reasons": [
+        "Remote work from Germany is explicitly available.",
+        "Evidenced matches include penetration testing, python, sast, secure sdlc, stakeholder communication.",
+        "The detected experience requirement is within or close to the 2+ year profile."
+      ],
+      "warnings": [
+        "Mandatory gaps: iso 27001, nist, rust",
+        "Exposure only; do not claim deep expertise: nist, software development",
+        "Multiple explicitly mandatory skills are not evidenced"
+      ],
+      "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
+      "description_excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we're shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we're doing this while never losing our focus on our core mission – to make the internet better for people. The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren't beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute open-source software that enables people to enjoy the internet on their terms. About this team and role: The role is part of the Security Function within the broader Mozilla Infrastructure team. The Security team supports Product, Enterprise and GRC functions across the organization aligned with the miss…"
+    },
+    {
+      "report_number": 10,
       "job_key": "240800e330239220c3d1",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1243,9 +1387,9 @@
       "description_excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people. The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute open-source software that enables people to enjoy the internet on their terms. About this team and role: Mozilla is looking for an Incident Responder to monitor and mitigate attacks across Mozilla’s products and services. In this position, you will be a part of a flexible team responsible for handling se…"
     },
     {
-      "report_number": 10,
+      "report_number": 11,
       "job_key": "a66908ebd474d87a199d",
-      "status": "NEW",
+      "status": "UPDATED",
       "application_status": "NEW",
       "score": 59,
       "raw_score": 64,
@@ -1300,10 +1444,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-12-04T09:20:18Z",
-      "posting_age_days": 0,
+      "posting_age_days": 2,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 0,
+        "age_days": 2,
         "category": "new",
         "label": "NEW - APPLY QUICKLY"
       },
@@ -1416,7 +1560,7 @@
       "description_excerpt": "About Us 1GLOBAL is a technology-driven global mobile communications provider helping enterprises and consumer brands deliver seamless connectivity worldwide. Powered by a best-in-class telecom platform, proprietary eSIM technology, and its own mobile core network across 15 countries, 1GLOBAL operates as a fully regulated telecommunications provider in 43 countries. Founded in 2022, 1GLOBAL has rapidly become one of Europe's fastest-growing telecom technology companies, connecting more than 80 million people and devices globally. Our customers include leading banks, multinational enterprises, global retailers, travel companies, payment service providers, and digital-first businesses. Headquartered in the Netherlands, with R&D hubs in Lisbon, Berlin, and São Paulo, 1GLOBAL employs over 550 professionals across 16 countries. With annual revenues exceeding US$200 million and a strong track record of profitability, we continue to invest in innovation, infrastructure, and international expansion as we redefine the future of global mobile connectivity. About the Role We are looking for an experienced Senior Cyber Security Engineer to join our Cyber Defence team in Berlin. In this hands-…"
     },
     {
-      "report_number": 11,
+      "report_number": 12,
       "job_key": "2e0bc4a58933748effd2",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1569,7 +1713,7 @@
       "description_excerpt": "Support us in designing the insurance experience of the future. As an IT Security Engineer you own IT Security Operations at getolo end to end: running our detection and response capability day to day, keeping endpoints and infrastructure hardened, and driving incidents, vulnerabilities and findings to closure. Security operations is the core of this role. Beyond it, you bring an operator's perspective into how we design systems and into our governance work, to ensure control effectiveness. This is a full-time hybrid role, with 1–2 days per week working from our Berlin office. Requirements Your Mission Security Operations - your primary function Run and continuously improve our SIEM: log source onboarding, detection rules, tuning, alert quality Automate orchestration and response with SOAR Operate endpoint protection across our fleet Triage and manage alerts, driving them to closure or escalation Lead incident management from detection through containment, recovery and post-incident review Detect and remediate configuration drift against hardening baselines; run technical audits Oversee vulnerability management: scanning, prioritisation, and remediation tracking with IT and engine…"
     },
     {
-      "report_number": 12,
+      "report_number": 13,
       "job_key": "426ffd439b99ee250e0f",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1725,7 +1869,7 @@
       "description_excerpt": "Job Details Location: Warsaw, Berlin or Vienna Stack: Kubernetes, Terraform/OpenTofu, Helm, Kyverno/OPA, GitHub Actions, Cloud IAM Contract: B2B (Poland), Full-Time (Vienna or Berlin) 🚀 Join fiskaly! Help Us Build Trust in Compliance & Security Our squads ship fast, with AI-assisted tooling, on a regulated fiscalization platform that customers trust with their compliance. We want security to keep pace with that speed, not stand in front of it. We are looking for a Senior Security Engineer (Application & Platform Security) to be our founding security engineer in a company of about 150 people. This is a builder's role: you will write the controls that make the secure path the fast path, then prove they work. 💼 The Role As a Senior individual contributor, you will own the secure baseline for cloud, Kubernetes and application delivery, and you will express it as code rather than documents. You will bring threat modelling into squad design reviews, buy and steer external testing, and act as our named security incident commander. You will work closely with Compliance by supplying the technical facts they need, while the regulatory relationship stays with them. You will have read access…"
     },
     {
-      "report_number": 13,
+      "report_number": 14,
       "job_key": "32c54022816bcac2a151",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1911,7 +2055,7 @@
       "description_excerpt": "About Kestra Kestra is the universal orchestration platform: open source, declarative, and designed to orchestrate data pipelines, IT automation, business workflows, and AI/agentic systems. Trusted by over 10,000 organizations worldwide, including JPMorgan Chase, Bloomberg, FILA, and Crédit Agricole, Kestra orchestrates mission-critical workloads at scale. The open-source project has close to 30,000 GitHub stars, hundreds of contributors, and a fast-growing global community. About the role Kestra runs arbitrary, user-defined code at scale. Our users write workflows that execute scripts, containers, and queries against their own production systems, through hundreds of community-built plugins, on a platform whose entire source code is public. That is an unusually rich attack surface, and securing it is a genuinely hard engineering problem rather than a checklist exercise. You would be our first dedicated security hire. We're looking for a Senior Security Engineer to own and elevate the end-to-end security posture of our platform, infrastructure, and open-source ecosystem. This is a unique, hybrid role for someone who excels at both sides of security: actively breaking systems to fin…"
     },
     {
-      "report_number": 14,
+      "report_number": 15,
       "job_key": "087704670964d9ee0b7d",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1966,10 +2110,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-10-13T13:48:21Z",
-      "posting_age_days": 50,
+      "posting_age_days": 54,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 50,
+        "age_days": 54,
         "category": "older",
         "label": "OLDER POSTING - VERIFY ACTIVE"
       },
@@ -2054,12 +2198,12 @@
         "Mandatory experience requirement is 5+ years"
       ],
       "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
-      "description_excerpt": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact. Since our founding in 2019, we’ve grown into a diverse team of over 260 - working across Europe and the US, connected by a shared builder spirit and with our centre of gravity in Berlin. Along the way, we’ve: - Cultivated a community of more than 650,000 active developers and builders - Earned 190K+ GitHub stars, making us one of the world’s Top 40 most popular projects - Backed by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us to a $5.2bn valuation That’s the company we’ve built. Now we’d love to see what you can build. If you’re applying, try n8n out - whether you’re technical or not - and share a screenshot of your first workflow with us. The easiest place to start is here: app.n8n.cloud/register http://app.n8n.c…"
+      "description_excerpt": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact. Since our founding in 2019, we’ve grown into a diverse team of over 450 - working across Europe and the US, connected by a shared builder spirit and with our centre of gravity in Berlin. Along the way, we’ve: - Cultivated a community of more than 650,000 active developers and builders - Earned 210K+ GitHub stars, making us one of the world’s Top 40 most popular projects - Backed by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us to a $5.2bn valuation - Built an awesome culture (check out our latest offsite https://www.youtube.com/watch?v=BepFjeYpV2k&feature=youtu.be) That’s the company we’ve built. Now we’d love to see what you can build. If you’re applying, try n8n out - whether you’re technical or not - and share a…"
     },
     {
-      "report_number": 15,
+      "report_number": 16,
       "job_key": "ca9c56a648ac858e734d",
-      "status": "NEW",
+      "status": "UPDATED",
       "application_status": "NEW",
       "score": 53,
       "raw_score": 53,
@@ -2108,10 +2252,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-12-04T12:40:13Z",
-      "posting_age_days": 0,
+      "posting_age_days": 2,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 0,
+        "age_days": 2,
         "category": "new",
         "label": "NEW - APPLY QUICKLY"
       },
@@ -2148,7 +2292,7 @@
       "description_excerpt": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). Once translation is complete, native testers review the localized pages on a staging version of the site (user acceptance testing) before launch. What you'll do Check translated technical pages in context on the staging site: AI research articles, engineering posts and cybersecurity and threat intelligence reports. Spot and log issues with technical accuracy, terminology, truncation, layout and untranslated text. Describe each issue clearly so it can be fixed quickly. What we're looking for Native speaker of one of the target locales above, in that exact regional variant. Background in AI/ML, data science or cybersecurity. Translation experience is welcome but not required for this role. Attention to detail and experience with QA, testing or reviewing web content is a plus. Project details Workload: around 28 hours over about 5 working days, at roughly 7 hours per day. Location: fully remote, on a staging version of the website. AI is changing how the world communica…"
     },
     {
-      "report_number": 16,
+      "report_number": 17,
       "job_key": "4bc13b238d5a17d93580",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -2263,7 +2407,7 @@
       "description_excerpt": "PREVENTION ANALYST - PENTESTING About this role We are looking for a Prevention Analyst - Pentester, to join our Prevention track. An attacker does not look at one server in isolation. They look at everything a company exposes to the internet and work out where to start. You will do the same for our clients, taking the attacker’s view of their external attack surface, seeing what an attacker sees, and doing what an attacker would do next. That means reading the story behind an attack surface. A forgotten subdomain, an old login portal, and a misconfigured mail server may each look minor on their own. Together they can show how an organisation has grown, where its blind spots are, and where someone could get in. When you find a potential weak point, you dig into it technically to find out how far an attacker could actually go. This is not a classic penetration testing role. The deep dive draws on pentest methodology and expertise, but it is not a full pentest, and you will not spend your weeks writing long reports. We focus on finding the high impact vulnerabilities that need attention now and getting them to the client in a form they can act on. This is for someone with hands on p…"
     },
     {
-      "report_number": 17,
+      "report_number": 18,
       "job_key": "2f29ad78138db41e371d",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -2362,7 +2506,7 @@
       "description_excerpt": "Responsibilities Support EU cybersecurity compliance for robotic products, including CRA, RED, and applicable cybersecurity standards. Coordinate cybersecurity testing and conformity assessments with external laboratories and certification bodies. Work with R&D teams to assess cybersecurity risks, review test findings, and follow up on corrective actions. Prepare and maintain compliance documentation, risk assessments, and test reports, while tracking relevant regulatory updates. Qualifications Bachelor's degree in Computer Science, Cybersecurity, Electrical Engineering, Automation, or a related field. 2+ years of experience in product cybersecurity, security testing, compliance, or certification. Good understanding of network security, authentication, access control, and common cybersecurity vulnerabilities. Familiarity with embedded systems, IoT devices, or connected products and their security risks. Ability to interpret security test results and independently coordinate issue resolution with R&D teams and external partners. Business-fluent in English and Chinese, both spoken and written Preferred Qualifications Familiarity with EU cybersecurity regulations and standards, such…"
     },
     {
-      "report_number": 18,
+      "report_number": 19,
       "job_key": "729a044bba71f5b2b24a",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -2467,7 +2611,7 @@
       "description_excerpt": "About the opportunity We are seeking an Internal IT Auditor to conduct the full IT audit cycle, ensuring operational effectiveness, reliability, and regulatory compliance across our internal IT environments and critical ICT third-party ecosystems. Our Internal Audit team provides independent assurance over risk and control management, and follows proactive risk mitigation and robust governance to safeguard our digital banking environment. This is a unique opportunity to play a pivotal role in shaping our IT resilience, where you will engage directly with internal architecture teams and critical external vendors to navigate the evolving landscape of digital banking and European financial regulations. In this role, you will: Execute the full audit cycle: Perform comprehensive risk and control management over IT operations to ensure effectiveness, reliability, and adherence to established professional and regulatory standards. Audit critical ICT services & vendors: Lead audits of third-party vendors, outsourced service providers, and cloud infrastructures, evaluating their control environments and how internal processes govern these external services. Analyze data and IT processes: O…"
     },
     {
-      "report_number": 19,
+      "report_number": 20,
       "job_key": "9ba7cf301be480a6ff9f",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -2523,10 +2667,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-11-30T10:19:50Z",
-      "posting_age_days": 4,
+      "posting_age_days": 6,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 4,
+        "age_days": 6,
         "category": "recent",
         "label": "RECENT"
       },
@@ -2597,7 +2741,7 @@
       "description_excerpt": "THE OPPORTUNITY Join our Global IT Infrastructure team and take ownership of security operations that protect NavVis worldwide. You’ll lead detection and incident response across corporate IT and SaaS environments, working hand-in-hand with Service Delivery, Cloud Infrastructure Engineering, and our Cloud Infrastructure Engineer. This is an hands-on role where you’ll make real impact—investigating threats, driving improvements, and shaping security processes. No ticket forwarding, no passive coordination—just meaningful responsibility and the chance to build a security posture you can be proud of. If you thrive on solving complex problems, love staying ahead of emerging threats, and want to safeguard technology that powers the future of spatial intelligence, we want to hear from you! HOW YOU WILL MAKE AN IMPACT Lead security incident response and drive continuous improvements. Own Microsoft Defender, email security, and phishing protection. Strengthen network security with IT Ops: firewalls, VPNs, segmentation. Manage vulnerability scanning, remediation, and risk reporting. Govern access reviews and enforce least privileges. Run ISO 27001 & SOC 2 audits and coordinate via Vanta. S…"
     },
     {
-      "report_number": 20,
+      "report_number": 21,
       "job_key": "b420e12f1f07d8e20c57",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -2651,10 +2795,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-10-30T13:09:26Z",
-      "posting_age_days": 35,
+      "posting_age_days": 37,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 35,
+        "age_days": 37,
         "category": "older",
         "label": "OLDER POSTING - VERIFY ACTIVE"
       },
@@ -2720,7 +2864,7 @@
       "description_excerpt": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people. The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute open-source software that enables people to enjoy the internet on their terms. What you’ll do: Design, build and implement security and hardening features for enterprise users: Design, implement, test, and ship cutting-edge security features that strengthen Firefox’s security posture. Advance Firefox’s s…"
     },
     {
-      "report_number": 21,
+      "report_number": 22,
       "job_key": "521c71dc83dfa3787db3",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -2774,10 +2918,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-10-16T09:23:08Z",
-      "posting_age_days": 49,
+      "posting_age_days": 51,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 49,
+        "age_days": 51,
         "category": "older",
         "label": "OLDER POSTING - VERIFY ACTIVE"
       },
@@ -2870,7 +3014,7 @@
       "description_excerpt": "About Staffbase We inspire people to achieve great things together. Our mission is to help organizations unlock the power of inspirational communication with the first AI-native Employee Experience Platform. Our industry-leading and award-winning agentic AI communications channels - intranet, employee app and email solutions - create engaging experiences that connect and empower employees. Headquartered in Chemnitz, Germany and New York City, with offices in Berlin, London, Sydney, Tokyo, Prague, and Minneapolis–St. Paul, our diverse team of 550+ employees supports 1,500+ customers—reaching over 14 million employees—in transforming their employee experience. We are proud to be a Unicorn company—privately valued at over $1 billion—demonstrating strong growth, innovation, and lasting impact in our industry. Together, we’re shaping the future of workplace communication. At Staffbase, security is at the heart of everything we build. Our Product Security team helps keep our products and customer data secure while enabling engineering teams across the company. We believe the best security work happens when people bring their authentic selves and diverse perspectives to the table and we’…"
     },
     {
-      "report_number": 22,
+      "report_number": 23,
       "job_key": "1d8705aa550b912143d8",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -2879,7 +3023,7 @@
       "score_cap": 69,
       "score_cap_reasons": [
         "At least one explicitly mandatory skill has exposure only",
-        "Posting is 63 days old; verify that it is active"
+        "Posting is 65 days old; verify that it is active"
       ],
       "score_label": "REVIEW",
       "title": "Associate Security Engineer",
@@ -2925,10 +3069,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-10-02T09:11:35Z",
-      "posting_age_days": 63,
+      "posting_age_days": 65,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 63,
+        "age_days": 65,
         "category": "older",
         "label": "OLDER POSTING - VERIFY ACTIVE"
       },
@@ -3011,13 +3155,13 @@
         "Potential gaps: edr",
         "Exposure only; do not claim deep expertise: aws, cloud security, docker, incident response, nist, siem",
         "At least one explicitly mandatory skill has exposure only",
-        "Posting is 63 days old; verify that it is active"
+        "Posting is 65 days old; verify that it is active"
       ],
       "recommendation": "REVIEW - material seniority, language, or skill risk",
       "description_excerpt": "KAYAK, part of Booking Holdings (NASDAQ: BKNG), is a leading travel search engine. With billions of queries across our platforms, we help people find their perfect flight, stay, rental car and vacation package. We're also transforming business travel with a new corporate travel solution, KAYAK for Business. As an employee of KAYAK, you will be part of a travel company that operates a portfolio of global metasearch brands including momondo, Cheapflights and HotelsCombined, among others. From start-up to industry leader, innovation is in our DNA and every employee has an opportunity to make their mark. Our focus is on building the best travel search engine to make it easier for everyone to experience the world. Security at KAYAK is a team effort — we protect the people, systems, and data that power travel for millions of users worldwide, and we do it by working closely with engineering, operations, and product teams. As an Associate Security Engineer, you will help to drive our vulnerability management program while contributing across multiple security domains in a collaborative, globally distributed environment. You can find more information about our security program at https://w…"
     },
     {
-      "report_number": 23,
+      "report_number": 24,
       "job_key": "7b0d6c3d4e6e28bcffe8",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -3214,7 +3358,7 @@
       "description_excerpt": "What we are looking for You should have solid experience in DevSecOps, security engineering or cloud engineering, a strong understanding of secure software delivery and the ability to implement improvements directly in code, infrastructure and pipelines. We are looking for someone who proactively investigates emerging threats, takes ownership of our DevSecOps tooling and works closely with engineering teams to resolve vulnerabilities and strengthen security across development and operations. If you match most of these requirements rather than every single one, we still encourage you to apply. Your Responsibilities: Proactively monitor emerging vulnerabilities, CVEs, and vendor advisories, assess their relevance to our applications and infrastructure, and initiate appropriate action. Drive vulnerability remediation from investigation to verified deployment, prioritizing critical exposure and coordinating fixes with the responsible engineering teams. Implement patches, dependency upgrades, infrastructure changes, and temporary mitigations directly alongside our developers. Own and evolve our DevSecOps toolchain, including tool evaluation, implementation, integration, operation, main…"
     },
     {
-      "report_number": 24,
+      "report_number": 25,
       "job_key": "d9699e27b74c8e9faeb8",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -3339,7 +3483,7 @@
       "description_excerpt": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in annual purchase volume, and we help everyone from a solo developer to the OpenAI mobile team understand and grow their revenue. We're a remote-first team of 180+ people across 30+ countries, guided by values we actually practice: Customer Obsession, Always Be Shipping, Own It, and Balance. This isn't the right fit for everyone. The systems you’ll build here manage billions of dollars and touch hundreds of millions of end users, and we don’t take that lightly. You'll be expected to work hard and hold a high bar for what you ship, alongside some of the sharpest, most driven people you've worked with. If that sounds energizing rather than exhausting, keep reading. The role: We are looking for a Senior, proactive Application Security Engineer to work closely with engineering teams, PMs and external parties to ensure that RevenueCat's products are secure. RevenueCat has a fast-shipping culture. Your mission is t…"
     },
     {
-      "report_number": 25,
+      "report_number": 26,
       "job_key": "20d0eaa3f9871a4e6032",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -3453,7 +3597,7 @@
       "description_excerpt": "About Huzzle At Huzzle, we connect talented professionals with exciting career opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our client network includes growing startups, digital agencies, SaaS businesses, and technology-driven companies across sectors such as MarTech, FinTech, EdTech, and eCommerce. Rather than following the traditional outsourcing model, we place you directly within innovative companies, where you become a valued member of their team. Job Summary We are looking for an experienced and results-driven Business Development Representative (BDR) with a proven background in the cybersecurity industry to join a growing international technology company. In this role, you will be responsible for identifying new business opportunities, engaging key decision-makers, and generating qualified sales meetings through strategic outbound prospecting. The ideal candidate understands the cybersecurity landscape, can confidently communicate technical value propositions, and has experience selling cybersecurity solutions to B2B customers. Previous experience working in cybersecurity sales is a strict requirement for this position. Key Responsibi…"
     },
     {
-      "report_number": 26,
+      "report_number": 27,
       "job_key": "022b02e42c40ff735dbc",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -3509,10 +3653,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-11-18T13:45:47Z",
-      "posting_age_days": 13,
+      "posting_age_days": 18,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 13,
+        "age_days": 18,
         "category": "current",
         "label": "OPEN FOR REVIEW"
       },
@@ -3582,7 +3726,7 @@
       "description_excerpt": "HELP US CHANGE THE WAY THE WORLD WORKS BUILD SOMETHING THAT MATTERS. Langdock exists to change the way the world works, bridging the gap between what technology can do and what people actually do with it. We bring all leading AI models into one secure, model-agnostic platform and make them usable across entire organizations. Over 10,000 companies use our platform every day, from fast-growing startups to some of Europe's largest enterprises. Their employees open Langdock to draft strategies, analyze documents, or automate workflows - helping them to work smarter, think more creatively, and reach their full potential. ABOUT THE ROLE We’re hiring a hands-on (Senior) Security Engineer to strengthen the security of Langdock’s product, infrastructure, and internal systems. Your primary focus will be application and infrastructure security. You’ll work closely with our CTO and engineering teams to identify risks, assess our defenses, and drive practical improvements. You’ll coordinate penetration tests, triage incoming vulnerability reports, and make sure findings turn into lasting fixes. You should be comfortable getting into technical details, challenging assumptions, and helping engin…"
     },
     {
-      "report_number": 27,
+      "report_number": 28,
       "job_key": "0630fc42b3e6b7bdfda7",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -3742,7 +3886,7 @@
       "description_excerpt": "Superhuman offers a dynamic hybrid working model for this role. This flexible approach gives team members the best of both worlds: plenty of focus time along with in-person collaboration that builds trust, sparks innovation, and strengthens team culture. About Superhuman Superhuman is an AI productivity suite that makes AI work for everyone. Over 40 million people rely on it daily to get work done. A recognized leader in productivity tools, Superhuman is the maker of popular products including Docs, Fathom, Go, GPTZero, Grammarly, and Mail. The newest product, Superhuman Go, builds on Grammarly’s ability to deliver help everywhere people work. It lets anyone build proactive agents that act as teammates across more than 1 million apps and websites, without changing how they work. Learn more at superhuman.com. The Opportunity We're looking for a Security Engineer to join our Detection & Response Team to achieve our ambitious goals. This role will contribute to our D&R team as hands-on practitioner across incident response, detection engineering, threat hunting, and threat intelligence. You'll plan, execute, and debrief complex security operations, leveraging those insights to enhanc…"
     },
     {
-      "report_number": 28,
+      "report_number": 29,
       "job_key": "465abfb3dbed7cffd989",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -3883,141 +4027,6 @@
       ],
       "recommendation": "REVIEW - material seniority, language, or skill risk",
       "description_excerpt": "Few people get to build a bank from scratch. Even fewer get to build one at a moment when banking itself is being reinvented. The Dollar is the best product in the history of the world - there is infinite global demand. But international fintechs and banks are left with two unsatisfying options to choose from: Either build on legacy correspondent banks that are slow and unreliable, or interface with middleware providers that neither move nor hold the dollars directly, but instead rely on underlying legacy banks themselves. At Augustus, we collapse the stack by combining two things: A real, national bank charter (in organization), and Marble, our proprietary core banking system, built around intelligence, made of code. We are a group of ex-founders, founding employees of unicorns, and people who dropped out of university because they believe this is an industry and career defining opportunity. We are backed with more than $200M from Peter Thiel's Valar Ventures, Tiger Global, Hummingbird, QED, Creandum, and the founders of Nubank, Ramp, Deel, Circle, Fluidstack, Fuse, and Etched. We are regulated in Europe and live with Euro and Stablecoin clearing today. Now, we are building the U…"
-    },
-    {
-      "report_number": 29,
-      "job_key": "f1489c63de612c3b7228",
-      "status": "SEEN_BEFORE",
-      "application_status": "NEW",
-      "score": 69,
-      "raw_score": 83,
-      "score_cap": 69,
-      "score_cap_reasons": [
-        "Senior title is above the profile's current 2+ years",
-        "One explicitly mandatory skill is not evidenced"
-      ],
-      "score_label": "REVIEW",
-      "title": "Senior Penetration Tester API, Web & Cloud – 6 Months Contract (all genders)",
-      "company": "Distribusion Technologies",
-      "location": "Berlin, Germany",
-      "location_analysis": {
-        "category": "eligible_berlin",
-        "eligible": true,
-        "score": 15,
-        "reason": "Berlin remote role",
-        "verification_required": false,
-        "score_cap": null,
-        "scope": "Berlin",
-        "work_model": "Remote"
-      },
-      "location_scope": "Berlin",
-      "working_model": "Remote",
-      "role_family": {
-        "id": "penetration_testing",
-        "label": "Penetration Testing / VAPT",
-        "priority": 1,
-        "confidence": "high",
-        "evidence": [
-          "penetration tester",
-          "penetration test",
-          "burp suite"
-        ]
-      },
-      "seniority": {
-        "level": "senior",
-        "label": "Senior",
-        "evidence": "senior"
-      },
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-penetration-tester-api-web-cloud-6-months-contract-all-genders-berlin-394866",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-penetration-tester-api-web-cloud-6-months-contract-all-genders-berlin-394866",
-      "canonical_url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-penetration-tester-api-web-cloud-6-months-contract-all-genders-berlin-394866",
-      "source": "Arbeitnow",
-      "sources": [
-        "Arbeitnow"
-      ],
-      "ats": "",
-      "priority_employer": false,
-      "lead_type": "",
-      "post_author": "",
-      "feed_name": "",
-      "published_at": "2026-11-05T12:20:12Z",
-      "posting_age_days": 1,
-      "posting_age_analysis": {
-        "known": true,
-        "age_days": 1,
-        "category": "new",
-        "label": "NEW - APPLY QUICKLY"
-      },
-      "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-11-05T14:51:46Z",
-      "experience_required": null,
-      "german_requirement": "No German requirement detected",
-      "skill_matches": {
-        "match": [
-          "api security",
-          "burp suite",
-          "owasp",
-          "owasp api security",
-          "penetration testing",
-          "python",
-          "remediation guidance",
-          "security testing"
-        ],
-        "partial": [
-          "ci/cd"
-        ],
-        "missing": [
-          "go",
-          "kubernetes"
-        ],
-        "nice_to_have": []
-      },
-      "mandatory_gaps": [
-        {
-          "skill": "go",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "You are fluent with Burp Suite Pro (or similar) and write your own scripts and tooling (Python, Go or similar)."
-        }
-      ],
-      "potential_gaps": [],
-      "optional_gaps": [
-        {
-          "skill": "ci/cd",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "You are comfortable assessing cloud and container environments (GCP preferred, Kubernetes) and CI/CD pipelines."
-        },
-        {
-          "skill": "kubernetes",
-          "profile_status": "missing",
-          "requirement": "optional",
-          "evidence": "You are comfortable assessing cloud and container environments (GCP preferred, Kubernetes) and CI/CD pipelines."
-        }
-      ],
-      "score_breakdown": {
-        "role_alignment": 20,
-        "skills": 21,
-        "experience": 10,
-        "location": 15,
-        "language": 10,
-        "seniority": 4,
-        "education": 3
-      },
-      "match_reasons": [
-        "Role family: Penetration Testing / VAPT.",
-        "Berlin remote role.",
-        "Evidenced matches include api security, burp suite, owasp, owasp api security, penetration testing."
-      ],
-      "warnings": [
-        "Mandatory gaps: go",
-        "Optional gaps: ci/cd, kubernetes",
-        "Exposure only; do not claim deep expertise: ci/cd",
-        "Senior title is above the profile's current 2+ years",
-        "One explicitly mandatory skill is not evidenced"
-      ],
-      "recommendation": "REVIEW - material seniority, language, or skill risk",
-      "description_excerpt": "Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail and ferry operators in 70+ countries with the biggest online retailers including Google Maps and Booking.com. We are shaping the future of travel and building the largest global network of transport providers and retailers. We are one of the fastest growing startups in travel, backed by leading venture capital investors including TQ Ventures, Lightrock, Creandum, and Northzone, and are headquartered in Berlin, Germany. Following our recent $80m Series C funding, we are ready to push beyond. We are looking for an experienced Senior Penetration Tester to join us on a 6-month contract, and start as soon as possible. You will run hands-on, authenticated security testing across a real attack surface: public partner-facing booking APIs, payment flows, web and mobile apps used by millions of travellers, and the cloud infrastructure behind them. You’ll plan and run your own testing, work directly with our engineering squads to get findings fixe…"
     },
     {
       "report_number": 30,
@@ -4769,10 +4778,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-10-19T08:41:49Z",
-      "posting_age_days": 46,
+      "posting_age_days": 48,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 46,
+        "age_days": 48,
         "category": "older",
         "label": "OLDER POSTING - VERIFY ACTIVE"
       },
@@ -4842,330 +4851,6 @@
     },
     {
       "report_number": 36,
-      "job_key": "697670f71dcd9793a00c",
-      "status": "SEEN_BEFORE",
-      "application_status": "NEW",
-      "score": 59,
-      "raw_score": 76,
-      "score_cap": 59,
-      "score_cap_reasons": [
-        "Multiple explicitly mandatory skills are not evidenced"
-      ],
-      "score_label": "STRETCH",
-      "title": "Senior Security GRC Engineer",
-      "company": "Mozilla",
-      "location": "Remote Germany",
-      "location_analysis": {
-        "category": "eligible_germany_remote",
-        "eligible": true,
-        "score": 15,
-        "reason": "Remote work from Germany is explicitly available",
-        "verification_required": false,
-        "score_cap": null,
-        "scope": "Germany remote",
-        "work_model": "Remote"
-      },
-      "location_scope": "Germany remote",
-      "working_model": "Remote",
-      "role_family": {
-        "id": "it_audit_grc",
-        "label": "IT Audit / GRC",
-        "priority": 3,
-        "confidence": "high",
-        "evidence": [
-          "grc",
-          "iso 27001",
-          "risk assessment",
-          "compliance"
-        ]
-      },
-      "seniority": {
-        "level": "senior",
-        "label": "Senior",
-        "evidence": "senior"
-      },
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8122100",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8122100",
-      "canonical_url": "https://job-boards.greenhouse.io/mozilla/jobs/8122100",
-      "source": "Greenhouse",
-      "sources": [
-        "Greenhouse"
-      ],
-      "ats": "greenhouse",
-      "priority_employer": true,
-      "lead_type": "",
-      "post_author": "",
-      "feed_name": "",
-      "published_at": "2026-12-03T22:11:46Z",
-      "posting_age_days": 0,
-      "posting_age_analysis": {
-        "known": true,
-        "age_days": 0,
-        "category": "new",
-        "label": "NEW - APPLY QUICKLY"
-      },
-      "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-10-16T10:02:11Z",
-      "experience_required": "2-4 years",
-      "german_requirement": "No German requirement detected",
-      "skill_matches": {
-        "match": [
-          "penetration testing",
-          "python",
-          "sast",
-          "secure sdlc",
-          "stakeholder communication",
-          "vulnerability management"
-        ],
-        "partial": [
-          "nist",
-          "software development"
-        ],
-        "missing": [
-          "iso 27001",
-          "rust"
-        ],
-        "nice_to_have": []
-      },
-      "mandatory_gaps": [
-        {
-          "skill": "iso 27001",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Working knowledge of security and compliance frameworks such as SOC 2, ISO 27001, or NIST"
-        },
-        {
-          "skill": "nist",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Working knowledge of security and compliance frameworks such as SOC 2, ISO 27001, or NIST"
-        },
-        {
-          "skill": "rust",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with a GRC platform (e.g., Vanta, Drata, OneTrust, ServiceNow GRC, or similar)"
-        }
-      ],
-      "potential_gaps": [],
-      "optional_gaps": [],
-      "score_breakdown": {
-        "role_alignment": 12,
-        "skills": 17,
-        "experience": 15,
-        "location": 15,
-        "language": 10,
-        "seniority": 4,
-        "education": 3
-      },
-      "match_reasons": [
-        "Remote work from Germany is explicitly available.",
-        "Evidenced matches include penetration testing, python, sast, secure sdlc, stakeholder communication.",
-        "The detected experience requirement is within or close to the 2+ year profile."
-      ],
-      "warnings": [
-        "Mandatory gaps: iso 27001, nist, rust",
-        "Exposure only; do not claim deep expertise: nist, software development",
-        "Multiple explicitly mandatory skills are not evidenced"
-      ],
-      "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
-      "description_excerpt": "To learn the Hiring Ranges for this position, please select your location from the Apply Now dropdown menu. To learn more about our Hiring Range System, please click this link. Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we're shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we're doing this while never losing our focus on our core mission – to make the internet better for people. The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren't beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute open-source software that enables people to enjoy the internet on their terms. About this team and role: The role is part of the…"
-    },
-    {
-      "report_number": 37,
-      "job_key": "adf40ac5904cb1b075ac",
-      "status": "SEEN_BEFORE",
-      "application_status": "NEW",
-      "score": 59,
-      "raw_score": 77,
-      "score_cap": 59,
-      "score_cap_reasons": [
-        "Multiple explicitly mandatory skills are not evidenced"
-      ],
-      "score_label": "STRETCH",
-      "title": "Security Engineer",
-      "company": "Qdrant",
-      "location": "Germany | France | Netherlands | Spain",
-      "location_analysis": {
-        "category": "eligible_germany_remote",
-        "eligible": true,
-        "score": 15,
-        "reason": "Remote work from Germany is explicitly available",
-        "verification_required": false,
-        "score_cap": null,
-        "scope": "Germany remote",
-        "work_model": "Remote"
-      },
-      "location_scope": "Germany remote",
-      "working_model": "Remote",
-      "role_family": {
-        "id": "security_engineering",
-        "label": "Security Engineering",
-        "priority": 2,
-        "confidence": "high",
-        "evidence": [
-          "security engineer",
-          "security engineering",
-          "security controls",
-          "vulnerability"
-        ]
-      },
-      "seniority": {
-        "level": "mid_unspecified",
-        "label": "Mid-level or unspecified",
-        "evidence": "No explicit seniority marker in title"
-      },
-      "url": "https://jobs.ashbyhq.com/qdrant.tech/bd2459f6-42d1-488c-a680-a27f09895626",
-      "apply_url": "https://jobs.ashbyhq.com/qdrant.tech/bd2459f6-42d1-488c-a680-a27f09895626/application",
-      "canonical_url": "https://jobs.ashbyhq.com/qdrant.tech/bd2459f6-42d1-488c-a680-a27f09895626",
-      "source": "Ashby",
-      "sources": [
-        "Ashby"
-      ],
-      "ats": "ashby",
-      "priority_employer": true,
-      "lead_type": "",
-      "post_author": "",
-      "feed_name": "",
-      "published_at": "2026-08-05T12:52:42Z",
-      "posting_age_days": 93,
-      "posting_age_analysis": {
-        "known": true,
-        "age_days": 93,
-        "category": "older",
-        "label": "OLDER POSTING - VERIFY ACTIVE"
-      },
-      "urgency": "OLDER POSTING - VERIFY ACTIVE",
-      "first_seen": "2026-08-15T17:01:09Z",
-      "experience_required": null,
-      "german_requirement": "No German requirement detected",
-      "skill_matches": {
-        "match": [
-          "python",
-          "security automation",
-          "security reporting",
-          "threat modeling",
-          "vulnerability management"
-        ],
-        "partial": [
-          "aws",
-          "ci/cd",
-          "cloud security",
-          "docker",
-          "git",
-          "incident response",
-          "product security"
-        ],
-        "missing": [
-          "bug bounty",
-          "github security",
-          "go",
-          "kubernetes",
-          "rust",
-          "vulnerability disclosure program"
-        ],
-        "nice_to_have": [
-          "penetration testing (match)"
-        ]
-      },
-      "mandatory_gaps": [
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "- Practical knowledge of cloud and container security, particularly AWS and Kubernetes."
-        },
-        {
-          "skill": "ci/cd",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "- Familiarity with GitHub security features and securing CI/CD pipelines."
-        },
-        {
-          "skill": "docker",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "- Practical knowledge of cloud and container security, particularly AWS and Kubernetes."
-        },
-        {
-          "skill": "git",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "- Familiarity with GitHub security features and securing CI/CD pipelines."
-        },
-        {
-          "skill": "github security",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "- Familiarity with GitHub security features and securing CI/CD pipelines."
-        },
-        {
-          "skill": "go",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "- You can read and navigate an unfamiliar codebase (Rust, Go, Python) well enough to validate a vulnerability report, trace its impact, and judge whether a proposed fix actually closes it."
-        },
-        {
-          "skill": "kubernetes",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "- Practical knowledge of cloud and container security, particularly AWS and Kubernetes."
-        },
-        {
-          "skill": "rust",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "- You can read and navigate an unfamiliar codebase (Rust, Go, Python) well enough to validate a vulnerability report, trace its impact, and judge whether a proposed fix actually closes it."
-        }
-      ],
-      "potential_gaps": [
-        {
-          "skill": "bug bounty",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "- Run our public bug bounty program: triage reports, reproduce and validate findings, communicate clearly with security researchers, and drive remediation through to closure."
-        },
-        {
-          "skill": "vulnerability disclosure program",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "- Experience triaging vulnerability reports or working with a bug bounty program, vulnerability disclosure program, product security team, or similar function."
-        }
-      ],
-      "optional_gaps": [
-        {
-          "skill": "incident response",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "- Familiarity with cloud-native incident response."
-        }
-      ],
-      "score_breakdown": {
-        "role_alignment": 16,
-        "skills": 13,
-        "experience": 10,
-        "location": 15,
-        "language": 10,
-        "seniority": 10,
-        "education": 3
-      },
-      "match_reasons": [
-        "Role family: Security Engineering.",
-        "Remote work from Germany is explicitly available.",
-        "Evidenced matches include python, security automation, security reporting, threat modeling, vulnerability management."
-      ],
-      "warnings": [
-        "Mandatory gaps: aws, ci/cd, docker, git, github security, go",
-        "Potential gaps: bug bounty, vulnerability disclosure program",
-        "Optional gaps: incident response",
-        "Exposure only; do not claim deep expertise: aws, ci/cd, cloud security, docker, git, incident response",
-        "Multiple explicitly mandatory skills are not evidenced"
-      ],
-      "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
-      "description_excerpt": "Qdrant is an open-source vector search engine powering the next generation of AI applications, from semantic search and retrieval-augmented generation (RAG) to AI agents and real-time recommendations. Trusted by global leaders like Canva, HubSpot, Tripadvisor, Bosch, and Deutsche Telekom, we’re building the retrieval infrastructure layer for modern AI. Recently raising $50M in Series B funding, we are growing rapidly and committed to transforming how AI understands and interacts with data. As a remote-first company, we believe diverse backgrounds, perspectives, and experiences fuel innovation. Here, you’ll own meaningful work, tackle challenges, and grow alongside passionate individuals dedicated to shaping the future of AI. We are looking for a Mid-Level Security Engineer to own the hands-on engineering and operational work within our security program. You will be embedded in the Cloud Engineering team, report into the Security Officer, and work closely together to identify risks, set priorities, and drive security issues through remediation. You will act as a security enabler across all Product & Engineering. WHAT YOU WILL OWN - Run our public bug bounty program: triage reports,…"
-    },
-    {
-      "report_number": 38,
       "job_key": "67b621333df62f532b95",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -5311,7 +4996,7 @@
       "description_excerpt": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact. Since our founding in 2019, we’ve grown into a diverse team of over 260 - working across Europe and the US, connected by a shared builder spirit and with our centre of gravity in Berlin. Along the way, we’ve: Cultivated a community of more than 650,000 active developers and builders Earned 190K+ GitHub stars, making us one of the world’s Top 40 most popular projects Backed by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us to a $5.2bn valuation That’s the company we’ve built. Now we’d love to see what you can build. If you’re applying, try n8n out - whether you’re technical or not - and share a screenshot of your first workflow with us. The easiest place to start is here: app.n8n.cloud/register. We’re in a defining m…"
     },
     {
-      "report_number": 39,
+      "report_number": 37,
       "job_key": "9cd01f369159e28307b1",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -5464,7 +5149,7 @@
       "description_excerpt": "At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work. Our mission is to redefine identity for the global economy. We're backed by world-class investors including CapitalG and Index Ventures, as well as founders and executives from companies like Stripe, Adyen, Notion, Remote, Qonto, Framer, Anthropic, Mollie, OpenAI and Goldman Sachs. Duna's infrastructure is part of the product. Enterprise customers buy our reliability, security posture and auditability, not just our features. Since your role with us will rarely fit a job description, we only wrote a crisp overview. WHAT YOU'LL BE DOING IN THIS ROLE Own and harden our platform: AWS, Kubernetes, Postgres, infrastructure as code, CI/CD, observability and incident response Make security the default, with least privilege, secrets management and tenant isolation built into the platform instead of bolted on later Turn our SOC 2 and ISO 27001 commitments into controls and evidence that are automated, not a yearly scramble Turn recurring operational toil into self-service systems that engineers actu…"
     },
     {
-      "report_number": 40,
+      "report_number": 38,
       "job_key": "a03342dd76095c14515c",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -5650,7 +5335,7 @@
       "description_excerpt": "Redefine the future of live entertainment tech Welcome to vivenu, the global leader in event ticketing tech and one of the world’s fastest-growing live entertainment tech firms. We are transforming event ticketing for global leaders like the Grammys, the Golden Globes, Stanford University and the Hockenheimring turning what was once a simple transaction into a strategic business advantage. Backed by over $65 million in funding, our platform empowers event organizers to own their brand experience, unlock deep data insights, and seamlessly integrate ticketing into their digital infrastructure. With six offices worldwide and growing, we deliver a customizable, intuitive solution and industry-leading support that simplify even the most complex ticketing challenges – helping organizers deliver exceptional experiences and drive real growth. Join us and build the future of live entertainment. With over 10 million end users and usage quadrupling annually, our infrastructure now handles over 1 billion requests per month — and counting. Our API-first platform solves complex system challenges at scale — delivering performance, flexibility, and reliability for the world’s leading live enterta…"
     },
     {
-      "report_number": 41,
+      "report_number": 39,
       "job_key": "d50bd6edab70e0a144d3",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -5791,7 +5476,7 @@
       "description_excerpt": "Who we are We simplify wealth creation. Founded in 2014 in Vienna, Austria by Eric Demuth, Paul Klanschek and Christian Trummer, we’re here to help people trust themselves enough to build their financial freedom — for now and the future. Our user-friendly, trade-everything platform empowers both first-time investors and seasoned experts to invest in the cryptocurrencies, crypto indices, stocks*, precious metals and commodities* they want — with any sized budget, 24/7. Our global team works across different cultures and time zones, bringing our products to more than 7 million customers, making us one of Europe’s safest and most secure platforms that powers modern investing. Headquartered in Austria but operating across Europe, our products are built by fast-moving, talented, “roll-up-your-sleeves-and-make-it-happen” kind of people. It’s these diverse perspectives and innovative minds operating as ONE TEAM that keep Bitpanda at the cutting edge of our industry. So if you’re someone who thinks big, moves fast and wants to make an impact right from day one, then get ready to join our industry-changing team. Let’s go! Your mission As an Information Security Expert, you are a senior ind…"
     },
     {
-      "report_number": 42,
+      "report_number": 40,
       "job_key": "04a3d5752b4e49f488ab",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -5846,10 +5531,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-10-19T18:26:06Z",
-      "posting_age_days": 42,
+      "posting_age_days": 47,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 42,
+        "age_days": 47,
         "category": "older",
         "label": "OLDER POSTING - VERIFY ACTIVE"
       },
@@ -5933,7 +5618,7 @@
       "description_excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X. We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do. You may…"
     },
     {
-      "report_number": 43,
+      "report_number": 41,
       "job_key": "db8aaa804d8c25ef23c4",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -6113,7 +5798,7 @@
       "description_excerpt": "WHO WE ARE We prioritise privacy as a fundamental right, delivering the most secure communication experience across various industries. Our cutting-edge encryption technology and robust security measures have made us a trusted partner in the technology, finance, healthcare, and government sectors. If you are passionate about redefining secure communication and want to be part of an innovative team, join us as a Senior Security Engineer in our Security organisation. Together, let us build a world where privacy and security shape the future of communication. GENERAL INFORMATION Employment Type: 12-month contract with the possibility of extension Previous working experience: 5-7 years in Product Security Working hours: 40hrs/week Working Location: Remote EU / Berlin Desired start date: As soon as possible YOUR CHALLENGE AT WIRE Be ready to play an essential role by joining our Information Security Team. You will become a pioneer in transforming how organisations and governments communicate securely. You will work closely with the Director of Information Security and interact with the engineering, product, and other teams regularly. Your areas of work are: Product Security You review…"
     },
     {
-      "report_number": 44,
+      "report_number": 42,
       "job_key": "9e41fd168e09c19854b6",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -6168,14 +5853,14 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-11-03T08:49:49Z",
-      "posting_age_days": 28,
+      "posting_age_days": 33,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 28,
-        "category": "current",
-        "label": "OPEN FOR REVIEW"
+        "age_days": 33,
+        "category": "older",
+        "label": "OLDER POSTING - VERIFY ACTIVE"
       },
-      "urgency": "OPEN FOR REVIEW",
+      "urgency": "OLDER POSTING - VERIFY ACTIVE",
       "first_seen": "2026-11-03T14:31:48Z",
       "experience_required": "6-10 years",
       "german_requirement": "No German requirement detected",
@@ -6246,7 +5931,7 @@
       "description_excerpt": "Who we are We simplify wealth creation. Founded in 2014 in Vienna, Austria by Eric Demuth, Paul Klanschek and Christian Trummer, we’re here to help people trust themselves enough to build their financial freedom — for now and the future. Our user-friendly, trade-everything platform empowers both first-time investors and seasoned experts to invest in the cryptocurrencies, crypto indices, stocks*, precious metals and commodities* they want — with any sized budget, 24/7. Our global team works across different cultures and time zones, bringing our products to more than 7 million customers, making us one of Europe’s safest and most secure platforms that powers modern investing. Headquartered in Austria but operating across Europe, our products are built by fast-moving, talented, “roll-up-your-sleeves-and-make-it-happen” kind of people. It’s these diverse perspectives and innovative minds operating as ONE TEAM that keep Bitpanda at the cutting edge of our industry. So if you’re someone who thinks big, moves fast and wants to make an impact right from day one, then get ready to join our industry-changing team. Let’s go! Your mission As an Information Security Senior Specialist, you will…"
     },
     {
-      "report_number": 45,
+      "report_number": 43,
       "job_key": "d5e70e0d1676f46b2fc2",
       "status": "SEEN_BEFORE",
       "application_status": "NEW",
@@ -6368,7 +6053,7 @@
     "remotive": {
       "status": "ok",
       "ok": true,
-      "jobs": 16,
+      "jobs": 14,
       "requests": 1,
       "errors": [],
       "error": ""
@@ -6384,211 +6069,111 @@
     "greenhouse": {
       "status": "partial",
       "ok": true,
-      "jobs": 5995,
-      "requests": 59,
+      "jobs": 21266,
+      "requests": 165,
       "errors": [
         {
           "source": "greenhouse",
-          "company": "GetYourGuide",
+          "company": "Parloa",
           "http_status": 404,
           "exception_type": "RuntimeError",
-          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found",
-          "message": "Greenhouse | GetYourGuide | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found"
+          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found",
+          "message": "Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found"
+        },
+        {
+          "source": "greenhouse",
+          "company": "Abnormal Security",
+          "http_status": 404,
+          "exception_type": "RuntimeError",
+          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true: HTTP Error 404: Not Found",
+          "message": "Greenhouse | Abnormal Security | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true: HTTP Error 404: Not Found"
+        },
+        {
+          "source": "greenhouse",
+          "company": "Marqeta",
+          "http_status": 404,
+          "exception_type": "RuntimeError",
+          "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/marqeta/jobs?content=true: HTTP Error 404: Not Found",
+          "message": "Greenhouse | Marqeta | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/marqeta/jobs?content=true: HTTP Error 404: Not Found"
         }
       ],
-      "error": "Greenhouse | GetYourGuide | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found",
-      "companies_checked": 59,
-      "companies_successful": 58,
-      "companies_failed": 1
+      "error": "Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found",
+      "companies_checked": 165,
+      "companies_successful": 162,
+      "companies_failed": 3
     },
     "ashby": {
       "status": "partial",
       "ok": true,
-      "jobs": 249,
-      "requests": 9,
+      "jobs": 537,
+      "requests": 12,
       "errors": [
         {
           "source": "ashby",
-          "company": "Leapsome",
+          "company": "Choco",
           "http_status": 404,
           "exception_type": "RuntimeError",
-          "description": "Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found",
-          "message": "Ashby | Leapsome | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found"
+          "description": "Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found",
+          "message": "Ashby | Choco | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found"
         }
       ],
-      "error": "Ashby | Leapsome | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found",
-      "companies_checked": 9,
-      "companies_successful": 8,
+      "error": "Ashby | Choco | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found",
+      "companies_checked": 12,
+      "companies_successful": 11,
       "companies_failed": 1
     },
     "lever": {
-      "status": "partial",
+      "status": "ok",
       "ok": true,
-      "jobs": 0,
-      "requests": 2,
-      "errors": [
-        {
-          "source": "lever",
-          "company": "Crypto.com",
-          "http_status": null,
-          "exception_type": "RuntimeError",
-          "description": "Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out",
-          "message": "Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out"
-        }
-      ],
-      "error": "Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out",
-      "companies_checked": 2,
-      "companies_successful": 1,
-      "companies_failed": 1
+      "jobs": 1206,
+      "requests": 6,
+      "errors": [],
+      "error": "",
+      "companies_checked": 6,
+      "companies_successful": 6,
+      "companies_failed": 0
     },
     "personio": {
       "status": "ok",
       "ok": true,
-      "jobs": 151,
-      "requests": 3,
+      "jobs": 188,
+      "requests": 7,
       "errors": [],
       "error": "",
-      "companies_checked": 3,
-      "companies_successful": 3,
+      "companies_checked": 7,
+      "companies_successful": 7,
       "companies_failed": 0
     },
     "recruitee": {
-      "status": "idle",
+      "status": "ok",
       "ok": true,
-      "jobs": 0,
-      "requests": 0,
+      "jobs": 9,
+      "requests": 2,
       "errors": [],
       "error": "",
-      "companies_checked": 0,
-      "companies_successful": 0,
+      "companies_checked": 2,
+      "companies_successful": 2,
       "companies_failed": 0
     }
   },
   "all_sources_failed": false,
   "employer_scan": {
-    "mode": "daily",
-    "generated_at": "2026-12-04T15:13:01Z",
+    "mode": "full",
+    "generated_at": "2026-12-06T16:03:30Z",
     "sources": {
       "greenhouse": {
         "source": "greenhouse",
-        "mode": "daily",
-        "batch_index": 4,
+        "mode": "full",
+        "batch_index": null,
         "configured_enabled": 172,
         "priority_configured": 34,
-        "selected": 59,
-        "skipped_by_rotation": 106,
+        "selected": 165,
+        "skipped_by_rotation": 0,
         "skipped_by_cooldown": 7,
-        "rotation_skip_keys": [
-          "greenhouse:abnormalsecurity",
-          "greenhouse:adahealth",
-          "greenhouse:affirm",
-          "greenhouse:airbnb",
-          "greenhouse:airspace",
-          "greenhouse:airtable",
-          "greenhouse:algolia",
-          "greenhouse:anthropic",
-          "greenhouse:applovin",
-          "greenhouse:bitgo",
-          "greenhouse:bitpanda",
-          "greenhouse:block",
-          "greenhouse:brex",
-          "greenhouse:bridgebio",
-          "greenhouse:bugcrowd",
-          "greenhouse:calm",
-          "greenhouse:carta",
-          "greenhouse:chainguard",
-          "greenhouse:charterup",
-          "greenhouse:chime",
-          "greenhouse:circleci",
-          "greenhouse:civicnation",
-          "greenhouse:cloudflare",
-          "greenhouse:cockroachlabs",
-          "greenhouse:coinbase",
-          "greenhouse:cultureamp",
-          "greenhouse:databricks",
-          "greenhouse:datadog",
-          "greenhouse:dialpad",
-          "greenhouse:discord",
-          "greenhouse:dropbox",
-          "greenhouse:duolingo",
-          "greenhouse:elastic",
-          "greenhouse:epicgames",
-          "greenhouse:faire",
-          "greenhouse:fastly",
-          "greenhouse:figma",
-          "greenhouse:fireblocks",
-          "greenhouse:fivetran",
-          "greenhouse:flatironhealth",
-          "greenhouse:gemini",
-          "greenhouse:gleanwork",
-          "greenhouse:grafanalabs",
-          "greenhouse:greenhouse",
-          "greenhouse:gusto",
-          "greenhouse:huntress",
-          "greenhouse:imply",
-          "greenhouse:instacart",
-          "greenhouse:intercom",
-          "greenhouse:justworks",
-          "greenhouse:khanacademy",
-          "greenhouse:klanggames",
-          "greenhouse:lattice",
-          "greenhouse:locusrobotics",
-          "greenhouse:lookoutinc",
-          "greenhouse:lucidsoftware",
-          "greenhouse:lyft",
-          "greenhouse:marqeta",
-          "greenhouse:mavenclinic",
-          "greenhouse:melio",
-          "greenhouse:mercury",
-          "greenhouse:mongodb",
-          "greenhouse:newrelic",
-          "greenhouse:nuro",
-          "greenhouse:oscar",
-          "greenhouse:peloton",
-          "greenhouse:pinterest",
-          "greenhouse:planetscale",
-          "greenhouse:precisionmedicinegroup",
-          "greenhouse:pulley",
-          "greenhouse:raisin",
-          "greenhouse:recursionpharmaceuticals",
-          "greenhouse:reddit",
-          "greenhouse:remotecom",
-          "greenhouse:riotgames",
-          "greenhouse:ripple",
-          "greenhouse:robinhood",
-          "greenhouse:roblox",
-          "greenhouse:salesloft",
-          "greenhouse:samsara",
-          "greenhouse:scaleai",
-          "greenhouse:scopely",
-          "greenhouse:singlestore",
-          "greenhouse:sixgeninc",
-          "greenhouse:sofi",
-          "greenhouse:spacex",
-          "greenhouse:squarespace",
-          "greenhouse:stabilityai",
-          "greenhouse:starburst",
-          "greenhouse:stripe",
-          "greenhouse:stubhubinc",
-          "greenhouse:sweetgreen",
-          "greenhouse:tanium",
-          "greenhouse:thirdbridge",
-          "greenhouse:togetherai",
-          "greenhouse:twitch",
-          "greenhouse:upstart",
-          "greenhouse:veeamsoftware",
-          "greenhouse:verkada",
-          "greenhouse:waymo",
-          "greenhouse:wizinc",
-          "greenhouse:wolt",
-          "greenhouse:wooga",
-          "greenhouse:yugabyte",
-          "greenhouse:zetaglobal",
-          "greenhouse:zoominfo"
-        ],
+        "rotation_skip_keys": [],
         "cooldown_skip_keys": [
           "greenhouse:clickhouse",
-          "greenhouse:parloa",
+          "greenhouse:getyourguide",
           "greenhouse:amplitude",
           "greenhouse:magicleap",
           "greenhouse:postman",
@@ -6598,103 +6183,95 @@
       },
       "ashby": {
         "source": "ashby",
-        "mode": "daily",
-        "batch_index": 4,
+        "mode": "full",
+        "batch_index": null,
         "configured_enabled": 13,
         "priority_configured": 8,
-        "selected": 9,
-        "skipped_by_rotation": 4,
-        "skipped_by_cooldown": 0,
-        "rotation_skip_keys": [
-          "ashby:choco",
-          "ashby:enpal",
-          "ashby:langdock",
-          "ashby:n8n"
-        ],
-        "cooldown_skip_keys": []
+        "selected": 12,
+        "skipped_by_rotation": 0,
+        "skipped_by_cooldown": 1,
+        "rotation_skip_keys": [],
+        "cooldown_skip_keys": [
+          "ashby:leapsome"
+        ]
       },
       "lever": {
         "source": "lever",
-        "mode": "daily",
-        "batch_index": 4,
+        "mode": "full",
+        "batch_index": null,
         "configured_enabled": 6,
         "priority_configured": 2,
-        "selected": 2,
-        "skipped_by_rotation": 4,
+        "selected": 6,
+        "skipped_by_rotation": 0,
         "skipped_by_cooldown": 0,
-        "rotation_skip_keys": [
-          "lever:olx",
-          "lever:saviynt",
-          "lever:veeva",
-          "lever:westernacher"
-        ],
+        "rotation_skip_keys": [],
         "cooldown_skip_keys": []
       },
       "personio": {
         "source": "personio",
-        "mode": "daily",
-        "batch_index": 4,
+        "mode": "full",
+        "batch_index": null,
         "configured_enabled": 7,
         "priority_configured": 3,
-        "selected": 3,
-        "skipped_by_rotation": 4,
+        "selected": 7,
+        "skipped_by_rotation": 0,
         "skipped_by_cooldown": 0,
-        "rotation_skip_keys": [
-          "personio:dnsnet",
-          "personio:liveeo-gmbh",
-          "personio:perseus",
-          "personio:syseleven"
-        ],
+        "rotation_skip_keys": [],
         "cooldown_skip_keys": []
       },
       "recruitee": {
         "source": "recruitee",
-        "mode": "daily",
-        "batch_index": 4,
+        "mode": "full",
+        "batch_index": null,
         "configured_enabled": 2,
         "priority_configured": 0,
-        "selected": 0,
-        "skipped_by_rotation": 2,
+        "selected": 2,
+        "skipped_by_rotation": 0,
         "skipped_by_cooldown": 0,
-        "rotation_skip_keys": [
-          "recruitee:cygridgmbh",
-          "recruitee:dransay"
-        ],
+        "rotation_skip_keys": [],
         "cooldown_skip_keys": []
       }
     }
   },
   "rejection_summary": {
-    "The vacancy has an explicit location outside Berlin/Germany-remote/Europe-remote/worldwide-remote scope": 118,
-    "Excluded seniority in title: Management": 28,
-    "On-site role is not located in Berlin": 26,
-    "Excluded seniority in title: Staff/Principal": 26,
-    "Advanced/fluent German required": 19,
-    "Mandatory experience is too senior: 8+ years": 14,
-    "Germany role is on-site/hybrid outside Berlin; only Germany-remote roles are allowed": 12,
-    "Excluded seniority in title: Executive": 11,
-    "Mandatory experience is too senior: 10+ years": 9,
-    "Vacancy text is predominantly German; the radar is limited to English-speaking roles": 8,
-    "Excluded seniority in title: Lead/Architect": 7,
-    "Remote region is unclear; Germany, Europe/EU/EMEA, or worldwide eligibility is not explicit": 5,
-    "Hybrid role is not located in Berlin": 5,
-    "Student/internship-only employment type": 3,
+    "The vacancy has an explicit location outside Berlin/Germany-remote/Europe-remote/worldwide-remote scope": 508,
+    "Excluded seniority in title: Staff/Principal": 103,
+    "Excluded seniority in title: Management": 93,
+    "On-site role is not located in Berlin": 68,
+    "Mandatory experience is too senior: 8+ years": 60,
+    "Mandatory experience is too senior: 10+ years": 44,
+    "Hybrid role is not located in Berlin": 31,
+    "Excluded seniority in title: Executive": 31,
+    "Excluded seniority in title: Lead/Architect": 30,
+    "Advanced/fluent German required": 22,
+    "Germany role is on-site/hybrid outside Berlin; only Germany-remote roles are allowed": 15,
+    "Mandatory experience is too senior: 12+ years": 14,
+    "Vacancy text is predominantly German; the radar is limited to English-speaking roles": 11,
+    "Mandatory experience is too senior: 15+ years": 9,
+    "Student/internship-only employment type": 4,
+    "Remote region is unclear; Germany, Europe/EU/EMEA, or worldwide eligibility is not explicit": 4,
+    "Excluded seniority/employment type in title: security intern": 3,
     "German C2 required": 3,
-    "Excluded seniority/employment type in title: internship": 2,
     "Excluded seniority/employment type in title: chief information security officer": 2,
-    "Mandatory experience is too senior: 12+ years": 2,
-    "Posting is too old: 435 days (maximum 120)": 2,
-    "Excluded seniority/employment type in title: security intern": 1,
+    "Excluded seniority/employment type in title: internship": 2,
+    "Mandatory experience is too senior: 8-12 years": 2,
+    "Posting is too old: 437 days (maximum 120)": 2,
     "Excluded seniority/employment type in title: head of security": 1,
     "Mandatory experience is too senior: 8-10 years": 1,
+    "Mandatory experience is too senior: 8-15 years": 1,
     "Excluded seniority/employment type in title: director of security": 1,
-    "Posting is too old: 227 days (maximum 120)": 1,
-    "Posting is too old: 387 days (maximum 120)": 1,
-    "Posting is too old: 569 days (maximum 120)": 1,
-    "Posting is too old: 641 days (maximum 120)": 1,
-    "Posting is too old: 805 days (maximum 120)": 1,
-    "Posting is too old: 556 days (maximum 120)": 1,
-    "Posting is too old: 557 days (maximum 120)": 1,
-    "German C1 required": 1
+    "Posting is too old: 169 days (maximum 120)": 1,
+    "Posting is too old: 261 days (maximum 120)": 1,
+    "Posting is too old: 152 days (maximum 120)": 1,
+    "Posting is too old: 185 days (maximum 120)": 1,
+    "Posting is too old: 230 days (maximum 120)": 1,
+    "Posting is too old: 390 days (maximum 120)": 1,
+    "Posting is too old: 571 days (maximum 120)": 1,
+    "Posting is too old: 643 days (maximum 120)": 1,
+    "Posting is too old: 807 days (maximum 120)": 1,
+    "Posting is too old: 558 days (maximum 120)": 1,
+    "Posting is too old: 559 days (maximum 120)": 1,
+    "German C1 required": 1,
+    "Posting is too old: 194 days (maximum 120)": 1
   }
 }

@@ -1,18 +1,18 @@
 # Cybersecurity Job Radar
 
-**Date:** 2026-12-04
+**Date:** 2026-12-06
 **Scoring model:** v2.2
-**Raw postings collected:** 8811
-**Security-title candidates:** 281
-**Non-security titles skipped early:** 8530
-**Unique jobs after deduplication:** 200
-**New jobs:** 3
-**Updated jobs:** 0
-**Relevant jobs:** 11
+**Raw postings collected:** 25620
+**Security-title candidates:** 899
+**Non-security titles skipped early:** 24721
+**Unique jobs after deduplication:** 668
+**New jobs:** 1
+**Updated jobs:** 5
+**Relevant jobs:** 15
 **Strong matches:** 0
 **Sources checked:** 8
 **Sources failed:** 0
-**Sources partially successful:** 3
+**Sources partially successful:** 2
 **Stored jobs excluded by current policy:** 360
 
 > **Strict scope:** Berlin on-site/hybrid/remote; Germany remote; Europe/EU/EMEA remote; worldwide/anywhere remote from Germany English-speaking roles only; German may be optional or require no more than verified A2.
@@ -22,22 +22,22 @@
 ## Jobs Collected by Source
 
 - **Arbeitnow:** 2400
-- **Remotive:** 16
+- **Remotive:** 14
 - **Linkedin_Posts:** 0
-- **Greenhouse:** 5995
-- **Ashby:** 249
-- **Lever:** 0
-- **Personio:** 151
-- **Recruitee:** 0
+- **Greenhouse:** 21266
+- **Ashby:** 537
+- **Lever:** 1206
+- **Personio:** 188
+- **Recruitee:** 9
 
 ## Employer Watchlist Scan
 
-- **Mode:** Daily
-- **Greenhouse:** 59/172 selected; 106 rotating; 7 cooling down
-- **Ashby:** 9/13 selected; 4 rotating; 0 cooling down
-- **Lever:** 2/6 selected; 4 rotating; 0 cooling down
-- **Personio:** 3/7 selected; 4 rotating; 0 cooling down
-- **Recruitee:** 0/2 selected; 2 rotating; 0 cooling down
+- **Mode:** Full
+- **Greenhouse:** 165/172 selected; 0 rotating; 7 cooling down
+- **Ashby:** 12/13 selected; 0 rotating; 1 cooling down
+- **Lever:** 6/6 selected; 0 rotating; 0 cooling down
+- **Personio:** 7/7 selected; 0 rotating; 0 cooling down
+- **Recruitee:** 2/2 selected; 0 rotating; 0 cooling down
 
 ## Application Tracker
 
@@ -45,7 +45,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 
 ## 🔥 TOP MATCHES
 
-### 16. Prevention Analyst - Pentesting
+### 17. Prevention Analyst - Pentesting
 
 - **Company:** Eye Security
 - **Location:** Berlin, Germany
@@ -84,7 +84,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `4bc13b238d5a17d93580`.
 
 
-### 17. Product Cybersecurity Compliance Engineer (m/f/d)
+### 18. Product Cybersecurity Compliance Engineer (m/f/d)
 
 - **Company:** Agilerobotsse
 - **Location:** Munich, Bavaria, Germany
@@ -123,7 +123,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `2f29ad78138db41e371d`.
 
 
-### 18. IT Audit Manger / ICT Service Auditor
+### 19. IT Audit Manger / ICT Service Auditor
 
 - **Company:** N26
 - **Location:** Berlin, Germany
@@ -164,7 +164,46 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 
 ## 🟡 REVIEW / STRETCH QUEUE
 
-### 1. Security Engineer
+### 1. Senior Platform Security Engineer
+
+- **Company:** vCluster Labs
+- **Location:** EMEA \| United States
+- **Location eligibility:** Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country
+- **Working model:** Remote
+- **Role family:** Cloud Security / DevSecOps
+- **Seniority:** Senior
+- **Source / ATS:** Ashby / Ashby
+- **Priority employer:** YES
+- **Posted:** 2026-12-04 (NEW - APPLY QUICKLY)
+- **First seen:** 2026-12-06
+- **Radar / application status:** NEW / NEW
+- **Job key:** `ee26b5584b18ccd4bfad`
+- **Match score:** **69/100 - REVIEW**
+- **Direct job URL:** [vCluster Labs](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b)
+
+**Strong matches:** application security, threat modeling, vulnerability management
+
+**Partial matches:** aws, cloud security, devsecops, git, github actions
+
+**Mandatory gaps:** git
+
+**Potential gaps:** kubernetes, rust, terraform
+
+**Optional gaps:** None detected
+
+**Experience:** No explicit years detected
+
+**German:** No German requirement detected
+
+**Why relevant:** Role family: Cloud Security / DevSecOps. Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country. Evidenced matches include application security, threat modeling, vulnerability management.
+
+**Warnings:** Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country Mandatory gaps: git Potential gaps: kubernetes, rust, terraform Exposure only; do not claim deep expertise: aws, cloud security, devsecops, git, github actions Senior title is above the profile's current 2+ years At least one explicitly mandatory skill has exposure only
+
+**Recommendation:** REVIEW - material seniority, language, or skill risk
+**Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `ee26b5584b18ccd4bfad`.
+
+
+### 2. Security Engineer
 
 - **Company:** Prior Labs
 - **Location:** Berlin, Germany
@@ -203,7 +242,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `5905ac43fe0eb9144bfd`.
 
 
-### 2. Security Engineer II
+### 3. Security Engineer II
 
 - **Company:** Kraken
 - **Location:** Remote
@@ -242,7 +281,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `2bdb63fd55a8fd190ab4`.
 
 
-### 3. Security Engineer, Incident Response
+### 4. Security Engineer, Incident Response
 
 - **Company:** Twilio
 - **Location:** Unspecified
@@ -281,7 +320,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `97e10fb205544ff97e76`.
 
 
-### 4. Information Security Engineer - Application Security
+### 5. Information Security Engineer - Application Security
 
 - **Company:** Camunda
 - **Location:** Remote
@@ -318,45 +357,6 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 
 **Recommendation:** REVIEW - material seniority, language, or skill risk
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `d109d27448fdf0dc0ee1`.
-
-
-### 5. Automation, IT Systems & Security Specialist (m/f/d)
-
-- **Company:** RobCo
-- **Location:** Munich, Germany
-- **Location eligibility:** Remote work from Germany is explicitly available
-- **Working model:** Remote
-- **Role family:** Security Engineering
-- **Seniority:** Mid-level or unspecified
-- **Source / ATS:** Arbeitnow / Not Identified
-- **Priority employer:** NO
-- **Posted:** 2026-11-02 (NEW - APPLY QUICKLY)
-- **First seen:** 2026-11-03
-- **Radar / application status:** UPDATED / NEW
-- **Job key:** `855f35dfe9f06890eb91`
-- **Match score:** **69/100 - REVIEW**
-- **Direct job URL:** [RobCo](https://www.arbeitnow.com/jobs/companies/robco/automation-it-systems-security-specialist-munich-215510)
-
-**Strong matches:** None detected
-
-**Partial matches:** aws, network security, nist
-
-**Mandatory gaps:** nist, system administration
-
-**Potential gaps:** rust, secrets management
-
-**Optional gaps:** None detected
-
-**Experience:** No explicit years detected
-
-**German:** German is preferred/nice-to-have
-
-**Why relevant:** Role family: Security Engineering. Remote work from Germany is explicitly available.
-
-**Warnings:** Mandatory gaps: nist, system administration Potential gaps: rust, secrets management Exposure only; do not claim deep expertise: aws, network security, nist One explicitly mandatory skill is not evidenced
-
-**Recommendation:** REVIEW - material seniority, language, or skill risk
-**Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `855f35dfe9f06890eb91`.
 
 
 ### 6. Senior Software Engineer, Proactive Security
@@ -449,7 +449,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 - **Priority employer:** NO
 - **Posted:** 2026-12-04 (NEW - APPLY QUICKLY)
 - **First seen:** 2026-12-04
-- **Radar / application status:** NEW / NEW
+- **Radar / application status:** UPDATED / NEW
 - **Job key:** `ecaf28ae20339d26ce75`
 - **Match score:** **62/100 - REVIEW**
 - **Direct job URL:** [LILT (Production)](https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440)
@@ -476,7 +476,46 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `ecaf28ae20339d26ce75`.
 
 
-### 9. Senior Security Engineer - SecOps
+### 9. Senior Security GRC Engineer
+
+- **Company:** Mozilla
+- **Location:** Remote Germany
+- **Location eligibility:** Remote work from Germany is explicitly available
+- **Working model:** Remote
+- **Role family:** IT Audit / GRC
+- **Seniority:** Senior
+- **Source / ATS:** Greenhouse / Greenhouse
+- **Priority employer:** YES
+- **Posted:** 2026-12-03 (NEW - APPLY QUICKLY)
+- **First seen:** 2026-10-16
+- **Radar / application status:** UPDATED / NEW
+- **Job key:** `697670f71dcd9793a00c`
+- **Match score:** **59/100 - STRETCH**
+- **Direct job URL:** [Mozilla](https://job-boards.greenhouse.io/mozilla/jobs/8122100)
+
+**Strong matches:** penetration testing, python, sast, secure sdlc, stakeholder communication, vulnerability management
+
+**Partial matches:** nist, software development
+
+**Mandatory gaps:** iso 27001, nist, rust
+
+**Potential gaps:** None detected
+
+**Optional gaps:** None detected
+
+**Experience:** 2-4 years
+
+**German:** No German requirement detected
+
+**Why relevant:** Remote work from Germany is explicitly available. Evidenced matches include penetration testing, python, sast, secure sdlc, stakeholder communication. The detected experience requirement is within or close to the 2+ year profile.
+
+**Warnings:** Mandatory gaps: iso 27001, nist, rust Exposure only; do not claim deep expertise: nist, software development Multiple explicitly mandatory skills are not evidenced
+
+**Recommendation:** STRETCH - apply only after manually resolving the flagged risks
+**Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `697670f71dcd9793a00c`.
+
+
+### 10. Senior Security Engineer - SecOps
 
 - **Company:** Mozilla
 - **Location:** Remote Germany
@@ -515,7 +554,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `240800e330239220c3d1`.
 
 
-### 10. Senior Cyber Security Engineer
+### 11. Senior Cyber Security Engineer
 
 - **Company:** 1Global
 - **Location:** Berlin, Germany
@@ -527,7 +566,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 - **Priority employer:** NO
 - **Posted:** 2026-12-04 (NEW - APPLY QUICKLY)
 - **First seen:** 2026-12-04
-- **Radar / application status:** NEW / NEW
+- **Radar / application status:** UPDATED / NEW
 - **Job key:** `a66908ebd474d87a199d`
 - **Match score:** **59/100 - STRETCH**
 - **Direct job URL:** [1Global](https://www.arbeitnow.com/jobs/companies/1global/senior-cyber-security-engineer-berlin-429117)
@@ -554,7 +593,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `a66908ebd474d87a199d`.
 
 
-### 11. IT Security Engineer (all genders)
+### 12. IT Security Engineer (all genders)
 
 - **Company:** getolo GmbH
 - **Location:** Berlin, Germany
@@ -593,7 +632,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `2e0bc4a58933748effd2`.
 
 
-### 12. Senior Security Engineer (Application & Platform Security)
+### 13. Senior Security Engineer (Application & Platform Security)
 
 - **Company:** Fiskaly
 - **Location:** Berlin, Germany
@@ -632,7 +671,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `426ffd439b99ee250e0f`.
 
 
-### 13. Senior Security Engineer
+### 14. Senior Security Engineer
 
 - **Company:** Kestra Technologies
 - **Location:** Europe
@@ -671,7 +710,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `32c54022816bcac2a151`.
 
 
-### 14. Sr Security Engineer \| Remote \| Europe
+### 15. Sr Security Engineer \| Remote \| Europe
 
 - **Company:** n8n
 - **Location:** Germany \| Bosnia \| Norway \| Estonia \| Latvia \| Slovenia \| Netherlands \| Hungary \| Kosovo \| Portugal \| Poland \| Serbia \| Austria \| Finland \| Albania \| Lithuania \| Slovakia \| Ireland \| Bulgaria \| Denmark \| Belgium \| Czech Republic \| United Kingdom \| Croatia \| Spain \| Greece
@@ -710,7 +749,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `087704670964d9ee0b7d`.
 
 
-### 15. Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT
+### 16. Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT
 
 - **Company:** LILT (Production)
 - **Location:** Remote
@@ -722,7 +761,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 - **Priority employer:** NO
 - **Posted:** 2026-12-04 (NEW - APPLY QUICKLY)
 - **First seen:** 2026-12-04
-- **Radar / application status:** NEW / NEW
+- **Radar / application status:** UPDATED / NEW
 - **Job key:** `ca9c56a648ac858e734d`
 - **Match score:** **53/100 - STRETCH**
 - **Direct job URL:** [LILT (Production)](https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085)
@@ -749,7 +788,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `ca9c56a648ac858e734d`.
 
 
-### 19. Senior Security Engineer (F/M/D)
+### 20. Senior Security Engineer (F/M/D)
 
 - **Company:** NavVis
 - **Location:** Munich Hybrid (NavVis GmbH), Germany
@@ -788,7 +827,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `9ba7cf301be480a6ff9f`.
 
 
-### 20. Senior Software Engineer, Firefox Security
+### 21. Senior Software Engineer, Firefox Security
 
 - **Company:** Mozilla
 - **Location:** Remote Germany
@@ -827,7 +866,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `b420e12f1f07d8e20c57`.
 
 
-### 21. Senior Product Security Engineer
+### 22. Senior Product Security Engineer
 
 - **Company:** Staffbase
 - **Location:** Berlin, Germany
@@ -866,7 +905,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `521c71dc83dfa3787db3`.
 
 
-### 22. Associate Security Engineer
+### 23. Associate Security Engineer
 
 - **Company:** KAYAK
 - **Location:** Berlin, Germany
@@ -899,13 +938,13 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 
 **Why relevant:** Role family: Security Engineering. Berlin hybrid role. Evidenced matches include application security, frida, python, security automation, vulnerability management.
 
-**Warnings:** Mandatory gaps: aws, docker, incident response, nist Potential gaps: edr Exposure only; do not claim deep expertise: aws, cloud security, docker, incident response, nist, siem At least one explicitly mandatory skill has exposure only Posting is 63 days old; verify that it is active
+**Warnings:** Mandatory gaps: aws, docker, incident response, nist Potential gaps: edr Exposure only; do not claim deep expertise: aws, cloud security, docker, incident response, nist, siem At least one explicitly mandatory skill has exposure only Posting is 65 days old; verify that it is active
 
 **Recommendation:** REVIEW - material seniority, language, or skill risk
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `1d8705aa550b912143d8`.
 
 
-### 23. DevSecOps Engineer
+### 24. DevSecOps Engineer
 
 - **Company:** Würth Cloud Services GmbH
 - **Location:** Berlin, Germany
@@ -944,7 +983,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `7b0d6c3d4e6e28bcffe8`.
 
 
-### 24. Senior Application Security Engineer
+### 25. Senior Application Security Engineer
 
 - **Company:** RevenueCat
 - **Location:** EMEA
@@ -983,7 +1022,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `d9699e27b74c8e9faeb8`.
 
 
-### 25. Business Development Representative - Cybersecurity
+### 26. Business Development Representative - Cybersecurity
 
 - **Company:** Huzzle
 - **Location:** Germany
@@ -1022,7 +1061,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `20d0eaa3f9871a4e6032`.
 
 
-### 26. (Senior) Security Engineer - m/f/d
+### 27. (Senior) Security Engineer - m/f/d
 
 - **Company:** Langdock
 - **Location:** Berlin, Germany
@@ -1061,7 +1100,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `022b02e42c40ff735dbc`.
 
 
-### 27. Security Engineer
+### 28. Security Engineer
 
 - **Company:** Superhuman
 - **Location:** Berlin, Germany
@@ -1100,7 +1139,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `0630fc42b3e6b7bdfda7`.
 
 
-### 28. Security Engineer
+### 29. Security Engineer
 
 - **Company:** Augustus
 - **Location:** Berlin, Germany
@@ -1137,45 +1176,6 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 
 **Recommendation:** REVIEW - material seniority, language, or skill risk
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `465abfb3dbed7cffd989`.
-
-
-### 29. Senior Penetration Tester API, Web & Cloud – 6 Months Contract (all genders)
-
-- **Company:** Distribusion Technologies
-- **Location:** Berlin, Germany
-- **Location eligibility:** Berlin remote role
-- **Working model:** Remote
-- **Role family:** Penetration Testing / VAPT
-- **Seniority:** Senior
-- **Source / ATS:** Arbeitnow / Not Identified
-- **Priority employer:** NO
-- **Posted:** 2026-11-05 (NEW - APPLY QUICKLY)
-- **First seen:** 2026-11-05
-- **Radar / application status:** SEEN_BEFORE / NEW
-- **Job key:** `f1489c63de612c3b7228`
-- **Match score:** **69/100 - REVIEW**
-- **Direct job URL:** [Distribusion Technologies](https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-penetration-tester-api-web-cloud-6-months-contract-all-genders-berlin-394866)
-
-**Strong matches:** api security, burp suite, owasp, owasp api security, penetration testing, python, remediation guidance, security testing
-
-**Partial matches:** ci/cd
-
-**Mandatory gaps:** go
-
-**Potential gaps:** None detected
-
-**Optional gaps:** ci/cd, kubernetes
-
-**Experience:** No explicit years detected
-
-**German:** No German requirement detected
-
-**Why relevant:** Role family: Penetration Testing / VAPT. Berlin remote role. Evidenced matches include api security, burp suite, owasp, owasp api security, penetration testing.
-
-**Warnings:** Mandatory gaps: go Optional gaps: ci/cd, kubernetes Exposure only; do not claim deep expertise: ci/cd Senior title is above the profile's current 2+ years One explicitly mandatory skill is not evidenced
-
-**Recommendation:** REVIEW - material seniority, language, or skill risk
-**Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `f1489c63de612c3b7228`.
 
 
 ### 30. Cybersecurity Researcher
@@ -1412,85 +1412,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `f1e7ab2db758d14bd8de`.
 
 
-### 36. Senior Security GRC Engineer
-
-- **Company:** Mozilla
-- **Location:** Remote Germany
-- **Location eligibility:** Remote work from Germany is explicitly available
-- **Working model:** Remote
-- **Role family:** IT Audit / GRC
-- **Seniority:** Senior
-- **Source / ATS:** Greenhouse / Greenhouse
-- **Priority employer:** YES
-- **Posted:** 2026-12-03 (NEW - APPLY QUICKLY)
-- **First seen:** 2026-10-16
-- **Radar / application status:** SEEN_BEFORE / NEW
-- **Job key:** `697670f71dcd9793a00c`
-- **Match score:** **59/100 - STRETCH**
-- **Direct job URL:** [Mozilla](https://job-boards.greenhouse.io/mozilla/jobs/8122100)
-
-**Strong matches:** penetration testing, python, sast, secure sdlc, stakeholder communication, vulnerability management
-
-**Partial matches:** nist, software development
-
-**Mandatory gaps:** iso 27001, nist, rust
-
-**Potential gaps:** None detected
-
-**Optional gaps:** None detected
-
-**Experience:** 2-4 years
-
-**German:** No German requirement detected
-
-**Why relevant:** Remote work from Germany is explicitly available. Evidenced matches include penetration testing, python, sast, secure sdlc, stakeholder communication. The detected experience requirement is within or close to the 2+ year profile.
-
-**Warnings:** Mandatory gaps: iso 27001, nist, rust Exposure only; do not claim deep expertise: nist, software development Multiple explicitly mandatory skills are not evidenced
-
-**Recommendation:** STRETCH - apply only after manually resolving the flagged risks
-**Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `697670f71dcd9793a00c`.
-
-
-### 37. Security Engineer
-
-- **Company:** Qdrant
-- **Location:** Germany \| France \| Netherlands \| Spain
-- **Location eligibility:** Remote work from Germany is explicitly available
-- **Working model:** Remote
-- **Role family:** Security Engineering
-- **Seniority:** Mid-level or unspecified
-- **Source / ATS:** Ashby / Ashby
-- **Priority employer:** YES
-- **Posted:** 2026-08-05 (OLDER POSTING - VERIFY ACTIVE)
-- **First seen:** 2026-08-15
-- **Radar / application status:** SEEN_BEFORE / NEW
-- **Job key:** `adf40ac5904cb1b075ac`
-- **Match score:** **59/100 - STRETCH**
-- **Direct job URL:** [Qdrant](https://jobs.ashbyhq.com/qdrant.tech/bd2459f6-42d1-488c-a680-a27f09895626)
-
-**Strong matches:** python, security automation, security reporting, threat modeling, vulnerability management
-
-**Partial matches:** aws, ci/cd, cloud security, docker, git, incident response, product security
-
-**Mandatory gaps:** aws, ci/cd, docker, git, github security, go, kubernetes, rust
-
-**Potential gaps:** bug bounty, vulnerability disclosure program
-
-**Optional gaps:** incident response
-
-**Experience:** No explicit years detected
-
-**German:** No German requirement detected
-
-**Why relevant:** Role family: Security Engineering. Remote work from Germany is explicitly available. Evidenced matches include python, security automation, security reporting, threat modeling, vulnerability management.
-
-**Warnings:** Mandatory gaps: aws, ci/cd, docker, git, github security, go Potential gaps: bug bounty, vulnerability disclosure program Optional gaps: incident response Exposure only; do not claim deep expertise: aws, ci/cd, cloud security, docker, git, incident response Multiple explicitly mandatory skills are not evidenced
-
-**Recommendation:** STRETCH - apply only after manually resolving the flagged risks
-**Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `adf40ac5904cb1b075ac`.
-
-
-### 38. Sr Security Engineer \| Remote \| Europe
+### 36. Sr Security Engineer \| Remote \| Europe
 
 - **Company:** N8N
 - **Location:** Germany
@@ -1529,7 +1451,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `67b621333df62f532b95`.
 
 
-### 39. (Senior) Infrastructure & Security Engineer
+### 37. (Senior) Infrastructure & Security Engineer
 
 - **Company:** Duna
 - **Location:** Remote (Europe)
@@ -1568,7 +1490,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `9cd01f369159e28307b1`.
 
 
-### 40. Senior Security Engineer - AppSec (d/f/m)
+### 38. Senior Security Engineer - AppSec (d/f/m)
 
 - **Company:** Vivenu
 - **Location:** Remote Germany
@@ -1607,7 +1529,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `a03342dd76095c14515c`.
 
 
-### 41. Expert, Information Security
+### 39. Expert, Information Security
 
 - **Company:** Bitpanda
 - **Location:** Berlin, Germany
@@ -1646,7 +1568,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `d50bd6edab70e0a144d3`.
 
 
-### 42. Senior Software Engineer, Security Assurance \| Germany \| Remote
+### 40. Senior Software Engineer, Security Assurance \| Germany \| Remote
 
 - **Company:** Grafana Labs
 - **Location:** Germany (Remote)
@@ -1685,7 +1607,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `04a3d5752b4e49f488ab`.
 
 
-### 43. Senior Security Engineer (f/m/d)
+### 41. Senior Security Engineer (f/m/d)
 
 - **Company:** Wire Germany GmbH
 - **Location:** Berlin, Germany
@@ -1724,7 +1646,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `db8aaa804d8c25ef23c4`.
 
 
-### 44. Senior Specialist, Information Security
+### 42. Senior Specialist, Information Security
 
 - **Company:** Bitpanda
 - **Location:** Berlin, Germany
@@ -1734,7 +1656,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 - **Seniority:** Senior
 - **Source / ATS:** Greenhouse / Greenhouse
 - **Priority employer:** NO
-- **Posted:** 2026-11-03 (OPEN FOR REVIEW)
+- **Posted:** 2026-11-03 (OLDER POSTING - VERIFY ACTIVE)
 - **First seen:** 2026-11-03
 - **Radar / application status:** SEEN_BEFORE / NEW
 - **Job key:** `9e41fd168e09c19854b6`
@@ -1763,7 +1685,7 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 **Tracker:** [Open the automatic update form](https://github.com/bsdevda/cyber-job-radar/actions/workflows/update-application.yml) and paste job key `9e41fd168e09c19854b6`.
 
 
-### 45. Senior Product Designer, Security
+### 43. Senior Product Designer, Security
 
 - **Company:** Vinteden
 - **Location:** Berlin, Germany
@@ -1804,22 +1726,23 @@ Use the [Update Application Tracker form](https://github.com/bsdevda/cyber-job-r
 
 ## Queue coverage
 
-Displayed **45** ranked active jobs in this page (configured maximum: 50).
+Displayed **43** ranked active jobs in this page (configured maximum: 50).
 0 additional ranked jobs are available in `reports/latest.json`. If fewer than 50 are displayed, the radar currently has fewer than 50 active jobs that passed the relevance and eligibility filters; it never pads the report with irrelevant roles.
 
 ## Source Health
 
 - ✅ **Arbeitnow** — 2400 jobs
-- ✅ **Remotive** — 16 jobs
+- ✅ **Remotive** — 14 jobs
 - ✅ **Linkedin_Posts** — 0 jobs
-- ⚠️ **Greenhouse** — 58/59 companies successful, 5995 jobs
-  - Greenhouse \| GetYourGuide \| RuntimeError \| HTTP 404 \| Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found
-- ⚠️ **Ashby** — 8/9 companies successful, 249 jobs
-  - Ashby \| Leapsome \| RuntimeError \| HTTP 404 \| Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found
-- ⚠️ **Lever** — 1/2 companies successful, 0 jobs
-  - Lever \| Crypto.com \| RuntimeError \| Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out
-- ✅ **Personio** — 3/3 companies successful, 151 jobs
-- ◻️ **Recruitee** — no enabled companies
+- ⚠️ **Greenhouse** — 162/165 companies successful, 21266 jobs
+  - Greenhouse \| Parloa \| RuntimeError \| HTTP 404 \| Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found
+  - Greenhouse \| Abnormal Security \| RuntimeError \| HTTP 404 \| Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true: HTTP Error 404: Not Found
+  - Greenhouse \| Marqeta \| RuntimeError \| HTTP 404 \| Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/marqeta/jobs?content=true: HTTP Error 404: Not Found
+- ⚠️ **Ashby** — 11/12 companies successful, 537 jobs
+  - Ashby \| Choco \| RuntimeError \| HTTP 404 \| Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found
+- ✅ **Lever** — 6/6 companies successful, 1206 jobs
+- ✅ **Personio** — 7/7 companies successful, 188 jobs
+- ✅ **Recruitee** — 2/2 companies successful, 9 jobs
 
 ## ChatGPT Handoff
 
