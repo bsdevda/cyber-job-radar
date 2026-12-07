@@ -12337,6 +12337,128 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-07T20:03:03Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 9637,
+      "security_title_candidates": 345,
+      "prefiltered_non_security_jobs": 9292,
+      "unique_jobs_after_deduplication": 220,
+      "duplicates_removed": 125,
+      "jobs_rejected_or_below_threshold": 9504,
+      "relevant_jobs_in_current_run": 8,
+      "new_jobs": 0,
+      "updated_jobs": 1,
+      "strong_matches": 0,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 1,
+      "report_jobs": 43,
+      "jobs_by_source": {
+        "arbeitnow": 2317,
+        "remotive": 14,
+        "linkedin_posts": 0,
+        "greenhouse": 6609,
+        "ashby": 444,
+        "lever": 101,
+        "personio": 152,
+        "recruitee": 0
+      },
+      "employer_mode": "daily",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 35.3,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2317,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 14,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 6609,
+          "requests": 46,
+          "errors": [],
+          "error": "",
+          "companies_checked": 46,
+          "companies_successful": 46,
+          "companies_failed": 0
+        },
+        "ashby": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 444,
+          "requests": 9,
+          "errors": [],
+          "error": "",
+          "companies_checked": 9,
+          "companies_successful": 9,
+          "companies_failed": 0
+        },
+        "lever": {
+          "status": "partial",
+          "ok": true,
+          "jobs": 101,
+          "requests": 2,
+          "errors": [
+            {
+              "source": "lever",
+              "company": "Pipedrive",
+              "http_status": null,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://api.lever.co/v0/postings/pipedrive?mode=json: The read operation timed out",
+              "message": "Lever | Pipedrive | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/pipedrive?mode=json: The read operation timed out"
+            }
+          ],
+          "error": "Lever | Pipedrive | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/pipedrive?mode=json: The read operation timed out",
+          "companies_checked": 2,
+          "companies_successful": 1,
+          "companies_failed": 1
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 152,
+          "requests": 3,
+          "errors": [],
+          "error": "",
+          "companies_checked": 3,
+          "companies_successful": 3,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "idle",
+          "ok": true,
+          "jobs": 0,
+          "requests": 0,
+          "errors": [],
+          "error": "",
+          "companies_checked": 0,
+          "companies_successful": 0,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -20432,6 +20554,14 @@
       "event": "REMOVED",
       "company": "Distribusion Technologies",
       "title": "Senior Penetration Tester API, Web & Cloud – 6 Months Contract (all genders)"
+    },
+    {
+      "at": "2026-12-07T20:03:03Z",
+      "job_key": "697670f71dcd9793a00c",
+      "event": "UPDATED",
+      "company": "Mozilla",
+      "title": "Senior Security GRC Engineer",
+      "score": 59
     }
   ]
 }

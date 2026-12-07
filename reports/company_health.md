@@ -1,19 +1,19 @@
 # Employer Watchlist Health
 
-**Generated:** 2026-12-06T16:03:30Z
-**Scan mode:** Full
+**Generated:** 2026-12-07T20:03:03Z
+**Scan mode:** Daily
 **Configured employers:** 200
-**Healthy after a completed check:** 188
-**Cooling down:** 12
+**Healthy after a completed check:** 187
+**Cooling down:** 13
 **Invalid identifiers:** 12
 
 ## Scan coverage
 
-- **Greenhouse:** 165/172 selected; 0 scheduled for another batch; 7 cooling down
-- **Ashby:** 12/13 selected; 0 scheduled for another batch; 1 cooling down
-- **Lever:** 6/6 selected; 0 scheduled for another batch; 0 cooling down
-- **Personio:** 7/7 selected; 0 scheduled for another batch; 0 cooling down
-- **Recruitee:** 2/2 selected; 0 scheduled for another batch; 0 cooling down
+- **Greenhouse:** 46/172 selected; 116 scheduled for another batch; 10 cooling down
+- **Ashby:** 9/13 selected; 2 scheduled for another batch; 2 cooling down
+- **Lever:** 2/6 selected; 4 scheduled for another batch; 0 cooling down
+- **Personio:** 3/7 selected; 4 scheduled for another batch; 0 cooling down
+- **Recruitee:** 0/2 selected; 2 scheduled for another batch; 0 cooling down
 
 ## Verified security hiring watch
 
@@ -43,6 +43,7 @@
 - **Magic Leap (greenhouse):** invalid_identifier; next retry 2026-12-15T14:26:43Z; Greenhouse | Magic Leap | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/magicleap/jobs?content=true: HTTP Error 404: Not Found
 - **Marqeta (greenhouse):** invalid_identifier; next retry 2027-01-05T16:03:30Z; Greenhouse | Marqeta | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/marqeta/jobs?content=true: HTTP Error 404: Not Found
 - **Parloa (greenhouse):** invalid_identifier; next retry 2027-01-05T16:03:30Z; Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found
+- **Pipedrive (lever):** temporarily_failed; next retry 2026-12-08T20:03:03Z; Lever | Pipedrive | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/pipedrive?mode=json: The read operation timed out
 - **Postman (greenhouse):** invalid_identifier; next retry 2026-12-24T18:06:07Z; Greenhouse | Postman | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true: HTTP Error 404: Not Found
 - **Scout AI (greenhouse):** invalid_identifier; next retry 2026-12-22T14:59:26Z; Greenhouse | Scout AI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/scoutai/jobs?content=true: HTTP Error 404: Not Found
 - **xAI (greenhouse):** invalid_identifier; next retry 2027-01-01T03:19:59Z; Greenhouse | xAI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true: HTTP Error 404: Not Found
