@@ -3631,18 +3631,18 @@
     },
     {
       "week_start": "2026-12-07",
-      "generated_at": "2026-12-07T20:03:03Z",
+      "generated_at": "2026-12-08T18:56:03Z",
       "active_relevant_jobs": 8,
       "role_family_counts": {
-        "Security Engineering": 3,
-        "IT Audit / GRC": 2,
+        "Security Engineering": 4,
+        "IT Audit / GRC": 1,
         "Product Security": 1,
         "SOC / Detection and Response": 1,
         "Cloud Security / DevSecOps": 1
       },
       "score_bands": {
-        "60-69 review": 6,
-        "50-59 stretch": 2
+        "60-69 review": 7,
+        "50-59 stretch": 1
       },
       "skill_gaps": {
         "mandatory": [
@@ -3659,6 +3659,14 @@
             "jobs": 2
           },
           {
+            "skill": "ci/cd",
+            "jobs": 1
+          },
+          {
+            "skill": "cloud security",
+            "jobs": 1
+          },
+          {
             "skill": "iso 27001",
             "jobs": 1
           },
@@ -3672,14 +3680,6 @@
           },
           {
             "skill": "go",
-            "jobs": 1
-          },
-          {
-            "skill": "gdpr",
-            "jobs": 1
-          },
-          {
-            "skill": "kubernetes",
             "jobs": 1
           },
           {
@@ -3702,10 +3702,6 @@
           },
           {
             "skill": "iso 27001",
-            "jobs": 2
-          },
-          {
-            "skill": "go",
             "jobs": 1
           },
           {
@@ -3745,20 +3741,28 @@
         ],
         "partial_exposure": [
           {
-            "skill": "software development",
+            "skill": "incident response",
             "jobs": 4
           },
           {
-            "skill": "nist",
+            "skill": "cloud security",
             "jobs": 3
+          },
+          {
+            "skill": "software development",
+            "jobs": 3
+          },
+          {
+            "skill": "ci/cd",
+            "jobs": 2
+          },
+          {
+            "skill": "nist",
+            "jobs": 2
           },
           {
             "skill": "javascript",
-            "jobs": 3
-          },
-          {
-            "skill": "incident response",
-            "jobs": 3
+            "jobs": 2
           },
           {
             "skill": "siem",
@@ -3769,15 +3773,7 @@
             "jobs": 2
           },
           {
-            "skill": "cloud security",
-            "jobs": 2
-          },
-          {
             "skill": "network security",
-            "jobs": 1
-          },
-          {
-            "skill": "ci/cd",
             "jobs": 1
           },
           {
