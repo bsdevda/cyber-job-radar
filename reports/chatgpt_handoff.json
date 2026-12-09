@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T18:56:03Z",
+  "generated_at": "2026-12-09T21:30:54Z",
   "purpose": "Single-file private handoff for final human/ChatGPT vacancy analysis.",
   "privacy": "Contains sanitized professional evidence only; no CV, email, phone, photo, address or identity documents.",
   "candidate_profile": {
@@ -171,42 +171,42 @@
     "honesty_note": "Match means clearly evidenced professional capability. Partial means transferable experience, familiarity or limited project exposure. Missing means the supplied CV/profile does not support the claim."
   },
   "radar_summary": {
-    "generated_at": "2026-12-08T18:56:03Z",
+    "generated_at": "2026-12-09T21:30:54Z",
     "scoring_version": 2.2,
-    "jobs_collected": 7395,
-    "security_title_candidates": 228,
-    "prefiltered_non_security_jobs": 7167,
-    "unique_jobs_after_deduplication": 158,
-    "duplicates_removed": 70,
-    "jobs_rejected_or_below_threshold": 7317,
-    "relevant_jobs_in_current_run": 8,
+    "jobs_collected": 8601,
+    "security_title_candidates": 281,
+    "prefiltered_non_security_jobs": 8320,
+    "unique_jobs_after_deduplication": 222,
+    "duplicates_removed": 59,
+    "jobs_rejected_or_below_threshold": 8532,
+    "relevant_jobs_in_current_run": 10,
     "new_jobs": 1,
-    "updated_jobs": 0,
+    "updated_jobs": 2,
     "strong_matches": 0,
     "sources_checked": 8,
     "sources_failed": 0,
-    "sources_partial": 0,
-    "report_jobs": 44,
+    "sources_partial": 1,
+    "report_jobs": 45,
     "jobs_by_source": {
-      "arbeitnow": 2293,
-      "remotive": 15,
+      "arbeitnow": 2309,
+      "remotive": 13,
       "linkedin_posts": 0,
-      "greenhouse": 4467,
-      "ashby": 252,
-      "lever": 206,
-      "personio": 162,
-      "recruitee": 0
+      "greenhouse": 5814,
+      "ashby": 256,
+      "lever": 48,
+      "personio": 156,
+      "recruitee": 5
     },
     "employer_mode": "daily",
     "quality_review_schema_version": 1,
     "stored_jobs_excluded_by_current_policy": 360,
-    "workflow_duration_seconds": 23.9
+    "workflow_duration_seconds": 39.0
   },
   "source_status": {
     "arbeitnow": {
       "status": "ok",
       "ok": true,
-      "jobs": 2293,
+      "jobs": 2309,
       "requests": 8,
       "errors": [],
       "error": ""
@@ -214,7 +214,7 @@
     "remotive": {
       "status": "ok",
       "ok": true,
-      "jobs": 15,
+      "jobs": 13,
       "requests": 1,
       "errors": [],
       "error": ""
@@ -230,62 +230,256 @@
     "greenhouse": {
       "status": "ok",
       "ok": true,
-      "jobs": 4467,
-      "requests": 60,
+      "jobs": 5814,
+      "requests": 66,
       "errors": [],
       "error": "",
-      "companies_checked": 60,
-      "companies_successful": 60,
+      "companies_checked": 66,
+      "companies_successful": 66,
       "companies_failed": 0
     },
     "ashby": {
       "status": "ok",
       "ok": true,
-      "jobs": 252,
-      "requests": 8,
+      "jobs": 256,
+      "requests": 9,
       "errors": [],
       "error": "",
-      "companies_checked": 8,
-      "companies_successful": 8,
+      "companies_checked": 9,
+      "companies_successful": 9,
       "companies_failed": 0
     },
     "lever": {
-      "status": "ok",
+      "status": "partial",
       "ok": true,
-      "jobs": 206,
-      "requests": 2,
-      "errors": [],
-      "error": "",
-      "companies_checked": 2,
+      "jobs": 48,
+      "requests": 4,
+      "errors": [
+        {
+          "source": "lever",
+          "company": "Crypto.com",
+          "http_status": null,
+          "exception_type": "RuntimeError",
+          "description": "Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out",
+          "message": "Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out"
+        },
+        {
+          "source": "lever",
+          "company": "Veeva Systems",
+          "http_status": null,
+          "exception_type": "RuntimeError",
+          "description": "Request failed after 1 attempt(s): https://api.lever.co/v0/postings/veeva?mode=json: The read operation timed out",
+          "message": "Lever | Veeva Systems | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/veeva?mode=json: The read operation timed out"
+        }
+      ],
+      "error": "Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out",
+      "companies_checked": 4,
       "companies_successful": 2,
-      "companies_failed": 0
+      "companies_failed": 2
     },
     "personio": {
       "status": "ok",
       "ok": true,
-      "jobs": 162,
-      "requests": 4,
+      "jobs": 156,
+      "requests": 3,
       "errors": [],
       "error": "",
-      "companies_checked": 4,
-      "companies_successful": 4,
+      "companies_checked": 3,
+      "companies_successful": 3,
       "companies_failed": 0
     },
     "recruitee": {
-      "status": "idle",
+      "status": "ok",
       "ok": true,
-      "jobs": 0,
-      "requests": 0,
+      "jobs": 5,
+      "requests": 1,
       "errors": [],
       "error": "",
-      "companies_checked": 0,
-      "companies_successful": 0,
+      "companies_checked": 1,
+      "companies_successful": 1,
       "companies_failed": 0
     }
   },
   "jobs": [
     {
       "report_number": 1,
+      "job_key": "fcd3d88612c00e3423ee",
+      "status": "UPDATED",
+      "application_status": "NEW",
+      "score": 69,
+      "raw_score": 69,
+      "score_cap": 89,
+      "score_cap_reasons": [
+        "Worldwide/anywhere remote eligibility detected; verify employment from Germany"
+      ],
+      "score_label": "REVIEW",
+      "title": "Security Engineer Junior - GRC",
+      "company": "Alan",
+      "location": "Anywhere in France",
+      "location_analysis": {
+        "category": "eligible_worldwide_remote",
+        "eligible": true,
+        "score": 11,
+        "reason": "Worldwide/anywhere remote eligibility detected; verify employment from Germany",
+        "verification_required": true,
+        "score_cap": 89,
+        "scope": "Worldwide remote",
+        "work_model": "Remote"
+      },
+      "location_scope": "Worldwide remote",
+      "working_model": "Remote",
+      "role_family": {
+        "id": "it_audit_grc",
+        "label": "IT Audit / GRC",
+        "priority": 3,
+        "confidence": "high",
+        "evidence": [
+          "grc",
+          "iso 27001",
+          "gdpr",
+          "internal audit"
+        ]
+      },
+      "seniority": {
+        "level": "junior",
+        "label": "Junior/Entry level",
+        "evidence": "junior"
+      },
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646",
+      "canonical_url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646",
+      "source": "Arbeitnow",
+      "sources": [
+        "Arbeitnow"
+      ],
+      "ats": "",
+      "priority_employer": false,
+      "lead_type": "",
+      "post_author": "",
+      "feed_name": "",
+      "published_at": "2026-12-09T15:40:14Z",
+      "posting_age_days": 0,
+      "posting_age_analysis": {
+        "known": true,
+        "age_days": 0,
+        "category": "new",
+        "label": "NEW - APPLY QUICKLY"
+      },
+      "urgency": "NEW - APPLY QUICKLY",
+      "first_seen": "2026-10-21T10:26:52Z",
+      "experience_required": "2+ years",
+      "german_requirement": "No German requirement detected",
+      "skill_matches": {
+        "match": [
+          "sast"
+        ],
+        "partial": [],
+        "missing": [
+          "gdpr",
+          "go",
+          "iso 27001",
+          "rust"
+        ],
+        "nice_to_have": []
+      },
+      "mandatory_gaps": [],
+      "potential_gaps": [
+        {
+          "skill": "gdpr",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "With Legal and the DPO, you help translate requirements like DORA, HDS, and GDPR into clear tasks for the teams, and track that they get done."
+        },
+        {
+          "skill": "go",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "You learn fast, ask for feedback, and go into the details when it matters."
+        },
+        {
+          "skill": "iso 27001",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "You'll join Alan's security team to help run our compliance and risk work across ISO 27001, HDS and DORA, across a growing number of countries and regulators."
+        },
+        {
+          "skill": "rust",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "This one is about earning our members' trust: every day, they share their diagnoses, their claims and their care with us."
+        }
+      ],
+      "optional_gaps": [],
+      "score_breakdown": {
+        "role_alignment": 12,
+        "skills": 8,
+        "experience": 15,
+        "location": 11,
+        "language": 10,
+        "seniority": 10,
+        "education": 3
+      },
+      "match_reasons": [
+        "Worldwide/anywhere remote eligibility detected; verify employment from Germany.",
+        "Evidenced matches include sast.",
+        "The detected experience requirement is within or close to the 2+ year profile."
+      ],
+      "warnings": [
+        "Worldwide/anywhere remote eligibility detected; verify employment from Germany",
+        "Potential gaps: gdpr, go, iso 27001, rust"
+      ],
+      "recommendation": "REVIEW - material seniority, language, or skill risk",
+      "description_excerpt": "Health can’t wait. Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience. We are on an incredible journey to build a global leading company, with a unique culture. We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR. Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond. 🛡️ The role Most GRC roles are about keeping auditors happy. This one is…",
+      "full_description": "Health can’t wait. \n\nNot for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n\nAlan exists to end the wait.\n\nHealth is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n\nSo we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n\nWe are on an incredible journey to build a global leading company, with a unique culture. We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n\nPrevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n\n🛡️ The role\n\nMost GRC roles are about keeping auditors happy. This one is about earning our members' trust: every day, they share their diagnoses, their claims and their care with us.\n\nYou'll join Alan's security team to help run our compliance and risk work across ISO 27001, HDS and DORA, across a growing number of countries and regulators. We just earned our HDS certification, and there's much more to build, including how we govern AI across our products: assessing AI risks, setting the controls, and keeping up with the AI Act.\n\nYou'll learn alongside experienced security engineers, with a dedicated coach from day one. You'll take on real ownership early, and your scope grows as we scale from 1M to many millions of members. And you'll learn how we work at Alan: teams own their risks and controls, we automate wherever we can, and we focus on real outcomes, not paperwork.\n\n🚀 What you'll do\n\nKeep our certifications on track. You run the day-to-day of the ISO 27001 and HDS audit cycles: collecting evidence, preparing internal audits, and following up on corrective actions until they're closed.\n\nTurn regulations into practical actions. With Legal and the DPO, you help translate requirements like DORA, HDS, and GDPR into clear tasks for the teams, and track that they get done.\n\nLearn the health sector rules. You build your knowledge of health-specific frameworks (ANS, HDS) and help apply them to how we handle health data.\n\nContribute to risk management. You help build and update our risk mapping, including AI risks, and follow up on the treatment plans with the teams who own them.\n\nSupport the teams who own the controls. You keep the controls framework up to date, answer teams' questions, and help explain security clearly to every stakeholder, from engineers to managers.\n\nSupport incident governance. You help classify and document incidents, keep Business continuity and Disaster recovery plans up to date, and prepare inputs for DORA incident reports.\n\nAutomate what slows us down. You spot repetitive compliance tasks and automate them with scripts, tools or AI.\n\n🏗️ What you'll help build\n\nOne compliance backbone: A single control system for several regulators in several countries, so Alan can scale without rebuilding compliance each time.\n\nAn automated evidence engine: evidence collected straight from engineering systems with scripts and AI, so audits run continuously instead of as a quarterly rush.\n\nYou'll work closely with Legal, the DPO, Internal Audit and Risk, and day to day with engineering and operations teams.\n\n⭐ What we're looking for\n\nYou want to do the work yourself and grow with it: a permanent, hands-on role where you build things for the long run.\n\n2+ years in security, GRC or compliance (an audit background is fine if you want to move into building).\n\nYou've played a key part in a certification or audit cycle (ISO 27001, HDS, SOC 2 or similar).\n\nYou're curious about how things work technically, and you've automated at least one manual task (a script, a tool, an AI workflow).\n\nYou're fluent in French and English, and comfortable presenting in both.\n\nYou learn fast, ask for feedback, and go into the details when it matters.\n\n🌍 How we work\n\nLocation: You must be legally eligible to work from France, Belgium or Spain.\n\nRemote work: We offer remote work flexibility.\n\nContract type: Permanent contract only (no freelancing).\n\n🎯 Important note: we hire people, not roles.\n\nIf you're excited about this opportunity but don't check every box, we'd love to hear from you. Everyone, no matter how underrepresented, should feel free to apply, as it can only bring learnings or success.\n\n🔖 Check out our About Alan and Career pages, as well as our Medium, blog and Glassdoor page for more info.\n\nYou want to know more about Alan?\n\n🙌 Perks & Benefits: Alaners are provided with a stimulating environment and perks ensuring they are happy, efficient and spend only high-quality time with co-workers.\n\n🤘A strong culture: People joining Alan are often surprised and delighted by our innovative working method. We have a set of cultural values that guide our approach to work\n\nCompensation: €61K – €70K\n\nLevel C0 to C1 • €61K – €70K\n\nFind Jobs in France on Arbeitnow",
+      "skill_requirements": [
+        {
+          "skill": "gdpr",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "With Legal and the DPO, you help translate requirements like DORA, HDS, and GDPR into clear tasks for the teams, and track that they get done."
+        },
+        {
+          "skill": "go",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "You learn fast, ask for feedback, and go into the details when it matters."
+        },
+        {
+          "skill": "iso 27001",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "You'll join Alan's security team to help run our compliance and risk work across ISO 27001, HDS and DORA, across a growing number of countries and regulators."
+        },
+        {
+          "skill": "rust",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "This one is about earning our members' trust: every day, they share their diagnoses, their claims and their care with us."
+        },
+        {
+          "skill": "sast",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "You help classify and document incidents, keep Business continuity and Disaster recovery plans up to date, and prepare inputs for DORA incident reports."
+        }
+      ],
+      "german_analysis": {
+        "category": "none",
+        "level": "none",
+        "mandatory": false,
+        "label": "No German requirement detected",
+        "evidence": ""
+      },
+      "experience_analysis": {
+        "min_years": 2,
+        "max_years": null,
+        "optional": false,
+        "display": "2+ years",
+        "evidence": "2+ years in security, GRC or compliance (an audit background is fine if you want to move into building)."
+      }
+    },
+    {
+      "report_number": 2,
       "job_key": "5905ac43fe0eb9144bfd",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -486,7 +680,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 2,
+      "report_number": 3,
       "job_key": "2bdb63fd55a8fd190ab4",
       "status": "NEW",
       "application_status": "NEW",
@@ -694,7 +888,7 @@
       }
     },
     {
-      "report_number": 3,
+      "report_number": 4,
       "job_key": "97e10fb205544ff97e76",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -852,7 +1046,7 @@
       }
     },
     {
-      "report_number": 4,
+      "report_number": 5,
       "job_key": "d109d27448fdf0dc0ee1",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1123,7 +1317,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 5,
+      "report_number": 6,
       "job_key": "1b23d725f32d2f811703",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1298,9 +1492,9 @@
       "experience_analysis": null
     },
     {
-      "report_number": 6,
+      "report_number": 7,
       "job_key": "1b1e406c400ab223aba4",
-      "status": "NEW",
+      "status": "UPDATED",
       "application_status": "NEW",
       "score": 66,
       "raw_score": 66,
@@ -1355,10 +1549,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-12-08T06:55:14Z",
-      "posting_age_days": 0,
+      "posting_age_days": 1,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 0,
+        "age_days": 1,
         "category": "new",
         "label": "NEW - APPLY QUICKLY"
       },
@@ -1427,7 +1621,7 @@
       ],
       "recommendation": "REVIEW - material seniority, language, or skill risk",
       "description_excerpt": "Awarded 2022’s Best Connectivity Solution, EMnify does more than link the world's most cutting-edge devices. It is a place where curiosity is rewarded, collaboration is abundant, and encouraging others is a way of life. We look for innovative human beings who own the process and love people. Just like IoT, we’re all connected. Learn more about us by visiting www.emnify.com. Why EMnify? EMnify is a vibrant, diverse, and upbeat team. We are largely remote, yet we are united by compassion and expansion. We share the desire to maintain our path to revolutionizing the IoT industry now and for the future. We trust you to structure your day in a way that suits your style of representing us. Your Position EMnify’s development team is growing, and we need your help to shape this growth! With your excellent knowledge of people and interactions as well as processes and tools, we’re betting on you to increase our agility to even higher levels. We don’t just say “flat hierarchies,” we mean it. You’ll work together with a great team of Scrum Masters and Agile Coaches as well as the VPs of Product and Engineering*, and the CTO* (*former Scrum Masters) to help your team achieve its goals and shor…",
-      "full_description": "Awarded 2022’s Best Connectivity Solution, EMnify does more than link the world's most cutting-edge devices. It is a place where curiosity is rewarded, collaboration is abundant, and encouraging others is a way of life. We look for innovative human beings who own the process and love people. Just like IoT, we’re all connected. Learn more about us by visiting www.emnify.com. \n\nWhy EMnify?\n\nEMnify is a vibrant, diverse, and upbeat team. We are largely remote, yet we are united by compassion and expansion. We share the desire to maintain our path to revolutionizing the IoT industry now and for the future. We trust you to structure your day in a way that suits your style of representing us. \n\nYour Position\n\nEMnify’s development team is growing, and we need your help to shape this growth! With your excellent knowledge of people and interactions as well as processes and tools, we’re betting on you to increase our agility to even higher levels.\nWe don’t just say “flat hierarchies,” we mean it. You’ll work together with a great team of Scrum Masters and Agile Coaches as well as the VPs of Product and Engineering*, and the CTO* (*former Scrum Masters) to help your team achieve its goals and shorten our reaction time to changes in the market.\n\nSenior Security Engineer\nWe are looking for a Senior Security Engineer to strengthen our security posture. In this role, you will manage and improve our security infrastructure, support our developers in building and maintaining a secure product, and investigate anomalous or suspicious activity and potential security incidents.\nResponsibilities\n\nDesign, implement, and continuously improve security controls for cloud infrastructure.\n\nOwn vulnerability management and security ticketing for the development org, an be the trusted security advisor for the core platform and networking teams.\n\nMonitor security signals and investigate potential breaches and other security incidents.\n\nLead incident response activities as needed, including containment, root-cause analysis, remediation, and lessons learned.\n\nPartner with the rest of the Product and Engineering org to embed security into development processes and practices.\n\nSupport with access reviews, risk assessments, and audit activities.\n\nEvaluate security tools and technologies and drive practical improvements to the organization’s security maturity.\n\nRequirements\n\nSeveral years of experience in cloud-based security engineering.\n\nStrong knowledge of cloud security, security engineering, vulnerability management and secure development practices; network and telecom security experience is a plus.\n\nHands-on experience designing and implementing security controls in development and production environments (CI/CD, cloud platforms, packet routing and telecom stack).\n\nReal-life experience investigating security incidents and handling sensitive internal matters with discretion.\n\nHuman-first approach to security, and the ability to communicate security topics clearly to both technical and non-technical audiences.\n\nStrong analytical, problem-solving, and communication skills, with a pragmatic and collaborative approach.\n\nExperience with security frameworks, risk management, and relevant compliance requirements is a plus.\n\nBonus Points \n\nYou have organized Agile events, or spoken at Agile conferences\n\nBenefit & Perks\n\n💃 Regular company and team events\n\n🌴 30 days of holidays\n\n📖 Free in-house German lessons for our international teams\n\n🏦 Contribution to the Pension Scheme\n\n🏠 Well-connected offices in Berlin and Wurzburg\n\n🥤Free beverages in the office\n\n⛹️‍♀️Urban Sports Subscription Participation\n\n👥 Buddy Program\n\nWe take affirmative action to ensure equal opportunity for your application, regardless to your nationality, ethnic or national origin, skin color, religion, disability, sex, sexual orientation or gender identity. Your qualification and value add are the deciding factors! \n\nIn case you are living with disabilities, chronic illness or neurodiversity please inform us, to provide you with the proper assistance in the application process. \n\nBefore submitting your application, please read our Privacy Notice here. \n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "full_description": "Awarded 2022’s Best Connectivity Solution, EMnify does more than link the world's most cutting-edge devices. It is a place where curiosity is rewarded, collaboration is abundant, and encouraging others is a way of life. We look for innovative human beings who own the process and love people. Just like IoT, we’re all connected. Learn more about us by visiting www.emnify.com. \n\nWhy EMnify?\n\nEMnify is a vibrant, diverse, and upbeat team. We are largely remote, yet we are united by compassion and expansion. We share the desire to maintain our path to revolutionizing the IoT industry now and for the future. We trust you to structure your day in a way that suits your style of representing us. \n\nYour Position\n\nEMnify’s development team is growing, and we need your help to shape this growth! With your excellent knowledge of people and interactions as well as processes and tools, we’re betting on you to increase our agility to even higher levels.\nWe don’t just say “flat hierarchies,” we mean it. You’ll work together with a great team of Scrum Masters and Agile Coaches as well as the VPs of Product and Engineering*, and the CTO* (*former Scrum Masters) to help your team achieve its goals and shorten our reaction time to changes in the market.\n\nSenior Security Engineer\nWe are looking for a Senior Security Engineer to strengthen our security posture. In this role, you will manage and improve our security infrastructure, support our developers in building and maintaining a secure product, and investigate anomalous or suspicious activity and potential security incidents.\nResponsibilities\n\nDesign, implement, and continuously improve security controls for cloud infrastructure.\n\nOwn vulnerability management and security ticketing for the development org, an be the trusted security advisor for the core platform and networking teams.\n\nMonitor security signals and investigate potential breaches and other security incidents.\n\nLead incident response activities as needed, including containment, root-cause analysis, remediation, and lessons learned.\n\nPartner with the rest of the Product and Engineering org to embed security into development processes and practices.\n\nSupport with access reviews, risk assessments, and audit activities.\n\nEvaluate security tools and technologies and drive practical improvements to the organization’s security maturity.\n\nRequirements\n\nSeveral years of experience in cloud-based security engineering.\n\nStrong knowledge of cloud security, security engineering, vulnerability management and secure development practices; network and telecom security experience is a plus.\n\nHands-on experience designing and implementing security controls in development and production environments (CI/CD, cloud platforms, packet routing and telecom stack).\n\nReal-life experience investigating security incidents and handling sensitive internal matters with discretion.\n\nHuman-first approach to security, and the ability to communicate security topics clearly to both technical and non-technical audiences.\n\nStrong analytical, problem-solving, and communication skills, with a pragmatic and collaborative approach.\n\nExperience with security frameworks, risk management, and relevant compliance requirements is a plus.\n\nBonus Points \n\nYou have organized Agile events, or spoken at Agile conferences\n\nBenefit & Perks\n\n💃 Regular company and team events\n\n🌴 30 days of holidays\n\n📖 Free in-house German lessons for our international teams\n\n🏦 Contribution to the Pension Scheme\n\n🏠 Well-connected offices in Berlin and Wurzburg\n\n🥤Free beverages in the office\n\n⛹️‍♀️Urban Sports Subscription Participation\n\n👥 Buddy Program\n\nWe take affirmative action to ensure equal opportunity for your application, regardless to your nationality, ethnic or national origin, skin color, religion, disability, sex, sexual orientation or gender identity. Your qualification and value add are the deciding factors! \n\nIn case you are living with disabilities, chronic illness or neurodiversity please inform us, to provide you with the proper assistance in the application process. \n\nBefore submitting your application, please read our Privacy Notice here. \n\nFind Jobs in Germany on Arbeitnow",
       "skill_requirements": [
         {
           "skill": "ci/cd",
@@ -1470,7 +1664,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 7,
+      "report_number": 8,
       "job_key": "61bd50c351f4dfeeaeac",
       "status": "NEW",
       "application_status": "NEW",
@@ -1742,7 +1936,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 8,
+      "report_number": 9,
       "job_key": "ecaf28ae20339d26ce75",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1853,7 +2047,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 9,
+      "report_number": 10,
       "job_key": "240800e330239220c3d1",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -2064,292 +2258,6 @@
         "optional": false,
         "display": "5+ years",
         "evidence": "5+ years of demonstrated ability managing security incidents at a global scale and/or experience working in Security Operations Centers (SOC), Product Security Incident Response Teams (PSIRT), and Computer Security Incident Response Teams (CSIRT)."
-      }
-    },
-    {
-      "report_number": 10,
-      "job_key": "a66908ebd474d87a199d",
-      "status": "UPDATED",
-      "application_status": "NEW",
-      "score": 59,
-      "raw_score": 64,
-      "score_cap": 59,
-      "score_cap_reasons": [
-        "Mandatory experience requirement is 6+ years"
-      ],
-      "score_label": "STRETCH",
-      "title": "Senior Cyber Security Engineer",
-      "company": "1Global",
-      "location": "Berlin, Germany",
-      "location_analysis": {
-        "category": "eligible_berlin",
-        "eligible": true,
-        "score": 15,
-        "reason": "Berlin remote role",
-        "verification_required": false,
-        "score_cap": null,
-        "scope": "Berlin",
-        "work_model": "Remote"
-      },
-      "location_scope": "Berlin",
-      "working_model": "Remote",
-      "role_family": {
-        "id": "security_engineering",
-        "label": "Security Engineering",
-        "priority": 2,
-        "confidence": "high",
-        "evidence": [
-          "security engineer",
-          "cyber security engineer",
-          "security engineering",
-          "security controls",
-          "vulnerability"
-        ]
-      },
-      "seniority": {
-        "level": "senior",
-        "label": "Senior",
-        "evidence": "senior"
-      },
-      "url": "https://www.arbeitnow.com/jobs/companies/1global/senior-cyber-security-engineer-berlin-429117",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/1global/senior-cyber-security-engineer-berlin-429117",
-      "canonical_url": "https://www.arbeitnow.com/jobs/companies/1global/senior-cyber-security-engineer-berlin-429117",
-      "source": "Arbeitnow",
-      "sources": [
-        "Arbeitnow"
-      ],
-      "ats": "",
-      "priority_employer": false,
-      "lead_type": "",
-      "post_author": "",
-      "feed_name": "",
-      "published_at": "2026-12-04T09:20:18Z",
-      "posting_age_days": 2,
-      "posting_age_analysis": {
-        "known": true,
-        "age_days": 2,
-        "category": "new",
-        "label": "NEW - APPLY QUICKLY"
-      },
-      "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-12-04T15:13:01Z",
-      "experience_required": "6+ years",
-      "german_requirement": "No German requirement detected",
-      "skill_matches": {
-        "match": [
-          "penetration testing",
-          "python",
-          "security automation",
-          "stakeholder communication",
-          "vulnerability management"
-        ],
-        "partial": [
-          "aws",
-          "cloud security",
-          "incident response",
-          "network security",
-          "siem",
-          "software development"
-        ],
-        "missing": [
-          "bash",
-          "detection engineering",
-          "edr",
-          "iso 27001",
-          "powershell"
-        ],
-        "nice_to_have": []
-      },
-      "mandatory_gaps": [
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with AWS cloud security"
-        },
-        {
-          "skill": "cloud security",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with AWS cloud security"
-        },
-        {
-          "skill": "detection engineering",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with SIEM platforms, including integration of data sources, development of detection rules, configuration of alerts and dashboards"
-        },
-        {
-          "skill": "siem",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with SIEM platforms, including integration of data sources, development of detection rules, configuration of alerts and dashboards"
-        }
-      ],
-      "potential_gaps": [
-        {
-          "skill": "bash",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Python, Bash or PowerShell)"
-        },
-        {
-          "skill": "iso 27001",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Provide technical assistance to support compliance with ISO 27001, ISO 22301 and GSMA certifications"
-        },
-        {
-          "skill": "powershell",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Python, Bash or PowerShell)"
-        }
-      ],
-      "optional_gaps": [
-        {
-          "skill": "edr",
-          "profile_status": "missing",
-          "requirement": "optional",
-          "evidence": "Experience with CrowdStrike Falcon, including Falcon Exposure Management, and/or Elastic SIEM"
-        }
-      ],
-      "score_breakdown": {
-        "role_alignment": 16,
-        "skills": 14,
-        "experience": 0,
-        "location": 15,
-        "language": 10,
-        "seniority": 4,
-        "education": 5
-      },
-      "match_reasons": [
-        "Role family: Security Engineering.",
-        "Berlin remote role.",
-        "Evidenced matches include penetration testing, python, security automation, stakeholder communication, vulnerability management."
-      ],
-      "warnings": [
-        "Requests 6+ years versus approximately 2.1 years in the profile.",
-        "Mandatory gaps: aws, cloud security, detection engineering, siem",
-        "Potential gaps: bash, iso 27001, powershell",
-        "Optional gaps: edr",
-        "Exposure only; do not claim deep expertise: aws, cloud security, incident response, network security, siem, software development",
-        "Mandatory experience requirement is 6+ years"
-      ],
-      "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
-      "description_excerpt": "About Us 1GLOBAL is a technology-driven global mobile communications provider helping enterprises and consumer brands deliver seamless connectivity worldwide. Powered by a best-in-class telecom platform, proprietary eSIM technology, and its own mobile core network across 15 countries, 1GLOBAL operates as a fully regulated telecommunications provider in 43 countries. Founded in 2022, 1GLOBAL has rapidly become one of Europe's fastest-growing telecom technology companies, connecting more than 80 million people and devices globally. Our customers include leading banks, multinational enterprises, global retailers, travel companies, payment service providers, and digital-first businesses. Headquartered in the Netherlands, with R&D hubs in Lisbon, Berlin, and São Paulo, 1GLOBAL employs over 550 professionals across 16 countries. With annual revenues exceeding US$200 million and a strong track record of profitability, we continue to invest in innovation, infrastructure, and international expansion as we redefine the future of global mobile connectivity. About the Role We are looking for an experienced Senior Cyber Security Engineer to join our Cyber Defence team in Berlin. In this hands-…",
-      "full_description": "About Us\n\n1GLOBAL is a technology-driven global mobile communications provider helping enterprises and consumer brands deliver seamless connectivity worldwide. Powered by a best-in-class telecom platform, proprietary eSIM technology, and its own mobile core network across 15 countries, 1GLOBAL operates as a fully regulated telecommunications provider in 43 countries.\n\nFounded in 2022, 1GLOBAL has rapidly become one of Europe's fastest-growing telecom technology companies, connecting more than 80 million people and devices globally. Our customers include leading banks, multinational enterprises, global retailers, travel companies, payment service providers, and digital-first businesses.\n\nHeadquartered in the Netherlands, with R&D hubs in Lisbon, Berlin, and São Paulo, 1GLOBAL employs over 550 professionals across 16 countries. With annual revenues exceeding US$200 million and a strong track record of profitability, we continue to invest in innovation, infrastructure, and international expansion as we redefine the future of global mobile connectivity.\n\nAbout the Role\n\nWe are looking for an experienced Senior Cyber Security Engineer to join our Cyber Defence team in Berlin.\n\nIn this hands-on engineering role, you will help secure and continuously improve our global cloud and on-premises infrastructure. You will build and enhance security monitoring and detection capabilities, investigate and respond to security incidents, manage vulnerabilities and contribute to the security architecture of our systems and services.\n\nWe are looking for a technically strong, proactive and autonomous individual who goes beyond operating existing security tools — someone who can identify security gaps, recommend solutions and take ownership of their implementation.\n\nAbout the Responsibilities \n\nSecurity Monitoring \n\nConfigure and integrate infrastructure, applications and services with enterprise SIEM and security platforms;\n\nDevelop, maintain and optimise detection rules, custom dashboards and alerting capabilities;\n\nImprove security monitoring coverage, detection accuracy and alert quality;\n\nContribute to the migration from Elastic SIEM to CrowdStrike and the continuous development of our security tooling and capabilities.\n\nIncident Response \n\nInvestigate, categorise and respond to escalated security events and incidents, working closely with our external 24/7 security monitoring provider;\n\nLead the technical response to critical security incidents and conduct root cause analysis to drive improvements;\n\nDevelop and improve incident response playbooks, processes and automations;\n\nIdentify opportunities to strengthen detection, prevention and response capabilities.\n\nVulnerability Management \n\nManage and improve the vulnerability management programme \n\nMaintain and operate tools for host and network vulnerability scanning \n\nCollaborate with service owners and technical teams to carry out risk assessment and ensure vulnerabilities are closed within agreed timeframes \n\nThreat Management & Penetration Testing \n\nAssess emerging threats, attack techniques and vulnerabilities to evaluate their potential impact on our infrastructure and services;\n\nCoordinate the annual penetration testing programme conducted by external security specialists;\n\nReview findings, assess associated risks and coordinate remediation with relevant technical teams.\n\nSecurity Design and Architecture \n\nContribute to the security design and architecture of new and existing services across cloud and on-premises environments;\n\nProvide technical security guidance and recommendations to infrastructure, network and software engineering teams;\n\nProactively identify security gaps and propose practical, scalable solutions;\n\nDrive the implementation of security improvements in collaboration with relevant technical teams;\n\nEnsure appropriate security controls are in place to protect system and data confidentiality, availability and integrity.\n\nThird-Party Security Evaluation \n\nConduct technical evaluations of third-party products, services, and suppliers to ensure compliance with security standards and compatibility \n\nEnsure that systems are integrated and configured in a secure manner \n\nSupport for Organisation Certifications \n\nProvide technical assistance to support compliance with ISO 27001, ISO 22301 and GSMA certifications \n\nOn-Call Support \n\nThis role includes participation in an on-call rotation for the escalation of potential security issues. Employees will be expected to provide support outside regular working hours when needed. Additional compensation will be provided for on-call work. \n\nRequirements\n\nAbout You\n\nMust Have\n\n6+ years of professional experience in cybersecurity, with a strong technical and hands-on background;\n\nHands-on security engineering experience, including designing, building, integrating and improving security solutions;\n\nExperience in security architecture, with the ability to design secure solutions and provide technical security guidance to engineering teams;\n\nHands-on experience with SIEM platforms, including integration of data sources, development of detection rules, configuration of alerts and dashboards;\n\nStrong experience in security incident investigation and response;\n\nHands-on experience with AWS cloud security;\n\nExperience securing both cloud and on-premises infrastructure;\n\nStrong technical knowledge of both Linux and Windows operating systems;\n\nDeep understanding of networking and network security principles, including firewalls, intrusion detection and prevention, and encryption;\n\nExperience with host and network vulnerability scanning, vulnerability management and exposure assessment;\n\nScripting and security automation skills (e.g. Python, Bash or PowerShell);\n\nExperience supporting ISO 27001 compliance and certification requirements;\n\nProactive and solution-oriented mindset, with the ability to independently identify security gaps, recommend solutions and drive their implementation;\n\nStrong ownership, organisational skills and attention to detail, with the ability to plan, prioritise and execute multiple projects autonomously;\n\nExcellent verbal and written communication skills in English, with the ability to communicate technical risks and recommendations to both technical and non-technical stakeholders.\n\nAbility to leverage AI tools and technologies (e.g. ChatGPT, Claude, Microsoft Copilot, or similar) to improve productivity, streamline workflows, and enhance day-to-day tasks.\n\nNice to Have\n\nExperience with CrowdStrike Falcon, including Falcon Exposure Management, and/or Elastic SIEM;\n\nExperience supporting GSMA and/or ISO 22301 certification requirements;\n\nExperience coordinating external penetration testing and subsequent remediation activities.\n\nBenefits\n\nWhy 1GLOBAL?\n\nGrowth Opportunities: Advance your career in one of the fastest growing telecommunications companies, expanding over 50% year-on-year under the leadership of successful tech entrepreneurs.\n\nMajor Transaction Exposure: Be in the driver’s seat for transactions that will have an impact on the future telco industry.\n\nWork with a Talented Team: From the Board and the Founders to the Senior Management Team, you will collaborate daily with the most capable and renowned external advisors and constantly being exposed to talented and driven individuals.\n\nDynamic Work Environment: Thrive in a collaborative, fast-paced workplace where innovation is encouraged, and every contribution counts.\n\nProfessional Development: Work alongside industry experts to enhance your skills and knowledge in a cutting-edge field.\n\nInternational Experience: Gain opportunities to work in different 1GLOBAL offices around the world as you grow within the company.\n\nOpen Communication Culture: Join a team where your ideas are heard, and open dialogue is encouraged, fostering a supportive and transparent work environment.\n\nGet Things Done Attitude: Be part of a results-driven team that values efficiency, creativity, and the drive to make a tangible impact in the industry.\n\n1GLOBAL is an equal opportunity employer, we value your character as much as your talent. Diversity drives our innovation, and we offer a collaborative, dynamic, and international work environment. We are excited for you to join our mission to revolutionise connectivity globally.\n\nLegal Notice\n\nThis job advert and its content are the property of 1GLOBAL and are protected by copyright and other intellectual property rights. Copying, reproducing, republishing or distributing this advert, in whole or in part, without 1GLOBAL’s prior written consent is prohibited. 1GLOBAL reserves all rights and may take appropriate action against any unauthorised use.\n\nLegitimate 1GLOBAL vacancies only redirect candidates to its official application channels, including LinkedIn and Workable, and 1GLOBAL never charges fees or request payments as part of our recruitment process. If you are unsure whether a vacancy is genuine, please refer to 1GLOBAL careers page at ​https://www.1global.com/vacancies‌ or contact Find more English Speaking Jobs in Germany on Arbeitnow",
-      "skill_requirements": [
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with AWS cloud security"
-        },
-        {
-          "skill": "cloud security",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with AWS cloud security"
-        },
-        {
-          "skill": "detection engineering",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with SIEM platforms, including integration of data sources, development of detection rules, configuration of alerts and dashboards"
-        },
-        {
-          "skill": "siem",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "Hands-on experience with SIEM platforms, including integration of data sources, development of detection rules, configuration of alerts and dashboards"
-        },
-        {
-          "skill": "stakeholder communication",
-          "profile_status": "match",
-          "requirement": "mandatory",
-          "evidence": "Excellent verbal and written communication skills in English, with the ability to communicate technical risks and recommendations to both technical and non-technical stakeholders."
-        },
-        {
-          "skill": "vulnerability management",
-          "profile_status": "match",
-          "requirement": "mandatory",
-          "evidence": "Experience with host and network vulnerability scanning, vulnerability management and exposure assessment"
-        },
-        {
-          "skill": "bash",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Python, Bash or PowerShell)"
-        },
-        {
-          "skill": "incident response",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "Incident Response"
-        },
-        {
-          "skill": "iso 27001",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Provide technical assistance to support compliance with ISO 27001, ISO 22301 and GSMA certifications"
-        },
-        {
-          "skill": "network security",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "Deep understanding of networking and network security principles, including firewalls, intrusion detection and prevention, and encryption"
-        },
-        {
-          "skill": "powershell",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Python, Bash or PowerShell)"
-        },
-        {
-          "skill": "python",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "Python, Bash or PowerShell)"
-        },
-        {
-          "skill": "security automation",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "Scripting and security automation skills (e.g."
-        },
-        {
-          "skill": "software development",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "Provide technical security guidance and recommendations to infrastructure, network and software engineering teams"
-        },
-        {
-          "skill": "edr",
-          "profile_status": "missing",
-          "requirement": "optional",
-          "evidence": "Experience with CrowdStrike Falcon, including Falcon Exposure Management, and/or Elastic SIEM"
-        },
-        {
-          "skill": "penetration testing",
-          "profile_status": "match",
-          "requirement": "optional",
-          "evidence": "Experience coordinating external penetration testing and subsequent remediation activities."
-        }
-      ],
-      "german_analysis": {
-        "category": "none",
-        "level": "none",
-        "mandatory": false,
-        "label": "No German requirement detected",
-        "evidence": ""
-      },
-      "experience_analysis": {
-        "min_years": 6,
-        "max_years": null,
-        "optional": false,
-        "display": "6+ years",
-        "evidence": "6+ years of professional experience in cybersecurity, with a strong technical and hands-on background"
       }
     }
   ],
