@@ -1,18 +1,18 @@
 # Employer Watchlist Health
 
-**Generated:** 2026-12-09T21:30:54Z
+**Generated:** 2026-12-10T23:19:38Z
 **Scan mode:** Daily
 **Configured employers:** 200
-**Healthy after a completed check:** 186
-**Cooling down:** 14
+**Healthy after a completed check:** 187
+**Cooling down:** 12
 **Invalid identifiers:** 12
 
 ## Scan coverage
 
-- **Greenhouse:** 66/172 selected; 96 scheduled for another batch; 10 cooling down
+- **Greenhouse:** 56/172 selected; 106 scheduled for another batch; 10 cooling down
 - **Ashby:** 9/13 selected; 2 scheduled for another batch; 2 cooling down
-- **Lever:** 4/6 selected; 2 scheduled for another batch; 0 cooling down
-- **Personio:** 3/7 selected; 4 scheduled for another batch; 0 cooling down
+- **Lever:** 3/6 selected; 3 scheduled for another batch; 0 cooling down
+- **Personio:** 6/7 selected; 1 scheduled for another batch; 0 cooling down
 - **Recruitee:** 1/2 selected; 1 scheduled for another batch; 0 cooling down
 
 ## Verified security hiring watch
@@ -38,7 +38,6 @@
 - **Amplitude (greenhouse):** invalid_identifier; next retry 2027-01-01T03:19:59Z; Greenhouse | Amplitude | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/amplitude/jobs?content=true: HTTP Error 404: Not Found
 - **Choco (ashby):** invalid_identifier; next retry 2027-01-05T16:03:30Z; Ashby | Choco | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true: HTTP Error 404: Not Found
 - **ClickHouse (greenhouse):** invalid_identifier; next retry 2027-01-01T03:19:59Z; Greenhouse | ClickHouse | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs?content=true: HTTP Error 404: Not Found
-- **Crypto.com (lever):** temporarily_failed; next retry 2026-12-10T21:30:54Z; Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out
 - **GetYourGuide (greenhouse):** invalid_identifier; next retry 2027-01-03T15:13:01Z; Greenhouse | GetYourGuide | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true: HTTP Error 404: Not Found
 - **Leapsome (ashby):** invalid_identifier; next retry 2027-01-03T15:13:01Z; Ashby | Leapsome | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://api.ashbyhq.com/posting-api/job-board/leapsome?includeCompensation=true: HTTP Error 404: Not Found
 - **Magic Leap (greenhouse):** invalid_identifier; next retry 2026-12-15T14:26:43Z; Greenhouse | Magic Leap | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/magicleap/jobs?content=true: HTTP Error 404: Not Found

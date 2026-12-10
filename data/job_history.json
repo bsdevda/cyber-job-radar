@@ -12702,6 +12702,119 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-10T23:19:38Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 8020,
+      "security_title_candidates": 290,
+      "prefiltered_non_security_jobs": 7730,
+      "unique_jobs_after_deduplication": 229,
+      "duplicates_removed": 61,
+      "jobs_rejected_or_below_threshold": 7951,
+      "relevant_jobs_in_current_run": 8,
+      "new_jobs": 0,
+      "updated_jobs": 1,
+      "strong_matches": 0,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 0,
+      "report_jobs": 45,
+      "jobs_by_source": {
+        "arbeitnow": 2312,
+        "remotive": 14,
+        "linkedin_posts": 0,
+        "greenhouse": 5002,
+        "ashby": 338,
+        "lever": 165,
+        "personio": 186,
+        "recruitee": 3
+      },
+      "employer_mode": "daily",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 23.5,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2312,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 14,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 5002,
+          "requests": 56,
+          "errors": [],
+          "error": "",
+          "companies_checked": 56,
+          "companies_successful": 56,
+          "companies_failed": 0
+        },
+        "ashby": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 338,
+          "requests": 9,
+          "errors": [],
+          "error": "",
+          "companies_checked": 9,
+          "companies_successful": 9,
+          "companies_failed": 0
+        },
+        "lever": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 165,
+          "requests": 3,
+          "errors": [],
+          "error": "",
+          "companies_checked": 3,
+          "companies_successful": 3,
+          "companies_failed": 0
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 186,
+          "requests": 6,
+          "errors": [],
+          "error": "",
+          "companies_checked": 6,
+          "companies_successful": 6,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 3,
+          "requests": 1,
+          "errors": [],
+          "error": "",
+          "companies_checked": 1,
+          "companies_successful": 1,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -20844,6 +20957,14 @@
       "event": "REMOVED",
       "company": "Augustus",
       "title": "Security Engineer"
+    },
+    {
+      "at": "2026-12-10T23:19:38Z",
+      "job_key": "a499e106e72a5744ec9b",
+      "event": "UPDATED",
+      "company": "caronsale",
+      "title": "Senior Security Engineer – Governance, Risk & Compliance (m/f/d)",
+      "score": 59
     }
   ]
 }

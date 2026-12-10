@@ -3631,32 +3631,23 @@
     },
     {
       "week_start": "2026-12-07",
-      "generated_at": "2026-12-09T21:30:54Z",
-      "active_relevant_jobs": 10,
+      "generated_at": "2026-12-10T23:19:38Z",
+      "active_relevant_jobs": 8,
       "role_family_counts": {
         "Security Engineering": 4,
-        "IT Audit / GRC": 2,
+        "IT Audit / GRC": 1,
         "Product Security": 1,
         "SOC / Detection and Response": 1,
-        "Cloud Security / DevSecOps": 1,
-        "Penetration Testing / VAPT": 1
+        "Cloud Security / DevSecOps": 1
       },
       "score_bands": {
-        "60-69 review": 8,
+        "60-69 review": 6,
         "50-59 stretch": 2
       },
       "skill_gaps": {
         "mandatory": [
           {
-            "skill": "iso 27001",
-            "jobs": 3
-          },
-          {
-            "skill": "nist",
-            "jobs": 2
-          },
-          {
-            "skill": "aws",
+            "skill": "incident response",
             "jobs": 2
           },
           {
@@ -3664,11 +3655,11 @@
             "jobs": 1
           },
           {
-            "skill": "ci/cd",
+            "skill": "iso 27001",
             "jobs": 1
           },
           {
-            "skill": "cloud security",
+            "skill": "go",
             "jobs": 1
           },
           {
@@ -3680,11 +3671,15 @@
             "jobs": 1
           },
           {
+            "skill": "aws",
+            "jobs": 1
+          },
+          {
             "skill": "docker",
             "jobs": 1
           },
           {
-            "skill": "incident response",
+            "skill": "nist",
             "jobs": 1
           },
           {
@@ -3692,21 +3687,17 @@
             "jobs": 1
           },
           {
-            "skill": "azure",
+            "skill": "product security",
             "jobs": 1
           }
         ],
         "potential": [
           {
             "skill": "rust",
-            "jobs": 6
-          },
-          {
-            "skill": "go",
             "jobs": 3
           },
           {
-            "skill": "detection engineering",
+            "skill": "iso 27001",
             "jobs": 2
           },
           {
@@ -3714,7 +3705,11 @@
             "jobs": 1
           },
           {
-            "skill": "iso 27001",
+            "skill": "go",
+            "jobs": 1
+          },
+          {
+            "skill": "detection engineering",
             "jobs": 1
           },
           {
@@ -3730,7 +3725,15 @@
             "jobs": 1
           },
           {
-            "skill": "vulnerability disclosure program",
+            "skill": "bug bounty",
+            "jobs": 1
+          },
+          {
+            "skill": "github security",
+            "jobs": 1
+          },
+          {
+            "skill": "software composition analysis",
             "jobs": 1
           }
         ],
@@ -3758,31 +3761,27 @@
           {
             "skill": "terraform",
             "jobs": 1
-          },
-          {
-            "skill": "active directory",
-            "jobs": 1
           }
         ],
         "partial_exposure": [
           {
-            "skill": "aws",
+            "skill": "incident response",
             "jobs": 4
           },
           {
-            "skill": "incident response",
-            "jobs": 4
+            "skill": "aws",
+            "jobs": 3
           },
           {
             "skill": "ci/cd",
             "jobs": 3
           },
           {
-            "skill": "cloud security",
-            "jobs": 3
+            "skill": "javascript",
+            "jobs": 2
           },
           {
-            "skill": "nist",
+            "skill": "product security",
             "jobs": 2
           },
           {
@@ -3790,11 +3789,19 @@
             "jobs": 2
           },
           {
-            "skill": "javascript",
-            "jobs": 1
+            "skill": "cloud security",
+            "jobs": 2
           },
           {
-            "skill": "product security",
+            "skill": "devsecops",
+            "jobs": 2
+          },
+          {
+            "skill": "git",
+            "jobs": 2
+          },
+          {
+            "skill": "network security",
             "jobs": 1
           },
           {
@@ -3803,14 +3810,6 @@
           },
           {
             "skill": "docker",
-            "jobs": 1
-          },
-          {
-            "skill": "devsecops",
-            "jobs": 1
-          },
-          {
-            "skill": "git",
             "jobs": 1
           }
         ]
