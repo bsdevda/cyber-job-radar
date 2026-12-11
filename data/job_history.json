@@ -12815,6 +12815,128 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-11T23:49:55Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 8728,
+      "security_title_candidates": 233,
+      "prefiltered_non_security_jobs": 8495,
+      "unique_jobs_after_deduplication": 190,
+      "duplicates_removed": 43,
+      "jobs_rejected_or_below_threshold": 8676,
+      "relevant_jobs_in_current_run": 9,
+      "new_jobs": 2,
+      "updated_jobs": 2,
+      "strong_matches": 0,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 1,
+      "report_jobs": 45,
+      "jobs_by_source": {
+        "arbeitnow": 2259,
+        "remotive": 13,
+        "linkedin_posts": 0,
+        "greenhouse": 5944,
+        "ashby": 254,
+        "lever": 99,
+        "personio": 159,
+        "recruitee": 0
+      },
+      "employer_mode": "daily",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 23.7,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2259,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 13,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "partial",
+          "ok": true,
+          "jobs": 5944,
+          "requests": 58,
+          "errors": [
+            {
+              "source": "greenhouse",
+              "company": "Cribl",
+              "http_status": 404,
+              "exception_type": "RuntimeError",
+              "description": "Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/cribl/jobs?content=true: HTTP Error 404: Not Found",
+              "message": "Greenhouse | Cribl | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/cribl/jobs?content=true: HTTP Error 404: Not Found"
+            }
+          ],
+          "error": "Greenhouse | Cribl | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/cribl/jobs?content=true: HTTP Error 404: Not Found",
+          "companies_checked": 58,
+          "companies_successful": 57,
+          "companies_failed": 1
+        },
+        "ashby": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 254,
+          "requests": 8,
+          "errors": [],
+          "error": "",
+          "companies_checked": 8,
+          "companies_successful": 8,
+          "companies_failed": 0
+        },
+        "lever": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 99,
+          "requests": 2,
+          "errors": [],
+          "error": "",
+          "companies_checked": 2,
+          "companies_successful": 2,
+          "companies_failed": 0
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 159,
+          "requests": 3,
+          "errors": [],
+          "error": "",
+          "companies_checked": 3,
+          "companies_successful": 3,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "idle",
+          "ok": true,
+          "jobs": 0,
+          "requests": 0,
+          "errors": [],
+          "error": "",
+          "companies_checked": 0,
+          "companies_successful": 0,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -20965,6 +21087,52 @@
       "company": "caronsale",
       "title": "Senior Security Engineer – Governance, Risk & Compliance (m/f/d)",
       "score": 59
+    },
+    {
+      "at": "2026-12-11T23:49:55Z",
+      "job_key": "0630fc42b3e6b7bdfda7",
+      "event": "UPDATED",
+      "company": "Superhuman",
+      "title": "Security Engineer",
+      "score": 69
+    },
+    {
+      "at": "2026-12-11T23:49:55Z",
+      "job_key": "e9ba8f5b71b141794524",
+      "event": "NEW",
+      "company": "Taxfix",
+      "title": "Senior Platform Security Engineer (d/f/m)",
+      "score": 59
+    },
+    {
+      "at": "2026-12-11T23:49:55Z",
+      "job_key": "d356b472817b38294369",
+      "event": "NEW",
+      "company": "Skdse",
+      "title": "Product Security Engineer (All Genders)",
+      "score": 69
+    },
+    {
+      "at": "2026-12-11T23:49:55Z",
+      "job_key": "fcd3d88612c00e3423ee",
+      "event": "UPDATED",
+      "company": "Alan",
+      "title": "Security Engineer Junior - GRC",
+      "score": 69
+    },
+    {
+      "at": "2026-12-11T23:49:55Z",
+      "job_key": "32c54022816bcac2a151",
+      "event": "REMOVED",
+      "company": "Kestra Technologies",
+      "title": "Senior Security Engineer"
+    },
+    {
+      "at": "2026-12-11T23:49:55Z",
+      "job_key": "d50bd6edab70e0a144d3",
+      "event": "REMOVED",
+      "company": "Bitpanda",
+      "title": "Expert, Information Security"
     }
   ]
 }
