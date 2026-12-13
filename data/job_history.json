@@ -12937,6 +12937,119 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-13T22:28:38Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 25490,
+      "security_title_candidates": 841,
+      "prefiltered_non_security_jobs": 24649,
+      "unique_jobs_after_deduplication": 654,
+      "duplicates_removed": 187,
+      "jobs_rejected_or_below_threshold": 25291,
+      "relevant_jobs_in_current_run": 12,
+      "new_jobs": 0,
+      "updated_jobs": 2,
+      "strong_matches": 0,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 0,
+      "report_jobs": 43,
+      "jobs_by_source": {
+        "arbeitnow": 2274,
+        "remotive": 12,
+        "linkedin_posts": 0,
+        "greenhouse": 21283,
+        "ashby": 531,
+        "lever": 1188,
+        "personio": 194,
+        "recruitee": 8
+      },
+      "employer_mode": "full",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 39.9,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2274,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 12,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 21283,
+          "requests": 161,
+          "errors": [],
+          "error": "",
+          "companies_checked": 161,
+          "companies_successful": 161,
+          "companies_failed": 0
+        },
+        "ashby": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 531,
+          "requests": 11,
+          "errors": [],
+          "error": "",
+          "companies_checked": 11,
+          "companies_successful": 11,
+          "companies_failed": 0
+        },
+        "lever": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 1188,
+          "requests": 6,
+          "errors": [],
+          "error": "",
+          "companies_checked": 6,
+          "companies_successful": 6,
+          "companies_failed": 0
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 194,
+          "requests": 7,
+          "errors": [],
+          "error": "",
+          "companies_checked": 7,
+          "companies_successful": 7,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 8,
+          "requests": 2,
+          "errors": [],
+          "error": "",
+          "companies_checked": 2,
+          "companies_successful": 2,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -21133,6 +21246,36 @@
       "event": "REMOVED",
       "company": "Bitpanda",
       "title": "Expert, Information Security"
+    },
+    {
+      "at": "2026-12-13T22:28:38Z",
+      "job_key": "0630fc42b3e6b7bdfda7",
+      "event": "UPDATED",
+      "company": "Superhuman",
+      "title": "Security Engineer",
+      "score": 69
+    },
+    {
+      "at": "2026-12-13T22:28:38Z",
+      "job_key": "e9ba8f5b71b141794524",
+      "event": "UPDATED",
+      "company": "Taxfix",
+      "title": "Senior Platform Security Engineer (d/f/m)",
+      "score": 59
+    },
+    {
+      "at": "2026-12-13T22:28:38Z",
+      "job_key": "d5e70e0d1676f46b2fc2",
+      "event": "REMOVED",
+      "company": "Vinteden",
+      "title": "Senior Product Designer, Security"
+    },
+    {
+      "at": "2026-12-13T22:28:38Z",
+      "job_key": "d109d27448fdf0dc0ee1",
+      "event": "REMOVED",
+      "company": "Camunda",
+      "title": "Information Security Engineer - Application Security"
     }
   ]
 }

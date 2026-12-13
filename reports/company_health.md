@@ -1,19 +1,19 @@
 # Employer Watchlist Health
 
-**Generated:** 2026-12-11T23:49:55Z
-**Scan mode:** Daily
+**Generated:** 2026-12-13T22:28:38Z
+**Scan mode:** Full
 **Configured employers:** 200
-**Healthy after a completed check:** 186
+**Healthy after a completed check:** 187
 **Cooling down:** 13
 **Invalid identifiers:** 13
 
 ## Scan coverage
 
-- **Greenhouse:** 58/172 selected; 104 scheduled for another batch; 10 cooling down
-- **Ashby:** 8/13 selected; 3 scheduled for another batch; 2 cooling down
-- **Lever:** 2/6 selected; 4 scheduled for another batch; 0 cooling down
-- **Personio:** 3/7 selected; 4 scheduled for another batch; 0 cooling down
-- **Recruitee:** 0/2 selected; 2 scheduled for another batch; 0 cooling down
+- **Greenhouse:** 161/172 selected; 0 scheduled for another batch; 11 cooling down
+- **Ashby:** 11/13 selected; 0 scheduled for another batch; 2 cooling down
+- **Lever:** 6/6 selected; 0 scheduled for another batch; 0 cooling down
+- **Personio:** 7/7 selected; 0 scheduled for another batch; 0 cooling down
+- **Recruitee:** 2/2 selected; 0 scheduled for another batch; 0 cooling down
 
 ## Verified security hiring watch
 
@@ -46,5 +46,4 @@
 - **Parloa (greenhouse):** invalid_identifier; next retry 2027-01-05T16:03:30Z; Greenhouse | Parloa | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true: HTTP Error 404: Not Found
 - **Postman (greenhouse):** invalid_identifier; next retry 2026-12-24T18:06:07Z; Greenhouse | Postman | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true: HTTP Error 404: Not Found
 - **Scout AI (greenhouse):** invalid_identifier; next retry 2026-12-22T14:59:26Z; Greenhouse | Scout AI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/scoutai/jobs?content=true: HTTP Error 404: Not Found
-- **Veeva Systems (lever):** temporarily_failed; next retry 2026-12-10T21:30:54Z; Lever | Veeva Systems | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/veeva?mode=json: The read operation timed out
 - **xAI (greenhouse):** invalid_identifier; next retry 2027-01-01T03:19:59Z; Greenhouse | xAI | RuntimeError | HTTP 404 | Request failed after 1 attempt(s): https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true: HTTP Error 404: Not Found

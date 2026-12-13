@@ -3631,27 +3631,32 @@
     },
     {
       "week_start": "2026-12-07",
-      "generated_at": "2026-12-11T23:49:55Z",
-      "active_relevant_jobs": 9,
+      "generated_at": "2026-12-13T22:28:38Z",
+      "active_relevant_jobs": 12,
       "role_family_counts": {
-        "Security Engineering": 3,
+        "Security Engineering": 4,
         "Cloud Security / DevSecOps": 2,
         "Product Security": 2,
-        "IT Audit / GRC": 1,
-        "SOC / Detection and Response": 1
+        "IT Audit / GRC": 2,
+        "SOC / Detection and Response": 1,
+        "Penetration Testing / VAPT": 1
       },
       "score_bands": {
-        "60-69 review": 8,
-        "50-59 stretch": 1
+        "60-69 review": 9,
+        "50-59 stretch": 3
       },
       "skill_gaps": {
         "mandatory": [
+          {
+            "skill": "aws",
+            "jobs": 3
+          },
           {
             "skill": "cloud security",
             "jobs": 2
           },
           {
-            "skill": "aws",
+            "skill": "azure",
             "jobs": 2
           },
           {
@@ -3663,12 +3668,16 @@
             "jobs": 2
           },
           {
+            "skill": "product security",
+            "jobs": 2
+          },
+          {
             "skill": "incident response",
             "jobs": 2
           },
           {
-            "skill": "azure",
-            "jobs": 1
+            "skill": "nist",
+            "jobs": 2
           },
           {
             "skill": "bash",
@@ -3685,32 +3694,28 @@
           {
             "skill": "terraform",
             "jobs": 1
-          },
-          {
-            "skill": "product security",
-            "jobs": 1
-          },
-          {
-            "skill": "rust",
-            "jobs": 1
           }
         ],
         "potential": [
           {
             "skill": "rust",
-            "jobs": 4
+            "jobs": 6
+          },
+          {
+            "skill": "go",
+            "jobs": 3
           },
           {
             "skill": "iso 27001",
             "jobs": 3
           },
           {
-            "skill": "go",
+            "skill": "github security",
             "jobs": 2
           },
           {
-            "skill": "github security",
-            "jobs": 1
+            "skill": "detection engineering",
+            "jobs": 2
           },
           {
             "skill": "infrastructure as code",
@@ -3718,10 +3723,6 @@
           },
           {
             "skill": "gdpr",
-            "jobs": 1
-          },
-          {
-            "skill": "detection engineering",
             "jobs": 1
           },
           {
@@ -3734,6 +3735,14 @@
           },
           {
             "skill": "terraform",
+            "jobs": 1
+          },
+          {
+            "skill": "bug bounty",
+            "jobs": 1
+          },
+          {
+            "skill": "software composition analysis",
             "jobs": 1
           }
         ],
@@ -3769,6 +3778,10 @@
           {
             "skill": "terraform",
             "jobs": 1
+          },
+          {
+            "skill": "active directory",
+            "jobs": 1
           }
         ],
         "partial_exposure": [
@@ -3782,14 +3795,18 @@
           },
           {
             "skill": "aws",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "skill": "ci/cd",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "skill": "devsecops",
+            "jobs": 4
+          },
+          {
+            "skill": "product security",
             "jobs": 3
           },
           {
@@ -3801,24 +3818,20 @@
             "jobs": 2
           },
           {
-            "skill": "product security",
+            "skill": "software development",
             "jobs": 2
           },
           {
-            "skill": "software development",
+            "skill": "javascript",
+            "jobs": 2
+          },
+          {
+            "skill": "nist",
             "jobs": 2
           },
           {
             "skill": "siem",
             "jobs": 2
-          },
-          {
-            "skill": "javascript",
-            "jobs": 1
-          },
-          {
-            "skill": "nist",
-            "jobs": 1
           }
         ]
       },
