@@ -1,7 +1,7 @@
 # Employer Watchlist Health
 
-**Generated:** 2026-12-13T22:28:38Z
-**Scan mode:** Full
+**Generated:** 2026-12-15T02:27:03Z
+**Scan mode:** Daily
 **Configured employers:** 200
 **Healthy after a completed check:** 187
 **Cooling down:** 13
@@ -9,11 +9,11 @@
 
 ## Scan coverage
 
-- **Greenhouse:** 161/172 selected; 0 scheduled for another batch; 11 cooling down
-- **Ashby:** 11/13 selected; 0 scheduled for another batch; 2 cooling down
-- **Lever:** 6/6 selected; 0 scheduled for another batch; 0 cooling down
-- **Personio:** 7/7 selected; 0 scheduled for another batch; 0 cooling down
-- **Recruitee:** 2/2 selected; 0 scheduled for another batch; 0 cooling down
+- **Greenhouse:** 60/172 selected; 101 scheduled for another batch; 11 cooling down
+- **Ashby:** 8/13 selected; 3 scheduled for another batch; 2 cooling down
+- **Lever:** 3/6 selected; 3 scheduled for another batch; 0 cooling down
+- **Personio:** 4/7 selected; 3 scheduled for another batch; 0 cooling down
+- **Recruitee:** 0/2 selected; 2 scheduled for another batch; 0 cooling down
 
 ## Verified security hiring watch
 
