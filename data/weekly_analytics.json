@@ -3851,36 +3851,51 @@
     },
     {
       "week_start": "2026-12-14",
-      "generated_at": "2026-12-16T02:31:34Z",
-      "active_relevant_jobs": 10,
+      "generated_at": "2026-12-16T17:28:11Z",
+      "active_relevant_jobs": 11,
       "role_family_counts": {
+        "Security Engineering": 3,
         "IT Audit / GRC": 3,
-        "SOC / Detection and Response": 2,
-        "Security Engineering": 2,
-        "Product Security": 1,
+        "SOC / Detection and Response": 3,
         "Cloud Security / DevSecOps": 1,
         "Penetration Testing / VAPT": 1
       },
       "score_bands": {
         "60-69 review": 8,
-        "50-59 stretch": 2
+        "50-59 stretch": 3
       },
       "skill_gaps": {
         "mandatory": [
           {
             "skill": "incident response",
-            "jobs": 3
+            "jobs": 4
+          },
+          {
+            "skill": "siem",
+            "jobs": 4
           },
           {
             "skill": "nist",
             "jobs": 3
           },
           {
-            "skill": "siem",
+            "skill": "azure",
+            "jobs": 2
+          },
+          {
+            "skill": "cloud security",
+            "jobs": 2
+          },
+          {
+            "skill": "git",
             "jobs": 2
           },
           {
             "skill": "iso 27001",
+            "jobs": 2
+          },
+          {
+            "skill": "edr",
             "jobs": 2
           },
           {
@@ -3888,49 +3903,37 @@
             "jobs": 2
           },
           {
-            "skill": "gdpr",
+            "skill": "ci/cd",
             "jobs": 1
           },
           {
-            "skill": "rust",
+            "skill": "github actions",
             "jobs": 1
           },
           {
-            "skill": "go",
-            "jobs": 1
-          },
-          {
-            "skill": "edr",
-            "jobs": 1
-          },
-          {
-            "skill": "docker",
-            "jobs": 1
-          },
-          {
-            "skill": "git",
-            "jobs": 1
-          },
-          {
-            "skill": "azure",
+            "skill": "infrastructure as code",
             "jobs": 1
           }
         ],
         "potential": [
           {
-            "skill": "rust",
-            "jobs": 4
-          },
-          {
             "skill": "detection engineering",
             "jobs": 3
           },
           {
-            "skill": "iso 27001",
-            "jobs": 1
+            "skill": "rust",
+            "jobs": 3
           },
           {
             "skill": "go",
+            "jobs": 2
+          },
+          {
+            "skill": "bash",
+            "jobs": 1
+          },
+          {
+            "skill": "iso 27001",
             "jobs": 1
           },
           {
@@ -3948,11 +3951,7 @@
         ],
         "optional": [
           {
-            "skill": "go",
-            "jobs": 1
-          },
-          {
-            "skill": "javascript",
+            "skill": "aws",
             "jobs": 1
           },
           {
@@ -3960,7 +3959,11 @@
             "jobs": 1
           },
           {
-            "skill": "terraform",
+            "skill": "detection engineering",
+            "jobs": 1
+          },
+          {
+            "skill": "iso 27001",
             "jobs": 1
           },
           {
@@ -3971,42 +3974,42 @@
         "partial_exposure": [
           {
             "skill": "incident response",
-            "jobs": 4
+            "jobs": 6
           },
           {
             "skill": "siem",
-            "jobs": 3
+            "jobs": 5
+          },
+          {
+            "skill": "cloud security",
+            "jobs": 4
           },
           {
             "skill": "nist",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "skill": "aws",
             "jobs": 3
           },
           {
-            "skill": "software development",
+            "skill": "git",
             "jobs": 2
           },
           {
-            "skill": "cloud security",
+            "skill": "github actions",
             "jobs": 2
-          },
-          {
-            "skill": "network security",
-            "jobs": 1
           },
           {
             "skill": "ci/cd",
             "jobs": 1
           },
           {
-            "skill": "javascript",
+            "skill": "software development",
             "jobs": 1
           },
           {
-            "skill": "product security",
+            "skill": "network security",
             "jobs": 1
           },
           {
@@ -4014,7 +4017,7 @@
             "jobs": 1
           },
           {
-            "skill": "devsecops",
+            "skill": "product security",
             "jobs": 1
           }
         ]

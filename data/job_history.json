@@ -13276,6 +13276,119 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-16T17:28:11Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 9576,
+      "security_title_candidates": 313,
+      "prefiltered_non_security_jobs": 9263,
+      "unique_jobs_after_deduplication": 239,
+      "duplicates_removed": 74,
+      "jobs_rejected_or_below_threshold": 9491,
+      "relevant_jobs_in_current_run": 11,
+      "new_jobs": 2,
+      "updated_jobs": 1,
+      "strong_matches": 0,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 0,
+      "report_jobs": 43,
+      "jobs_by_source": {
+        "arbeitnow": 2310,
+        "remotive": 12,
+        "linkedin_posts": 0,
+        "greenhouse": 5808,
+        "ashby": 255,
+        "lever": 1027,
+        "personio": 159,
+        "recruitee": 5
+      },
+      "employer_mode": "daily",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 25.4,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2310,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 12,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 5808,
+          "requests": 66,
+          "errors": [],
+          "error": "",
+          "companies_checked": 66,
+          "companies_successful": 66,
+          "companies_failed": 0
+        },
+        "ashby": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 255,
+          "requests": 9,
+          "errors": [],
+          "error": "",
+          "companies_checked": 9,
+          "companies_successful": 9,
+          "companies_failed": 0
+        },
+        "lever": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 1027,
+          "requests": 4,
+          "errors": [],
+          "error": "",
+          "companies_checked": 4,
+          "companies_successful": 4,
+          "companies_failed": 0
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 159,
+          "requests": 3,
+          "errors": [],
+          "error": "",
+          "companies_checked": 3,
+          "companies_successful": 3,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 5,
+          "requests": 1,
+          "errors": [],
+          "error": "",
+          "companies_checked": 1,
+          "companies_successful": 1,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -21580,6 +21693,44 @@
       "event": "REMOVED",
       "company": "Wire Germany GmbH",
       "title": "Senior Security Engineer (f/m/d)"
+    },
+    {
+      "at": "2026-12-16T17:28:11Z",
+      "job_key": "f2fd35687b347eab9a75",
+      "event": "NEW",
+      "company": "Enpal",
+      "title": "Senior Security Engineer (f/x/d)",
+      "score": 59
+    },
+    {
+      "at": "2026-12-16T17:28:11Z",
+      "job_key": "3c2c6fd7cf67073071eb",
+      "event": "UPDATED",
+      "company": "xorlab AG",
+      "title": "Email Security Analyst (L1 / Tier-1 Triage)",
+      "score": 69
+    },
+    {
+      "at": "2026-12-16T17:28:11Z",
+      "job_key": "0afef648ee10858005a3",
+      "event": "NEW",
+      "company": "Moss",
+      "title": "Senior Security Engineer, Detection & Response (f/m/d)",
+      "score": 69
+    },
+    {
+      "at": "2026-12-16T17:28:11Z",
+      "job_key": "1b23d725f32d2f811703",
+      "event": "REMOVED",
+      "company": "wolt",
+      "title": "Senior Software Engineer, Proactive Security"
+    },
+    {
+      "at": "2026-12-16T17:28:11Z",
+      "job_key": "d01b3b06e089068ed11f",
+      "event": "REMOVED",
+      "company": "Wolt - English",
+      "title": "Senior Software Engineer, Proactive Security"
     }
   ]
 }

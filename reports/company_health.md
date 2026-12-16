@@ -1,6 +1,6 @@
 # Employer Watchlist Health
 
-**Generated:** 2026-12-16T02:31:34Z
+**Generated:** 2026-12-16T17:28:11Z
 **Scan mode:** Daily
 **Configured employers:** 200
 **Healthy after a completed check:** 187

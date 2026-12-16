@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:31:34Z",
+  "generated_at": "2026-12-16T17:28:11Z",
   "purpose": "Single-file private handoff for final human/ChatGPT vacancy analysis.",
   "privacy": "Contains sanitized professional evidence only; no CV, email, phone, photo, address or identity documents.",
   "candidate_profile": {
@@ -171,42 +171,42 @@
     "honesty_note": "Match means clearly evidenced professional capability. Partial means transferable experience, familiarity or limited project exposure. Missing means the supplied CV/profile does not support the claim."
   },
   "radar_summary": {
-    "generated_at": "2026-12-16T02:31:34Z",
+    "generated_at": "2026-12-16T17:28:11Z",
     "scoring_version": 2.2,
-    "jobs_collected": 9543,
-    "security_title_candidates": 308,
-    "prefiltered_non_security_jobs": 9235,
-    "unique_jobs_after_deduplication": 234,
+    "jobs_collected": 9576,
+    "security_title_candidates": 313,
+    "prefiltered_non_security_jobs": 9263,
+    "unique_jobs_after_deduplication": 239,
     "duplicates_removed": 74,
-    "jobs_rejected_or_below_threshold": 9459,
-    "relevant_jobs_in_current_run": 10,
-    "new_jobs": 0,
-    "updated_jobs": 3,
+    "jobs_rejected_or_below_threshold": 9491,
+    "relevant_jobs_in_current_run": 11,
+    "new_jobs": 2,
+    "updated_jobs": 1,
     "strong_matches": 0,
     "sources_checked": 8,
     "sources_failed": 0,
     "sources_partial": 0,
     "report_jobs": 43,
     "jobs_by_source": {
-      "arbeitnow": 2259,
-      "remotive": 11,
+      "arbeitnow": 2310,
+      "remotive": 12,
       "linkedin_posts": 0,
-      "greenhouse": 5829,
-      "ashby": 256,
-      "lever": 1024,
+      "greenhouse": 5808,
+      "ashby": 255,
+      "lever": 1027,
       "personio": 159,
       "recruitee": 5
     },
     "employer_mode": "daily",
     "quality_review_schema_version": 1,
     "stored_jobs_excluded_by_current_policy": 360,
-    "workflow_duration_seconds": 26.4
+    "workflow_duration_seconds": 25.4
   },
   "source_status": {
     "arbeitnow": {
       "status": "ok",
       "ok": true,
-      "jobs": 2259,
+      "jobs": 2310,
       "requests": 8,
       "errors": [],
       "error": ""
@@ -214,7 +214,7 @@
     "remotive": {
       "status": "ok",
       "ok": true,
-      "jobs": 11,
+      "jobs": 12,
       "requests": 1,
       "errors": [],
       "error": ""
@@ -230,7 +230,7 @@
     "greenhouse": {
       "status": "ok",
       "ok": true,
-      "jobs": 5829,
+      "jobs": 5808,
       "requests": 66,
       "errors": [],
       "error": "",
@@ -241,7 +241,7 @@
     "ashby": {
       "status": "ok",
       "ok": true,
-      "jobs": 256,
+      "jobs": 255,
       "requests": 9,
       "errors": [],
       "error": "",
@@ -252,7 +252,7 @@
     "lever": {
       "status": "ok",
       "ok": true,
-      "jobs": 1024,
+      "jobs": 1027,
       "requests": 4,
       "errors": [],
       "error": "",
@@ -286,6 +286,232 @@
   "jobs": [
     {
       "report_number": 1,
+      "job_key": "0afef648ee10858005a3",
+      "status": "NEW",
+      "application_status": "NEW",
+      "score": 69,
+      "raw_score": 73,
+      "score_cap": 69,
+      "score_cap_reasons": [
+        "Senior title is above the profile's current 2+ years",
+        "One explicitly mandatory skill is not evidenced"
+      ],
+      "score_label": "REVIEW",
+      "title": "Senior Security Engineer, Detection & Response (f/m/d)",
+      "company": "Moss",
+      "location": "Berlin, Germany",
+      "location_analysis": {
+        "category": "eligible_berlin",
+        "eligible": true,
+        "score": 15,
+        "reason": "Berlin hybrid role",
+        "verification_required": false,
+        "score_cap": null,
+        "scope": "Berlin",
+        "work_model": "Hybrid"
+      },
+      "location_scope": "Berlin",
+      "working_model": "Hybrid",
+      "role_family": {
+        "id": "soc_detection",
+        "label": "SOC / Detection and Response",
+        "priority": 2,
+        "confidence": "high",
+        "evidence": [
+          "detection and response",
+          "siem",
+          "incident response",
+          "detection engineering"
+        ]
+      },
+      "seniority": {
+        "level": "senior",
+        "label": "Senior",
+        "evidence": "senior"
+      },
+      "url": "https://jobs.ashbyhq.com/moss/4bf6e4e3-6b54-40b4-98fc-89b0413c0e49",
+      "apply_url": "https://jobs.ashbyhq.com/moss/4bf6e4e3-6b54-40b4-98fc-89b0413c0e49/application",
+      "canonical_url": "https://jobs.ashbyhq.com/moss/4bf6e4e3-6b54-40b4-98fc-89b0413c0e49",
+      "source": "Ashby",
+      "sources": [
+        "Ashby"
+      ],
+      "ats": "ashby",
+      "priority_employer": true,
+      "lead_type": "",
+      "post_author": "",
+      "feed_name": "",
+      "published_at": "2026-12-16T11:54:21Z",
+      "posting_age_days": 0,
+      "posting_age_analysis": {
+        "known": true,
+        "age_days": 0,
+        "category": "new",
+        "label": "NEW - APPLY QUICKLY"
+      },
+      "urgency": "NEW - APPLY QUICKLY",
+      "first_seen": "2026-12-16T17:28:11Z",
+      "experience_required": null,
+      "german_requirement": "German is preferred/nice-to-have",
+      "skill_matches": {
+        "match": [
+          "frida",
+          "python",
+          "security automation"
+        ],
+        "partial": [
+          "cloud security",
+          "incident response",
+          "nist",
+          "product security",
+          "siem"
+        ],
+        "missing": [
+          "edr"
+        ],
+        "nice_to_have": [
+          "detection engineering (missing)",
+          "iso 27001 (missing)"
+        ]
+      },
+      "mandatory_gaps": [
+        {
+          "skill": "cloud security",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "- Cloud security knowledge (ideally GCP) and experience with Google Workspace or a comparable identity platform"
+        },
+        {
+          "skill": "edr",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "- Hands-on experience with EDR/XDR and SIEM"
+        },
+        {
+          "skill": "siem",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "- Hands-on experience with EDR/XDR and SIEM"
+        }
+      ],
+      "potential_gaps": [],
+      "optional_gaps": [
+        {
+          "skill": "detection engineering",
+          "profile_status": "missing",
+          "requirement": "optional",
+          "evidence": "- Running an attack framework or red team emulation against your own environment, detection engineering, deception technology, and experience in a regulated environment (DORA, ISO 27001, SOC 2) are a plus"
+        },
+        {
+          "skill": "iso 27001",
+          "profile_status": "missing",
+          "requirement": "optional",
+          "evidence": "- Running an attack framework or red team emulation against your own environment, detection engineering, deception technology, and experience in a regulated environment (DORA, ISO 27001, SOC 2) are a plus"
+        }
+      ],
+      "score_breakdown": {
+        "role_alignment": 16,
+        "skills": 16,
+        "experience": 10,
+        "location": 15,
+        "language": 9,
+        "seniority": 4,
+        "education": 3
+      },
+      "match_reasons": [
+        "Role family: SOC / Detection and Response.",
+        "Berlin hybrid role.",
+        "Evidenced matches include frida, python, security automation."
+      ],
+      "warnings": [
+        "Mandatory gaps: cloud security, edr, siem",
+        "Optional gaps: detection engineering, iso 27001",
+        "Exposure only; do not claim deep expertise: cloud security, incident response, nist, product security, siem",
+        "Senior title is above the profile's current 2+ years",
+        "One explicitly mandatory skill is not evidenced"
+      ],
+      "recommendation": "REVIEW - material seniority, language, or skill risk",
+      "description_excerpt": "At Moss, we give finance professionals the power to automate their day-to-day and make forward-thinking decisions. Our culture is what makes that possible: we play to win, we obsess over quality, and we win as One Moss, and it works. Moss closed a €35 million Series C in August 2026, crossing a €1 billion valuation, and became one of Europe's fintech unicorns. Join us for what's next. Senior Security Engineer, Detection & Response (f/m/d) Berlin, Hybrid Attackers now run full intrusion campaigns with agentic tooling, chaining vulnerabilities and reaching privileged access within hours. This role owns how Moss detects and responds at that speed: AI agents that investigate every alert, containment that runs in minutes, deception that catches automated attackers, and the guardrails that keep our own agents safe. You also own corporate and SaaS security. You report to the CISO and join a lean team of senior specialists across Product Security, Platform and Cloud Security, GRC and Technical Operations. Our MDR partner handles first-line monitoring around the clock, so you own the outcome rather than staffing a SOC. This is a hands-on individual-contributor role where AI proposes and ru…",
+      "full_description": "At Moss, we give finance professionals the power to automate their day-to-day and make forward-thinking decisions.\n\nOur culture is what makes that possible: we play to win, we obsess over quality, and we win as One Moss, and it works. Moss closed a €35 million Series C in August 2026, crossing a €1 billion valuation, and became one of Europe's fintech unicorns. Join us for what's next.\n\nSenior Security Engineer, Detection & Response (f/m/d)\nBerlin, Hybrid\n\nAttackers now run full intrusion campaigns with agentic tooling, chaining vulnerabilities and reaching privileged access within hours. This role owns how Moss detects and responds at that speed: AI agents that investigate every alert, containment that runs in minutes, deception that catches automated attackers, and the guardrails that keep our own agents safe. You also own corporate and SaaS security.\n\nYou report to the CISO and join a lean team of senior specialists across Product Security, Platform and Cloud Security, GRC and Technical Operations. Our MDR partner handles first-line monitoring around the clock, so you own the outcome rather than staffing a SOC. This is a hands-on individual-contributor role where AI proposes and rules or people act.\n\nYour responsibilities\n\n- Run and improve the AI agents that triage every alert across EDR, cloud, identity and SaaS, attaching evidence to each verdict and sampling benign closures so quality stays measurable\n\n- Define with the CISO which containment actions run automatically, which need one click and which always need a person, and keep the playbooks behind them sharp\n\n- Protect our own defensive agents by scoping and logging their access, limiting their blast radius and hardening them against prompt injection, such as fake \"authorised test\" notes planted by attackers\n\n- Maintain decoys and canaries (cloud keys, AI service keys, admin accounts) and watch AI gateways, model credentials, usage and spend for misuse\n\n- Manage the 24/7 MDR partnership, including rules of engagement, tuning, escalations and monthly KPIs for management, plus log coverage and retention across MDR and SIEM\n\n- Lead the security on-call rotation with colleagues from Security, TechOps and Platform, act as technical incident lead through complete eviction, support the CISO with DORA reporting, and run tabletop exercises\n\n- Own EDR coverage, SaaS posture, SSO and lifecycle automation, and the inventory of OAuth apps, service accounts, API keys and vendor access, so each can be revoked quickly\n\nAbout you\n\n- 6+ years in security engineering, including 3+ years in detection and response, incident response or security operations\n\n- Led containment and recovery in real incidents\n\n- Built security automation, ideally LLM-based agents or AI-assisted triage\n\n- Understanding of AI system risks such as prompt injection, over-privileged agents and exposed model keys\n\n- Hands-on experience with EDR/XDR and SIEM; working with an external MDR or SOC provider is a plus\n\n- Cloud security knowledge (ideally GCP) and experience with Google Workspace or a comparable identity platform\n\n- Experience securing SaaS and identities: SSO, SCIM, OAuth, service accounts\n\n- Python or similar scripting\n\n- Fluent English; German is a plus\n\n- Willing to join the on-call rotation\n\n- Running an attack framework or red team emulation against your own environment, detection engineering, deception technology, and experience in a regulated environment (DORA, ISO 27001, SOC 2) are a plus\n\nIn addition, here are the skills and attributes we are looking for:\n\n- Clear on where an agent should and should not act alone, and able to explain that line\n\n- Stays constructive and solutions-focused at 3am or mid-audit\n\n- Decides without perfect information and writes the playbook when none exists\n\n- Explains the same risk differently to an engineer, an auditor and a managing director\n\n- Designs controls that protect Moss without slowing down Finance, Sales or Engineering\n\nAbout Moss\n\nMoss is the Finance AI platform for Europe's mid-sized businesses, giving companies real-time visibility and full control over their spend. By automating card issuing, invoice management and expenses, Moss simplifies financial workflows and frees finance and accounting teams from manual, administrative work.\n\nFounded in Berlin and used by more than 10,000 businesses including Flink, Schufa, n8n and Auto1, Moss has raised €220+ million to date and operates in Germany, the Netherlands, the UK and further EU markets. In August 2026, Moss closed a €35 million Series C https://www.getmoss.com/magazine/moss-series-c?origin-page=en-us%2Fcareersled by Portage, crossing a €1 billion valuation and becoming one of Europe's newest fintech unicorns. Moss is backed by investors including Valar Ventures, Tiger Global, Global Founders Capital, Cherry Ventures, A-Star.\n\nWe're a team of 300+ people from 50+ nationalities across 5 offices in Europe and we hire, reward, and grow people based on Moss DNA https://www.linkedin.com/company/moss-finance/life/c2ac8184-5388-4962-ad07-e0bcbfe080f0/?viewAsMember=true: playing to win, obsessing over quality, winning as One Moss. If that's how you want to work, we want to hear from you. - here's what else to expect:\n\n- Top-of-market compensation package, including equity. \n\n- Our vibrant offices are at the heart of our culture, where in-person time fuels collaboration and connection over weekly breakfasts and Friday demos.\n\n- Additional benefits include: 20 days “work from abroad”, 600EUR/GBP Learning & Development Budget, and other local benefits.\n\nUnless stated otherwise, benefits apply to full-time positions (interns and working students receive a tailored package).\n\nBy applying for the above position, you will confirm that you have reviewed and agreed to our Data Privacy Policy https://www.getmoss.com/privacy-policy.",
+      "skill_requirements": [
+        {
+          "skill": "cloud security",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "- Cloud security knowledge (ideally GCP) and experience with Google Workspace or a comparable identity platform"
+        },
+        {
+          "skill": "edr",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "- Hands-on experience with EDR/XDR and SIEM"
+        },
+        {
+          "skill": "siem",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "- Hands-on experience with EDR/XDR and SIEM"
+        },
+        {
+          "skill": "frida",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "- Our vibrant offices are at the heart of our culture, where in-person time fuels collaboration and connection over weekly breakfasts and Friday demos."
+        },
+        {
+          "skill": "incident response",
+          "profile_status": "partial",
+          "requirement": "mentioned",
+          "evidence": "- 6+ years in security engineering, including 3+ years in detection and response, incident response or security operations"
+        },
+        {
+          "skill": "nist",
+          "profile_status": "partial",
+          "requirement": "mentioned",
+          "evidence": "By automating card issuing, invoice management and expenses, Moss simplifies financial workflows and frees finance and accounting teams from manual, administrative work."
+        },
+        {
+          "skill": "product security",
+          "profile_status": "partial",
+          "requirement": "mentioned",
+          "evidence": "You report to the CISO and join a lean team of senior specialists across Product Security, Platform and Cloud Security, GRC and Technical Operations."
+        },
+        {
+          "skill": "python",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "- Python or similar scripting"
+        },
+        {
+          "skill": "security automation",
+          "profile_status": "match",
+          "requirement": "mentioned",
+          "evidence": "- Built security automation, ideally LLM-based agents or AI-assisted triage"
+        },
+        {
+          "skill": "detection engineering",
+          "profile_status": "missing",
+          "requirement": "optional",
+          "evidence": "- Running an attack framework or red team emulation against your own environment, detection engineering, deception technology, and experience in a regulated environment (DORA, ISO 27001, SOC 2) are a plus"
+        },
+        {
+          "skill": "iso 27001",
+          "profile_status": "missing",
+          "requirement": "optional",
+          "evidence": "- Running an attack framework or red team emulation against your own environment, detection engineering, deception technology, and experience in a regulated environment (DORA, ISO 27001, SOC 2) are a plus"
+        }
+      ],
+      "german_analysis": {
+        "category": "nice",
+        "level": "unspecified",
+        "mandatory": false,
+        "label": "German is preferred/nice-to-have",
+        "evidence": "German is a plus"
+      },
+      "experience_analysis": null
+    },
+    {
+      "report_number": 2,
       "job_key": "3c2c6fd7cf67073071eb",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -340,10 +566,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-12-14T17:00:52Z",
-      "posting_age_days": 1,
+      "posting_age_days": 2,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 1,
+        "age_days": 2,
         "category": "new",
         "label": "NEW - APPLY QUICKLY"
       },
@@ -407,7 +633,7 @@
       ],
       "recommendation": "REVIEW - material seniority, language, or skill risk",
       "description_excerpt": "About the role We are building a managed email security service that reviews user reported messages and determines whether they are malicious (phishing, malware, business email compromise, etc.) or legitimate. You will be part of a small, high-accountability team responsible for continuous coverage. Accuracy, speed and clear documentation matter more than volume. Key responsibilities Review and classify emails (and related artefacts) as malicious, suspicious or clean. Analyse sender reputation, links, attachments and message content for indicators of compromise. Use available tools and playbooks to investigate borderline cases. Document findings clearly and escalate true positives or complex cases according to defined procedures. Follow shift handover protocols so coverage remains continuous. Contribute to improving detection on our customer instances. Maintain confidentiality of all customer data and comply with data-protection requirements. Required skills and experience 1+ years of experience in a SOC, email security, SOC triage, incident response, or closely related role (or strong relevant academic/project background plus demonstrable practical skills). Solid understanding of…",
-      "full_description": "About the role\n\nWe are building a managed email security service that reviews user reported messages and determines whether they are malicious (phishing, malware, business email compromise, etc.) or legitimate. You will be part of a small, high-accountability team responsible for continuous coverage. Accuracy, speed and clear documentation matter more than volume.\n\nKey responsibilities\n\nReview and classify emails (and related artefacts) as malicious, suspicious or clean.\n\nAnalyse sender reputation, links, attachments and message content for indicators of compromise.\n\nUse available tools and playbooks to investigate borderline cases.\n\nDocument findings clearly and escalate true positives or complex cases according to defined procedures.\n\nFollow shift handover protocols so coverage remains continuous.\n\nContribute to improving detection on our customer instances.\n\nMaintain confidentiality of all customer data and comply with data-protection requirements.\n\nRequired skills and experience\n\n1+ years of experience in a SOC, email security, SOC triage, incident response, or closely related role (or strong relevant academic/project background plus demonstrable practical skills).\n\nSolid understanding of phishing techniques, email authentication (SPF, DKIM, DMARC), common malware delivery methods and social-engineering tactics.\n\nAbility to read and interpret email headers and basic network indicators.\n\nComfortable working independently on shifts and making clear decisions under time pressure.\n\nGood written English (documentation and communication).\n\nReliable, detail-oriented and able to work nights/weekends as part of a rotating roster.\n\nPreferred / nice to have\n\nExperience with SIEM platforms, email security gateways or sandbox environments.\n\nFamiliarity with phishing analysis tools or sandboxes.\n\nPrior experience in a 24/7 or shift-based environment.\n\nWorking conditions and expectations\n\nRotating shifts covering 24/7 operations (exact pattern to be agreed; typical models include 8-hour shifts).\n\nNight, weekend and public-holiday work is required; applicable premiums will be paid according to local law.\n\nHigh focus on quality and consistency rather than pure ticket volume.\n\nStrict data-handling and confidentiality obligations (customer emails may contain personal or sensitive information).\n\nWhat we offer\n\nCompetitive salary for the local market plus statutory night/overtime premiums.\n\nStructured onboarding and playbooks.\n\nOpportunity to grow into higher-tier analysis or detection engineering as the service matures.\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "full_description": "About the role\n\nWe are building a managed email security service that reviews user reported messages and determines whether they are malicious (phishing, malware, business email compromise, etc.) or legitimate. You will be part of a small, high-accountability team responsible for continuous coverage. Accuracy, speed and clear documentation matter more than volume.\n\nKey responsibilities\n\nReview and classify emails (and related artefacts) as malicious, suspicious or clean.\n\nAnalyse sender reputation, links, attachments and message content for indicators of compromise.\n\nUse available tools and playbooks to investigate borderline cases.\n\nDocument findings clearly and escalate true positives or complex cases according to defined procedures.\n\nFollow shift handover protocols so coverage remains continuous.\n\nContribute to improving detection on our customer instances.\n\nMaintain confidentiality of all customer data and comply with data-protection requirements.\n\nRequired skills and experience\n\n1+ years of experience in a SOC, email security, SOC triage, incident response, or closely related role (or strong relevant academic/project background plus demonstrable practical skills).\n\nSolid understanding of phishing techniques, email authentication (SPF, DKIM, DMARC), common malware delivery methods and social-engineering tactics.\n\nAbility to read and interpret email headers and basic network indicators.\n\nComfortable working independently on shifts and making clear decisions under time pressure.\n\nGood written English (documentation and communication).\n\nReliable, detail-oriented and able to work nights/weekends as part of a rotating roster.\n\nPreferred / nice to have\n\nExperience with SIEM platforms, email security gateways or sandbox environments.\n\nFamiliarity with phishing analysis tools or sandboxes.\n\nPrior experience in a 24/7 or shift-based environment.\n\nWorking conditions and expectations\n\nRotating shifts covering 24/7 operations (exact pattern to be agreed; typical models include 8-hour shifts).\n\nNight, weekend and public-holiday work is required; applicable premiums will be paid according to local law.\n\nHigh focus on quality and consistency rather than pure ticket volume.\n\nStrict data-handling and confidentiality obligations (customer emails may contain personal or sensitive information).\n\nWhat we offer\n\nCompetitive salary for the local market plus statutory night/overtime premiums.\n\nStructured onboarding and playbooks.\n\nOpportunity to grow into higher-tier analysis or detection engineering as the service matures.\n\nFind Jobs in Germany on Arbeitnow",
       "skill_requirements": [
         {
           "skill": "incident response",
@@ -444,7 +670,7 @@
       }
     },
     {
-      "report_number": 2,
+      "report_number": 3,
       "job_key": "0630fc42b3e6b7bdfda7",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -675,7 +901,7 @@
       }
     },
     {
-      "report_number": 3,
+      "report_number": 4,
       "job_key": "d356b472817b38294369",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -925,7 +1151,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 4,
+      "report_number": 5,
       "job_key": "5905ac43fe0eb9144bfd",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1126,7 +1352,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 5,
+      "report_number": 6,
       "job_key": "2bdb63fd55a8fd190ab4",
       "status": "NEW",
       "application_status": "NEW",
@@ -1334,7 +1560,7 @@
       }
     },
     {
-      "report_number": 6,
+      "report_number": 7,
       "job_key": "97e10fb205544ff97e76",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1490,181 +1716,6 @@
         "display": "3+ years",
         "evidence": "Proven experience: 3+ years of security incident response in a production-cloud environment"
       }
-    },
-    {
-      "report_number": 7,
-      "job_key": "1b23d725f32d2f811703",
-      "status": "UPDATED",
-      "application_status": "NEW",
-      "score": 68,
-      "raw_score": 68,
-      "score_cap": 69,
-      "score_cap_reasons": [
-        "Senior title is above the profile's current 2+ years",
-        "One explicitly mandatory skill is not evidenced"
-      ],
-      "score_label": "REVIEW",
-      "title": "Senior Software Engineer, Proactive Security",
-      "company": "wolt",
-      "location": "Berlin, Germany",
-      "location_analysis": {
-        "category": "eligible_berlin",
-        "eligible": true,
-        "score": 15,
-        "reason": "Berlin on-site role",
-        "verification_required": false,
-        "score_cap": null,
-        "scope": "Berlin",
-        "work_model": "On-site"
-      },
-      "location_scope": "Berlin",
-      "working_model": "On-site",
-      "role_family": {
-        "id": "security_engineering",
-        "label": "Security Engineering",
-        "priority": 2,
-        "confidence": "medium",
-        "evidence": [
-          "security engineering"
-        ]
-      },
-      "seniority": {
-        "level": "senior",
-        "label": "Senior",
-        "evidence": "senior"
-      },
-      "url": "https://www.arbeitnow.com/jobs/companies/wolt/senior-software-engineer-proactive-security-berlin-19007",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/wolt/senior-software-engineer-proactive-security-berlin-19007",
-      "canonical_url": "https://www.arbeitnow.com/jobs/companies/wolt/senior-software-engineer-proactive-security-berlin-19007",
-      "source": "Arbeitnow",
-      "sources": [
-        "Arbeitnow"
-      ],
-      "ats": "",
-      "priority_employer": false,
-      "lead_type": "",
-      "post_author": "",
-      "feed_name": "",
-      "published_at": "2026-11-14T00:55:24Z",
-      "posting_age_days": 2,
-      "posting_age_analysis": {
-        "known": true,
-        "age_days": 2,
-        "category": "new",
-        "label": "NEW - APPLY QUICKLY"
-      },
-      "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-11-15T14:26:43Z",
-      "experience_required": null,
-      "german_requirement": "No German requirement detected",
-      "skill_matches": {
-        "match": [
-          "python"
-        ],
-        "partial": [
-          "aws",
-          "software development"
-        ],
-        "missing": [
-          "go",
-          "secrets management",
-          "terraform"
-        ],
-        "nice_to_have": []
-      },
-      "mandatory_gaps": [
-        {
-          "skill": "terraform",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Strong experience with infrastructure as a code tooling like Terraform."
-        }
-      ],
-      "potential_gaps": [
-        {
-          "skill": "go",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Highly skilled in distributed systems and platforms development using program languages such as Java/Scala/Kotlin, Golang, or Python."
-        },
-        {
-          "skill": "secrets management",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Build and maintain core security products, including but not limited to Remote Access Management, Secrets Management, Tokenization, Encryption and Knowledge Graphs, Access Control at global scale."
-        }
-      ],
-      "optional_gaps": [],
-      "score_breakdown": {
-        "role_alignment": 16,
-        "skills": 10,
-        "experience": 10,
-        "location": 15,
-        "language": 10,
-        "seniority": 4,
-        "education": 3
-      },
-      "match_reasons": [
-        "Role family: Security Engineering.",
-        "Berlin on-site role.",
-        "Evidenced matches include python."
-      ],
-      "warnings": [
-        "Mandatory gaps: terraform",
-        "Potential gaps: go, secrets management",
-        "Exposure only; do not claim deep expertise: aws, software development",
-        "Senior title is above the profile's current 2+ years",
-        "One explicitly mandatory skill is not evidenced"
-      ],
-      "recommendation": "REVIEW - material seniority, language, or skill risk",
-      "description_excerpt": "About Wolt At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we’re building the delivery of (almost) everything and you’ll find us in over 500 cities in 30 countries around the world. In 2022 we joined forces with DoorDash and together we keep on dreaming big and expanding across the globe. Working at Wolt isn’t always easy, but it’s definitely exciting. Here you’ll learn more, build more, and ship more than in most other companies. You’ll be challenged a lot, but also have a lot of fun on the way. So, if you’re a self-starter with drive and entrepreneurial spirit, this could be the ride of your life. At Wolt, as a part of Doordash, we’re building the industry’s most scalable and reliable delivery platform to support our three-sided marketplace of consumers, merchants, and courier partners. What makes our team unique: Our global Security team aspires to be the world’s most admired security team, with members across EU, UK and North America (operating as Wolt, Deliveroo and Doordash). We’re shaping our next generation infrastructure that is hardened from the ground up. T…",
-      "full_description": "About Wolt\n\nAt Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we’re building the delivery of (almost) everything and you’ll find us in over 500 cities in 30 countries around the world. In 2022 we joined forces with DoorDash and together we keep on dreaming big and expanding across the globe.\n\nWorking at Wolt isn’t always easy, but it’s definitely exciting. Here you’ll learn more, build more, and ship more than in most other companies. You’ll be challenged a lot, but also have a lot of fun on the way. So, if you’re a self-starter with drive and entrepreneurial spirit, this could be the ride of your life.\n\nAt Wolt, as a part of Doordash, we’re building the industry’s most scalable and reliable delivery platform to support our three-sided marketplace of consumers, merchants, and courier partners. \n\nWhat makes our team unique:\n\nOur global Security team aspires to be the world’s most admired security team, with members across EU, UK and North America (operating as Wolt, Deliveroo and Doordash).\n\nWe’re shaping our next generation infrastructure that is hardened from the ground up. This is a rare opportunity - no legacy tech or off-the-shelf product solutions. There is a lot to do around this new development as well as our “classic” platforms of the three companies.\n\nThe greater team is not just information security - we’re more holistic, and also physical security and safety are a part of our global operations.\n\nThis position is open in our Wolt hubs in Berlin, Germany, or Helsinki, Finland, and will be a part of the Global Security Engineering team.\n\nDay-to-day in this role you’ll:\n\nBuild and maintain core security products, including but not limited to Remote Access Management, Secrets Management, Tokenization, Encryption and Knowledge Graphs, Access Control at global scale.\n\nPartner cross-functionally with Core Infrastructure, Product Engineering, Legal, Security teams and Vendor Partners to build “paved paths” that provide actionable feedback to embed secure design practices into the product and infrastructure development process.\n\nLead the technical direction and roadmap for your assigned area of ownership.\n\nBuild and maintain high Operational Excellence (OE) to ensure we operate T0 services with excellence, rigor and durable standards to ensure minimal to no downtime.\n\nParticipate in on-call rotation and promptly respond to on-call events with urgency and rigor.\n\nManage the lifecycle of security product feature requests and improvements full life-cycle from triage, validation, design, testing, and implementation.\n\nInfluence and drive improvements to engineering standards, leverage advancements and LLMs to improve productivity and velocity.\n\nMentor and coach earlier career engineers, setting and enforcing high standards for Operational Excellence and Software Engineering.\n\nOver time, your role can evolve depending on your interests and skills. Our company is a large place and there’s a lot to do!\n\nAs the Security team sometimes needs to address high-priority security issues as well as ensure the availability of the components we have built, this position includes an on-call duty. On-call compensation and terms will be agreed separately in accordance with the local employment law.\n\nOur humble expectations* \n\nAble to demonstrate a track record of driving improvements to a company’s infrastructure security posture.\n\nBreadth of technical experience across various infrastructure and security areas running in large production environments.\n\nHighly skilled in distributed systems and platforms development using program languages such as Java/Scala/Kotlin, Golang, or Python.\n\nStrong experience with infrastructure as a code tooling like Terraform.\n\nExpertise with cloud infrastructure and management in AWS.\n\nExperience solving complex, systemic issues that require creative thinking and solutions.\n\nExceptional analytical and investigative abilities with hands-on experience leading root cause analysis.\n\nExcellent verbal and written communication skills to review design documents with respect to cloud infrastructure, security and engineering personnel.\n\nMust be comfortable regularly exercising discretion and independent judgment in performing job duties, including evaluating options, making informed decisions, and determining appropriate courses of action within the scope of assigned responsibilities with minimal oversight.\n\nNext steps\n\nThe position will be filled as soon as we find the right person, so make sure to apply as soon as you realize you really want to join us!\n\nOur Commitment to Diversity and Inclusion\n\nWe’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel.\n\nBeware of recruitment scams: DoorDash, Deliveroo, and Wolt will never ask you to pay money or share sensitive financial information during hiring — learn more about our legitimate recruiting process at Recruitment Scam Awareness - DoorDash .\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
-      "skill_requirements": [
-        {
-          "skill": "terraform",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Strong experience with infrastructure as a code tooling like Terraform."
-        },
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "Expertise with cloud infrastructure and management in AWS."
-        },
-        {
-          "skill": "go",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Highly skilled in distributed systems and platforms development using program languages such as Java/Scala/Kotlin, Golang, or Python."
-        },
-        {
-          "skill": "python",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "Highly skilled in distributed systems and platforms development using program languages such as Java/Scala/Kotlin, Golang, or Python."
-        },
-        {
-          "skill": "secrets management",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "Build and maintain core security products, including but not limited to Remote Access Management, Secrets Management, Tokenization, Encryption and Knowledge Graphs, Access Control at global scale."
-        },
-        {
-          "skill": "software development",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "Mentor and coach earlier career engineers, setting and enforcing high standards for Operational Excellence and Software Engineering."
-        }
-      ],
-      "german_analysis": {
-        "category": "none",
-        "level": "none",
-        "mandatory": false,
-        "label": "No German requirement detected",
-        "evidence": ""
-      },
-      "experience_analysis": null
     },
     {
       "report_number": 8,
@@ -2112,19 +2163,19 @@
     },
     {
       "report_number": 10,
-      "job_key": "eb01fcc2c3328f8c9e07",
+      "job_key": "ecaf28ae20339d26ce75",
       "status": "UPDATED",
       "application_status": "NEW",
-      "score": 65,
-      "raw_score": 65,
-      "score_cap": 69,
+      "score": 62,
+      "raw_score": 62,
+      "score_cap": 89,
       "score_cap_reasons": [
-        "One explicitly mandatory skill is not evidenced"
+        "Worldwide/anywhere remote eligibility detected; verify employment from Germany"
       ],
       "score_label": "REVIEW",
-      "title": "🌐 Security & Legal Specialist - Customer Care",
-      "company": "Alan",
-      "location": "Anywhere in France",
+      "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
+      "company": "LILT (Production)",
+      "location": "Remote",
       "location_analysis": {
         "category": "eligible_worldwide_remote",
         "eligible": true,
@@ -2138,23 +2189,20 @@
       "location_scope": "Worldwide remote",
       "working_model": "Remote",
       "role_family": {
-        "id": "it_audit_grc",
-        "label": "IT Audit / GRC",
+        "id": "other_security",
+        "label": "Other Security",
         "priority": 3,
-        "confidence": "medium",
-        "evidence": [
-          "gdpr",
-          "compliance"
-        ]
+        "confidence": "low",
+        "evidence": []
       },
       "seniority": {
         "level": "mid_unspecified",
         "label": "Mid-level or unspecified",
         "evidence": "No explicit seniority marker in title"
       },
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372",
-      "canonical_url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
+      "canonical_url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
       "source": "Arbeitnow",
       "sources": [
         "Arbeitnow"
@@ -2164,79 +2212,65 @@
       "lead_type": "",
       "post_author": "",
       "feed_name": "",
-      "published_at": "2026-12-15T00:40:11Z",
-      "posting_age_days": 1,
+      "published_at": "2026-12-04T12:40:13Z",
+      "posting_age_days": 2,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 1,
+        "age_days": 2,
         "category": "new",
         "label": "NEW - APPLY QUICKLY"
       },
       "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-10-26T13:26:31Z",
-      "experience_required": "1-2 years",
-      "german_requirement": "No German requirement detected",
+      "first_seen": "2026-12-04T15:13:01Z",
+      "experience_required": null,
+      "german_requirement": "German requested; level/strictness unclear",
       "skill_matches": {
         "match": [],
-        "partial": [],
-        "missing": [
-          "gdpr"
+        "partial": [
+          "software development"
         ],
+        "missing": [],
         "nice_to_have": []
       },
-      "mandatory_gaps": [
-        {
-          "skill": "gdpr",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Have at least 1-2 years of experience in one of the following: GDPR / privacy operations, legal complaints handling in a regulated sector, or compliance ops in fintech, insurtech, or health"
-        }
-      ],
+      "mandatory_gaps": [],
       "potential_gaps": [],
       "optional_gaps": [],
       "score_breakdown": {
-        "role_alignment": 12,
-        "skills": 4,
-        "experience": 15,
+        "role_alignment": 10,
+        "skills": 14,
+        "experience": 10,
         "location": 11,
-        "language": 10,
+        "language": 4,
         "seniority": 10,
         "education": 3
       },
       "match_reasons": [
-        "Worldwide/anywhere remote eligibility detected; verify employment from Germany.",
-        "The detected experience requirement is within or close to the 2+ year profile."
+        "Worldwide/anywhere remote eligibility detected; verify employment from Germany."
       ],
       "warnings": [
         "Worldwide/anywhere remote eligibility detected; verify employment from Germany",
-        "Mandatory gaps: gdpr",
-        "One explicitly mandatory skill is not evidenced"
+        "German requested; level/strictness unclear",
+        "Exposure only; do not claim deep expertise: software development"
       ],
       "recommendation": "REVIEW - material seniority, language, or skill risk",
-      "description_excerpt": "Health can’t wait. Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience. We are on an incredible journey to build a global leading company, with a unique culture. We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR. Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond. 🚀 The Challenge Alan is a leading European health insurer with over 1 mil…",
-      "full_description": "Health can’t wait. \n\nNot for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n\nAlan exists to end the wait.\n\nHealth is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n\nSo we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n\nWe are on an incredible journey to build a global leading company, with a unique culture. We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n\nPrevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n\n🚀 The Challenge\n\nAlan is a leading European health insurer with over 1 million members across 4 countries (France, Belgium, Spain, Canada). At its core, Alan is a tech company that believes exceptional member experience is a competitive advantage: fast, empathetic, and reliable service at scale. As of Q1 2026, 40% of conversations are handled automatically.\n\nAt the intersection of Care, Legal, Security, and Data Protection sits a set of topics that are as operationally complex as they are strategically critical: data breaches, GDPR rights requests, security incidents, legal complaints, regulatory reporting.\n\nWe are looking for a Care Legal & Security Specialist to own these topics end-to-end: handling complex cases in close collaboration with Alan's Legal and DPO teams, building the processes and training that allow our ~300 Care agents to manage them with confidence, and identifying where AI and automation can reduce manual load. As Alan accelerates across four countries, what you build in France gets replicated in Spain, Belgium, and Canada: your work doesn't stay local.\n\nThis is not a pure legal role, and it is not a pure ops role. You handle regulatory cases, improve the processes that prevent them from recurring, and scale what works across countries. You will be embedded within our Operational Excellence team, working in close collaboration with Care Ops and the Corporate Unit.\n\n👨‍🚀 Missions\n\n1/ Operational run (60%)\n\nHandle complex security incidents, GDPR cases, and legal complaints escalated from Care agents, including CNIL notifications (drafted in close collaboration with Legal and DPO, within the 72-hour regulatory deadline), account takeover situations, Level 2 and Level 3 complaints, and incoming legal mail\n\nManage interactions with external stakeholders (CNIL, Insurance Ombudsman, Signal Conso) with precision and within regulatory deadlines\n\nOwn KPI monitoring and reporting for legal and security matters; organize yearly complaints reporting for Alan's Board; identify trends and escalate systemic issues to Product teams early\n\n2/ Scalability: process, tools, and training (20%)\n\nDesign and continuously improve workflows, escalation paths, macros, and help center content so Care agents can handle legal and security cases autonomously at L1 and L2\n\nIdentify simplification and automation opportunities across legal and security operations, then collaborate with Care Ops and Product crews to deploy them, rather than solving each case manually\n\nBuild and maintain training materials (case studies, Q&As, simulations), so Care Experts develop real judgment, not just process familiarity\n\nEnsure regulatory training completion across the team\n\n3/ Globalization (20%)\n\nTranslate processes, frameworks, and training materials built for France into resources that Care and Legal/Compliance teams in other countries can adopt\n\nCoordinate actively with counterparts in other countries to share learnings, align on best practices, and anticipate regulatory divergences\n\nBuild shared resources so that when a new country goes live, the Care Legal & Security function isn't starting from scratch\n\nTo deliver on those missions, you will:\n\nSupport Care Experts participating in the Legal & Security taskforce: build their judgment on complex and ambiguous cases, be the primary escalation reference for Care agents facing difficult legal or security situations\n\nCollaborate with the Corporate Unit Lead and Care Ops to shape the Care roadmap on legal and security topics; translate regulatory constraints into executable processes and surface operational insights that should inform policy or product decisions\n\n⭐ You'll excel in this role if you:\n\nDeliver reliably on high-stakes, deadline-driven cases with a real member-centric mindset\n\nHave at least 1-2 years of experience in one of the following: GDPR / privacy operations, legal complaints handling in a regulated sector, or compliance ops in fintech, insurtech, or health\n\nCommunicate with precision and adapt to your audience, whether you're briefing a legal expert, aligning with a product team, or coaching a front-line agent. You get buy-in from agents and managers who didn't ask for a new process, and that's as important as designing the process itself\n\nSpot simplification opportunities and know how to turn them into projects: you identify what should be automated or redesigned, then drive the collaboration with Care Ops and Product to make it happen\n\nAre comfortable navigating regulatory frameworks (GDPR, complaint handling, CNIL) without being a lawyer; you know when to escalate and when to own it, and you're backed by Legal and DPO experts at Alan\n\nAre comfortable making judgment calls in ambiguous situations and moving forward without waiting for all the answers.\n\nAre fluent in French (C1+ written and spoken, essential for CNIL notifications, ombudsman responses, and legal correspondence) and proficient in English for internal Alan collaboration\n\nNo prior legal qualification is required but a background in law is a genuine plus. We are looking for operational rigor, strong communication, and the appetite to build something that scales.\n\nFor this opportunity, we are aiming to hire within the B-C level range.\n\n🌍 How we work\n\nLocation: You must be legally eligible to work from France.\n\nRemote work: We offer remote work flexibility, but we value in-person collaboration.\n\n🎯 Important note: we hire people, not roles.\n\nIf you're excited about this opportunity but don't check every box, we'd love to hear from you. Everyone, no matter how underrepresented, should feel free to apply, as it can only bring learnings or success.\n\nIf you identify yourself as a woman: Did you know that research shows women often apply only when meeting 100% of requirements?\n\nRemember, this is just a guide, not a checklist. We'll be thrilled to receive your application!\n\n🔖 Check out our About Alan and Career pages, as well as our Medium, blog and Glassdoor page for more info.\n\nYou want to know more about Alan?\n\n🙌 Perks & Benefits: Alaners are provided with a stimulating environment and perks ensuring they are happy, efficient and spend only high-quality time with co-workers.\n\n🤘A strong culture: People joining Alan are often surprised and delighted by our innovative working method. We have a set of cultural values that guide our approach to work\n\nFind more English Speaking Jobs in France on Arbeitnow",
+      "description_excerpt": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). We're building a team of native linguists to review machine-translated content in the LILT platform (MTPE) so that it reads accurately and naturally in each market. What you'll do Review and post-edit machine-translated technical content: AI research articles, engineering posts and cybersecurity and threat intelligence reports. Ensure technical terminology is accurate and consistent with the project glossary and style guide. Flag ambiguous source content or terminology questions to the project team. What we're looking for Native speaker of one of the target locales above, in that exact regional variant. Background in AI/ML, data science or cybersecurity, through work, study or extensive translation in the field. Software development experience is a strong plus. Translation or MTPE experience is preferred. Comfortable with dense technical writing and able to keep a steady daily pace. Project details Volume: around 55,000 words per linguist, at roughly 3,800 words per…",
+      "full_description": "About the project\n\nLILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). We're building a team of native linguists to review machine-translated content in the LILT platform (MTPE) so that it reads accurately and naturally in each market.\n\nWhat you'll do\n\nReview and post-edit machine-translated technical content: AI research articles, engineering posts and cybersecurity and threat intelligence reports.\n\nEnsure technical terminology is accurate and consistent with the project glossary and style guide.\n\nFlag ambiguous source content or terminology questions to the project team.\n\nWhat we're looking for\n\nNative speaker of one of the target locales above, in that exact regional variant.\n\nBackground in AI/ML, data science or cybersecurity, through work, study or extensive translation in the field.\n\nSoftware development experience is a strong plus.\n\nTranslation or MTPE experience is preferred.\n\nComfortable with dense technical writing and able to keep a steady daily pace.\n\nProject details\n\nVolume: around 55,000 words per linguist, at roughly 3,800 words per working day.\n\nDuration: about 15 working days.\n\nLocation: fully remote; work is done in the LILT platform.\n\nAI is changing how the world communicates — and LILT is leading that transformation.\n\nLILT's mission is to make the world's information available to everyone, no matter the language they speak. Join our global community who thrive on innovation and excellence. Our collective knowledge, uniqueness, and skills deliver multilingual AI and human-verified services to Enterprises, Governments, and AI Developers around the world.\n\nEarn money. Have fun. Advance human knowledge. Work on diverse projects from anywhere, any time you want. Get paid quickly and fairly, and build your professional network in a supportive community—all through a streamlined application process tailored to your expertise.\n\nInformation collected and processed as part of your application process, including any job applications you choose to submit, is subject to LILT's Privacy Policy at https://lilt.com/legal/privacy.\n\nAt LILT, we are committed to a fair, inclusive, and transparent hiring process. As part of our recruitment efforts, we may use artificial intelligence (AI) and automated tools to assist in the evaluation of applications, including résumé screening, assessment scoring, and interview analysis. These tools are designed to support human decision-making and help us identify qualified candidates efficiently and objectively. All final hiring decisions are made by people. If you have any concerns, require accommodations, or would like to opt-out of the use of AI in our hiring process, please let us know at ----- style=\"min-height:1.5em\">\n\nLILT is an equal opportunity employer. We extend equal opportunity to all individuals without regard to an individual’s race, religion, color, national origin, ancestry, sex, sexual orientation, gender identity, age, physical or mental disability, medical condition, genetic characteristics, veteran or marital status, pregnancy, or any other classification protected by applicable local, state or federal laws. We are committed to the principles of fair employment and the elimination of all discriminatory practices.\n\nFind Jobs in Germany on Arbeitnow",
       "skill_requirements": [
         {
-          "skill": "gdpr",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Have at least 1-2 years of experience in one of the following: GDPR / privacy operations, legal complaints handling in a regulated sector, or compliance ops in fintech, insurtech, or health"
+          "skill": "software development",
+          "profile_status": "partial",
+          "requirement": "mentioned",
+          "evidence": "Software development experience is a strong plus."
         }
       ],
       "german_analysis": {
-        "category": "none",
-        "level": "none",
+        "category": "unspecified",
+        "level": "unspecified",
         "mandatory": false,
-        "label": "No German requirement detected",
-        "evidence": ""
+        "label": "German requested; level/strictness unclear",
+        "evidence": "LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea)."
       },
-      "experience_analysis": {
-        "min_years": 1,
-        "max_years": 2,
-        "optional": false,
-        "display": "1-2 years",
-        "evidence": "Have at least 1-2 years of experience in one of the following: GDPR / privacy operations, legal complaints handling in a regulated sector, or compliance ops in fintech, insurtech, or health"
-      }
+      "experience_analysis": null
     }
   ],
   "analysis_request": {
