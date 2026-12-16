@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T02:27:03Z",
+  "generated_at": "2026-12-16T02:31:34Z",
   "purpose": "Single-file private handoff for final human/ChatGPT vacancy analysis.",
   "privacy": "Contains sanitized professional evidence only; no CV, email, phone, photo, address or identity documents.",
   "candidate_profile": {
@@ -171,42 +171,42 @@
     "honesty_note": "Match means clearly evidenced professional capability. Partial means transferable experience, familiarity or limited project exposure. Missing means the supplied CV/profile does not support the claim."
   },
   "radar_summary": {
-    "generated_at": "2026-12-15T02:27:03Z",
+    "generated_at": "2026-12-16T02:31:34Z",
     "scoring_version": 2.2,
-    "jobs_collected": 7236,
-    "security_title_candidates": 204,
-    "prefiltered_non_security_jobs": 7032,
-    "unique_jobs_after_deduplication": 166,
-    "duplicates_removed": 38,
-    "jobs_rejected_or_below_threshold": 7188,
+    "jobs_collected": 9543,
+    "security_title_candidates": 308,
+    "prefiltered_non_security_jobs": 9235,
+    "unique_jobs_after_deduplication": 234,
+    "duplicates_removed": 74,
+    "jobs_rejected_or_below_threshold": 9459,
     "relevant_jobs_in_current_run": 10,
-    "new_jobs": 1,
-    "updated_jobs": 4,
+    "new_jobs": 0,
+    "updated_jobs": 3,
     "strong_matches": 0,
     "sources_checked": 8,
     "sources_failed": 0,
     "sources_partial": 0,
-    "report_jobs": 45,
+    "report_jobs": 43,
     "jobs_by_source": {
-      "arbeitnow": 2263,
-      "remotive": 12,
+      "arbeitnow": 2259,
+      "remotive": 11,
       "linkedin_posts": 0,
-      "greenhouse": 4345,
-      "ashby": 249,
-      "lever": 203,
-      "personio": 164,
-      "recruitee": 0
+      "greenhouse": 5829,
+      "ashby": 256,
+      "lever": 1024,
+      "personio": 159,
+      "recruitee": 5
     },
     "employer_mode": "daily",
     "quality_review_schema_version": 1,
     "stored_jobs_excluded_by_current_policy": 360,
-    "workflow_duration_seconds": 18.5
+    "workflow_duration_seconds": 26.4
   },
   "source_status": {
     "arbeitnow": {
       "status": "ok",
       "ok": true,
-      "jobs": 2263,
+      "jobs": 2259,
       "requests": 8,
       "errors": [],
       "error": ""
@@ -214,7 +214,7 @@
     "remotive": {
       "status": "ok",
       "ok": true,
-      "jobs": 12,
+      "jobs": 11,
       "requests": 1,
       "errors": [],
       "error": ""
@@ -230,40 +230,29 @@
     "greenhouse": {
       "status": "ok",
       "ok": true,
-      "jobs": 4345,
-      "requests": 60,
+      "jobs": 5829,
+      "requests": 66,
       "errors": [],
       "error": "",
-      "companies_checked": 60,
-      "companies_successful": 60,
+      "companies_checked": 66,
+      "companies_successful": 66,
       "companies_failed": 0
     },
     "ashby": {
       "status": "ok",
       "ok": true,
-      "jobs": 249,
-      "requests": 8,
+      "jobs": 256,
+      "requests": 9,
       "errors": [],
       "error": "",
-      "companies_checked": 8,
-      "companies_successful": 8,
+      "companies_checked": 9,
+      "companies_successful": 9,
       "companies_failed": 0
     },
     "lever": {
       "status": "ok",
       "ok": true,
-      "jobs": 203,
-      "requests": 3,
-      "errors": [],
-      "error": "",
-      "companies_checked": 3,
-      "companies_successful": 3,
-      "companies_failed": 0
-    },
-    "personio": {
-      "status": "ok",
-      "ok": true,
-      "jobs": 164,
+      "jobs": 1024,
       "requests": 4,
       "errors": [],
       "error": "",
@@ -271,242 +260,34 @@
       "companies_successful": 4,
       "companies_failed": 0
     },
-    "recruitee": {
-      "status": "idle",
+    "personio": {
+      "status": "ok",
       "ok": true,
-      "jobs": 0,
-      "requests": 0,
+      "jobs": 159,
+      "requests": 3,
       "errors": [],
       "error": "",
-      "companies_checked": 0,
-      "companies_successful": 0,
+      "companies_checked": 3,
+      "companies_successful": 3,
+      "companies_failed": 0
+    },
+    "recruitee": {
+      "status": "ok",
+      "ok": true,
+      "jobs": 5,
+      "requests": 1,
+      "errors": [],
+      "error": "",
+      "companies_checked": 1,
+      "companies_successful": 1,
       "companies_failed": 0
     }
   },
   "jobs": [
     {
       "report_number": 1,
-      "job_key": "ee26b5584b18ccd4bfad",
-      "status": "UPDATED",
-      "application_status": "NEW",
-      "score": 69,
-      "raw_score": 70,
-      "score_cap": 69,
-      "score_cap_reasons": [
-        "Senior title is above the profile's current 2+ years",
-        "At least one explicitly mandatory skill has exposure only"
-      ],
-      "score_label": "REVIEW",
-      "title": "Senior Platform Security Engineer",
-      "company": "vCluster Labs",
-      "location": "EMEA | United States",
-      "location_analysis": {
-        "category": "eligible_europe_remote",
-        "eligible": true,
-        "score": 13,
-        "reason": "Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country",
-        "verification_required": true,
-        "score_cap": 89,
-        "scope": "Europe remote",
-        "work_model": "Remote"
-      },
-      "location_scope": "Europe remote",
-      "working_model": "Remote",
-      "role_family": {
-        "id": "cloud_devsecops",
-        "label": "Cloud Security / DevSecOps",
-        "priority": 2,
-        "confidence": "high",
-        "evidence": [
-          "platform security",
-          "cloud security",
-          "devsecops"
-        ]
-      },
-      "seniority": {
-        "level": "senior",
-        "label": "Senior",
-        "evidence": "senior"
-      },
-      "url": "https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b",
-      "apply_url": "https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b/application",
-      "canonical_url": "https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b",
-      "source": "Ashby",
-      "sources": [
-        "Ashby"
-      ],
-      "ats": "ashby",
-      "priority_employer": true,
-      "lead_type": "",
-      "post_author": "",
-      "feed_name": "",
-      "published_at": "2026-12-04T17:41:27Z",
-      "posting_age_days": 10,
-      "posting_age_analysis": {
-        "known": true,
-        "age_days": 10,
-        "category": "current",
-        "label": "OPEN FOR REVIEW"
-      },
-      "urgency": "OPEN FOR REVIEW",
-      "first_seen": "2026-12-06T16:03:30Z",
-      "experience_required": null,
-      "german_requirement": "No German requirement detected",
-      "skill_matches": {
-        "match": [
-          "application security",
-          "threat modeling",
-          "vulnerability management"
-        ],
-        "partial": [
-          "aws",
-          "cloud security",
-          "devsecops",
-          "git",
-          "github actions"
-        ],
-        "missing": [
-          "kubernetes",
-          "rust",
-          "terraform"
-        ],
-        "nice_to_have": []
-      },
-      "mandatory_gaps": [
-        {
-          "skill": "git",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "- Pipeline and supply chain security: Hands-on experience securing GitHub pipelines and the runners and infrastructure they execute on."
-        }
-      ],
-      "potential_gaps": [
-        {
-          "skill": "kubernetes",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
-        },
-        {
-          "skill": "rust",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "We're the #1 platform for AI infrastructure, trusted by the world's fastest-growing AI cloud builders."
-        },
-        {
-          "skill": "terraform",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
-        }
-      ],
-      "optional_gaps": [],
-      "score_breakdown": {
-        "role_alignment": 16,
-        "skills": 14,
-        "experience": 10,
-        "location": 13,
-        "language": 10,
-        "seniority": 4,
-        "education": 3
-      },
-      "match_reasons": [
-        "Role family: Cloud Security / DevSecOps.",
-        "Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country.",
-        "Evidenced matches include application security, threat modeling, vulnerability management."
-      ],
-      "warnings": [
-        "Europe/EU/EMEA remote eligibility detected; verify Germany is an employing country",
-        "Mandatory gaps: git",
-        "Potential gaps: kubernetes, rust, terraform",
-        "Exposure only; do not claim deep expertise: aws, cloud security, devsecops, git, github actions",
-        "Senior title is above the profile's current 2+ years",
-        "At least one explicitly mandatory skill has exposure only"
-      ],
-      "recommendation": "REVIEW - material seniority, language, or skill risk",
-      "description_excerpt": "As a Senior Platform Security Engineer at vCluster Labs, you aren't just running scans and filing tickets; you are building the security platform the rest of engineering stands on. Our customers install and run our licensed product in their own environments, so the security of how we build, test and release it matters as much as the code itself. You will own the security services, pipelines and guardrails that keep our infrastructure and our agents safe, and make security something every team can use without slowing down. As a Senior Platform Security Engineer, your role will include: - CVE and vulnerability management: You will own vulnerability scanning and triage across our code and artifacts such as container images, and the infrastructure and process behind it. You will partner with the owning teams on fixes, alongside the remediation automation we already have. - Pipeline security: You will secure our build and release pipelines in GitHub Actions and the runners they execute on: short-lived credentials, runner isolation and artifact provenance. Our pipelines are complex because our product is licensed and tested in many ways; you will make them safe without making them slow.…",
-      "full_description": "As a Senior Platform Security Engineer at vCluster Labs, you aren't just running scans and filing tickets; you are building the security platform the rest of engineering stands on. Our customers install and run our licensed product in their own environments, so the security of how we build, test and release it matters as much as the code itself. You will own the security services, pipelines and guardrails that keep our infrastructure and our agents safe, and make security something every team can use without slowing down.\n\nAs a Senior Platform Security Engineer, your role will include:\n\n- CVE and vulnerability management: You will own vulnerability scanning and triage across our code and artifacts such as container images, and the infrastructure and process behind it. You will partner with the owning teams on fixes, alongside the remediation automation we already have.\n\n- Pipeline security: You will secure our build and release pipelines in GitHub Actions and the runners they execute on: short-lived credentials, runner isolation and artifact provenance. Our pipelines are complex because our product is licensed and tested in many ways; you will make them safe without making them slow.\n\n- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online.\n\n- Agentic and AI security: You will build guardrails for the agents our teams run every day: scoped tool permissions, approval for sensitive actions, prompt injection testing, and auditable policy that doesn't depend on reading transcripts.\n\n- Security as a platform service: You will choose and integrate security tools and processes, document them, and help other teams adopt them, working closely with our application security team.\n\nThis role could be a fit for you if you bring:\n\n- Security engineering depth: 5+ years in security engineering, platform security, DevSecOps or a similar hands-on role.\n\n- CVE management expertise: You know how CVEs work and have run vulnerability management at scale, including scanning vendors such as Mend, Snyk or similar.\n\n- Pipeline and supply chain security: Hands-on experience securing GitHub pipelines and the runners and infrastructure they execute on.\n\n- Infrastructure and cloud security: Experience securing Terraform, Kubernetes and public cloud environments such as AWS or GCP.\n\n- Strong security fundamentals: Risk assessment, threat modelling and the judgment to prioritize what actually matters.\n\nBonus points for:\n\n- AI security tooling: You have worked with prompt injection defences, policy engines or other security tools for AI and agents.\n\n- Automation: You build automation, including with AI, rather than handling security work by hand.\n\n- Open source: Contributions to security or cloud native projects.\n\n- Licensed software: Experience securing the build and release of software that customers install themselves.\n\n- GPU infrastructure: Experience securing GPU infrastructure, as our own data center with NVIDIA B300s comes online.\n\nABOUT VCLUSTER LABS\n\nWe're the #1 platform for AI infrastructure, trusted by the world's fastest-growing AI cloud builders. We're a venture-backed startup that's raised over $28M from top-tier investors including Khosla Ventures (first investor in OpenAI, GitLab, Stripe, and DoorDash), and we're in a hyper-growth phase looking for motivated people to join our team. Our headquarters are in San Francisco (Salesforce Tower), but our team is distributed around the globe with a remote-first culture.\n\nWe give AI Cloud providers and AI factories a hyperscaler-like experience on their own GPU infrastructure. Our platform runs the full stack an operator needs, from bare metal provisioning and node lifecycle management up through managed Kubernetes, Slurm, Ray, and inference clusters, so they can turn raw GPUs into cluster products they can sell in days instead of spending 12+ months building it themselves. Today we power over 100,000 GPUs and 1 million CPUs across 50+ AI clouds and Fortune 500 companies, backed by a team of 40+ infrastructure engineers who build alongside our customers rather than just shipping them software.\n\nWe're the company behind vCluster, the open source technology for tenant isolation on Kubernetes, with 11,000+ GitHub stars and 40M+ tenant clusters created since 2021. Open source is part of our DNA. At KubeCon North America 2025, we launched our Infrastructure Tenancy Platform for AI, a Kubernetes-native framework built for running AI, ML, and GPU-intensive workloads anywhere, with an NVIDIA-validated reference architecture for DGX systems.\n\nBenefits\n\nWe offer the following benefits:\n\n- Competitive Salary: We offer a competitive compensation package, including equity.\n\n- Premium Insurance: Health, dental, vision, and life Insurance, including plans for you and eligible dependents (benefits vary depending on country).\n\n- Flexible Working Schedule: You have a doctor’s appointment or need to head to the supermarket to get groceries at 2pm? We won’t have an issue with that. To us, results matter more than clocking in and out at the same time every day.\n\n- Workplace Flexibility: We’re very flexible about where you work. We know things can change in life and we’re happy to adjust the work environment for you along the way.\n\nCULTURE & VALUES\n\nAt vCluster Labs, we value and stand for:\n\n1. Make it Happen: We have a relentless bias for action and the grit to push through obstacles. We do whatever it takes to figure it out, put in the work, and ruthlessly prioritize the actions that drive measurable impact for the business.\n\n2. Own the Outcome: We understand that our responsibility doesn't end when a task is checked off; it ends when the value is delivered. We connect our daily individual actions to the broader success of the company and our customers.\n\n3. Create Wow: We measure success by the experience we generate, both inside and outside the company. For our customers, this means impressive speed and intuitive experiences. For our team, this means going the extra mile to support one another and to continuously drive each other to new heights.\n\n4. Open Source, Open Mind: We are actively contributing to and maintaining open-source projects. Internally, we foster meritocracy in which the strongest ideas win, no matter who or where they come from.\n\n5. Build Tomorrow’s Standards, Intentionally: We don't just ship software; we define the state-of-the-art of tomorrow. We are fearless in tearing down old approaches to build something better, but we are disciplined in how we do it because we know our users rely on our technology to run mission-critical infrastructure platforms.",
-      "skill_requirements": [
-        {
-          "skill": "git",
-          "profile_status": "partial",
-          "requirement": "mandatory",
-          "evidence": "- Pipeline and supply chain security: Hands-on experience securing GitHub pipelines and the runners and infrastructure they execute on."
-        },
-        {
-          "skill": "application security",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "- Security as a platform service: You will choose and integrate security tools and processes, document them, and help other teams adopt them, working closely with our application security team."
-        },
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
-        },
-        {
-          "skill": "cloud security",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "- Infrastructure and cloud security: Experience securing Terraform, Kubernetes and public cloud environments such as AWS or GCP."
-        },
-        {
-          "skill": "devsecops",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "- Security engineering depth: 5+ years in security engineering, platform security, DevSecOps or a similar hands-on role."
-        },
-        {
-          "skill": "github actions",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "- Pipeline security: You will secure our build and release pipelines in GitHub Actions and the runners they execute on: short-lived credentials, runner isolation and artifact provenance."
-        },
-        {
-          "skill": "kubernetes",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
-        },
-        {
-          "skill": "rust",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "We're the #1 platform for AI infrastructure, trusted by the world's fastest-growing AI cloud builders."
-        },
-        {
-          "skill": "terraform",
-          "profile_status": "missing",
-          "requirement": "mentioned",
-          "evidence": "- Infrastructure security: You will secure our internal infrastructure across AWS, Google Cloud and DigitalOcean, including Terraform and Kubernetes, and help us secure our own data centers as they come online."
-        },
-        {
-          "skill": "threat modeling",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "- Strong security fundamentals: Risk assessment, threat modelling and the judgment to prioritize what actually matters."
-        },
-        {
-          "skill": "vulnerability management",
-          "profile_status": "match",
-          "requirement": "mentioned",
-          "evidence": "- CVE and vulnerability management: You will own vulnerability scanning and triage across our code and artifacts such as container images, and the infrastructure and process behind it."
-        }
-      ],
-      "german_analysis": {
-        "category": "none",
-        "level": "none",
-        "mandatory": false,
-        "label": "No German requirement detected",
-        "evidence": ""
-      },
-      "experience_analysis": null
-    },
-    {
-      "report_number": 2,
       "job_key": "3c2c6fd7cf67073071eb",
-      "status": "NEW",
+      "status": "UPDATED",
       "application_status": "NEW",
       "score": 69,
       "raw_score": 79,
@@ -559,10 +340,10 @@
       "post_author": "",
       "feed_name": "",
       "published_at": "2026-12-14T17:00:52Z",
-      "posting_age_days": 0,
+      "posting_age_days": 1,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 0,
+        "age_days": 1,
         "category": "new",
         "label": "NEW - APPLY QUICKLY"
       },
@@ -626,7 +407,7 @@
       ],
       "recommendation": "REVIEW - material seniority, language, or skill risk",
       "description_excerpt": "About the role We are building a managed email security service that reviews user reported messages and determines whether they are malicious (phishing, malware, business email compromise, etc.) or legitimate. You will be part of a small, high-accountability team responsible for continuous coverage. Accuracy, speed and clear documentation matter more than volume. Key responsibilities Review and classify emails (and related artefacts) as malicious, suspicious or clean. Analyse sender reputation, links, attachments and message content for indicators of compromise. Use available tools and playbooks to investigate borderline cases. Document findings clearly and escalate true positives or complex cases according to defined procedures. Follow shift handover protocols so coverage remains continuous. Contribute to improving detection on our customer instances. Maintain confidentiality of all customer data and comply with data-protection requirements. Required skills and experience 1+ years of experience in a SOC, email security, SOC triage, incident response, or closely related role (or strong relevant academic/project background plus demonstrable practical skills). Solid understanding of…",
-      "full_description": "About the role\n\nWe are building a managed email security service that reviews user reported messages and determines whether they are malicious (phishing, malware, business email compromise, etc.) or legitimate. You will be part of a small, high-accountability team responsible for continuous coverage. Accuracy, speed and clear documentation matter more than volume.\n\nKey responsibilities\n\nReview and classify emails (and related artefacts) as malicious, suspicious or clean.\n\nAnalyse sender reputation, links, attachments and message content for indicators of compromise.\n\nUse available tools and playbooks to investigate borderline cases.\n\nDocument findings clearly and escalate true positives or complex cases according to defined procedures.\n\nFollow shift handover protocols so coverage remains continuous.\n\nContribute to improving detection on our customer instances.\n\nMaintain confidentiality of all customer data and comply with data-protection requirements.\n\nRequired skills and experience\n\n1+ years of experience in a SOC, email security, SOC triage, incident response, or closely related role (or strong relevant academic/project background plus demonstrable practical skills).\n\nSolid understanding of phishing techniques, email authentication (SPF, DKIM, DMARC), common malware delivery methods and social-engineering tactics.\n\nAbility to read and interpret email headers and basic network indicators.\n\nComfortable working independently on shifts and making clear decisions under time pressure.\n\nGood written English (documentation and communication).\n\nReliable, detail-oriented and able to work nights/weekends as part of a rotating roster.\n\nPreferred / nice to have\n\nExperience with SIEM platforms, email security gateways or sandbox environments.\n\nFamiliarity with phishing analysis tools or sandboxes.\n\nPrior experience in a 24/7 or shift-based environment.\n\nWorking conditions and expectations\n\nRotating shifts covering 24/7 operations (exact pattern to be agreed; typical models include 8-hour shifts).\n\nNight, weekend and public-holiday work is required; applicable premiums will be paid according to local law.\n\nHigh focus on quality and consistency rather than pure ticket volume.\n\nStrict data-handling and confidentiality obligations (customer emails may contain personal or sensitive information).\n\nWhat we offer\n\nCompetitive salary for the local market plus statutory night/overtime premiums.\n\nStructured onboarding and playbooks.\n\nOpportunity to grow into higher-tier analysis or detection engineering as the service matures.\n\nFind Jobs in Germany on Arbeitnow",
+      "full_description": "About the role\n\nWe are building a managed email security service that reviews user reported messages and determines whether they are malicious (phishing, malware, business email compromise, etc.) or legitimate. You will be part of a small, high-accountability team responsible for continuous coverage. Accuracy, speed and clear documentation matter more than volume.\n\nKey responsibilities\n\nReview and classify emails (and related artefacts) as malicious, suspicious or clean.\n\nAnalyse sender reputation, links, attachments and message content for indicators of compromise.\n\nUse available tools and playbooks to investigate borderline cases.\n\nDocument findings clearly and escalate true positives or complex cases according to defined procedures.\n\nFollow shift handover protocols so coverage remains continuous.\n\nContribute to improving detection on our customer instances.\n\nMaintain confidentiality of all customer data and comply with data-protection requirements.\n\nRequired skills and experience\n\n1+ years of experience in a SOC, email security, SOC triage, incident response, or closely related role (or strong relevant academic/project background plus demonstrable practical skills).\n\nSolid understanding of phishing techniques, email authentication (SPF, DKIM, DMARC), common malware delivery methods and social-engineering tactics.\n\nAbility to read and interpret email headers and basic network indicators.\n\nComfortable working independently on shifts and making clear decisions under time pressure.\n\nGood written English (documentation and communication).\n\nReliable, detail-oriented and able to work nights/weekends as part of a rotating roster.\n\nPreferred / nice to have\n\nExperience with SIEM platforms, email security gateways or sandbox environments.\n\nFamiliarity with phishing analysis tools or sandboxes.\n\nPrior experience in a 24/7 or shift-based environment.\n\nWorking conditions and expectations\n\nRotating shifts covering 24/7 operations (exact pattern to be agreed; typical models include 8-hour shifts).\n\nNight, weekend and public-holiday work is required; applicable premiums will be paid according to local law.\n\nHigh focus on quality and consistency rather than pure ticket volume.\n\nStrict data-handling and confidentiality obligations (customer emails may contain personal or sensitive information).\n\nWhat we offer\n\nCompetitive salary for the local market plus statutory night/overtime premiums.\n\nStructured onboarding and playbooks.\n\nOpportunity to grow into higher-tier analysis or detection engineering as the service matures.\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
       "skill_requirements": [
         {
           "skill": "incident response",
@@ -663,7 +444,7 @@
       }
     },
     {
-      "report_number": 3,
+      "report_number": 2,
       "job_key": "0630fc42b3e6b7bdfda7",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -894,7 +675,7 @@
       }
     },
     {
-      "report_number": 4,
+      "report_number": 3,
       "job_key": "d356b472817b38294369",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1144,7 +925,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 5,
+      "report_number": 4,
       "job_key": "5905ac43fe0eb9144bfd",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1345,7 +1126,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 6,
+      "report_number": 5,
       "job_key": "2bdb63fd55a8fd190ab4",
       "status": "NEW",
       "application_status": "NEW",
@@ -1553,7 +1334,7 @@
       }
     },
     {
-      "report_number": 7,
+      "report_number": 6,
       "job_key": "97e10fb205544ff97e76",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1711,7 +1492,7 @@
       }
     },
     {
-      "report_number": 8,
+      "report_number": 7,
       "job_key": "1b23d725f32d2f811703",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -1886,7 +1667,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 9,
+      "report_number": 8,
       "job_key": "1b1e406c400ab223aba4",
       "status": "UPDATED",
       "application_status": "NEW",
@@ -2058,7 +1839,7 @@
       "experience_analysis": null
     },
     {
-      "report_number": 10,
+      "report_number": 9,
       "job_key": "61bd50c351f4dfeeaeac",
       "status": "NEW",
       "application_status": "NEW",
@@ -2328,6 +2109,134 @@
         "evidence": "- Backed by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us to a $5.2bn valuation"
       },
       "experience_analysis": null
+    },
+    {
+      "report_number": 10,
+      "job_key": "eb01fcc2c3328f8c9e07",
+      "status": "UPDATED",
+      "application_status": "NEW",
+      "score": 65,
+      "raw_score": 65,
+      "score_cap": 69,
+      "score_cap_reasons": [
+        "One explicitly mandatory skill is not evidenced"
+      ],
+      "score_label": "REVIEW",
+      "title": "🌐 Security & Legal Specialist - Customer Care",
+      "company": "Alan",
+      "location": "Anywhere in France",
+      "location_analysis": {
+        "category": "eligible_worldwide_remote",
+        "eligible": true,
+        "score": 11,
+        "reason": "Worldwide/anywhere remote eligibility detected; verify employment from Germany",
+        "verification_required": true,
+        "score_cap": 89,
+        "scope": "Worldwide remote",
+        "work_model": "Remote"
+      },
+      "location_scope": "Worldwide remote",
+      "working_model": "Remote",
+      "role_family": {
+        "id": "it_audit_grc",
+        "label": "IT Audit / GRC",
+        "priority": 3,
+        "confidence": "medium",
+        "evidence": [
+          "gdpr",
+          "compliance"
+        ]
+      },
+      "seniority": {
+        "level": "mid_unspecified",
+        "label": "Mid-level or unspecified",
+        "evidence": "No explicit seniority marker in title"
+      },
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372",
+      "canonical_url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372",
+      "source": "Arbeitnow",
+      "sources": [
+        "Arbeitnow"
+      ],
+      "ats": "",
+      "priority_employer": false,
+      "lead_type": "",
+      "post_author": "",
+      "feed_name": "",
+      "published_at": "2026-12-15T00:40:11Z",
+      "posting_age_days": 1,
+      "posting_age_analysis": {
+        "known": true,
+        "age_days": 1,
+        "category": "new",
+        "label": "NEW - APPLY QUICKLY"
+      },
+      "urgency": "NEW - APPLY QUICKLY",
+      "first_seen": "2026-10-26T13:26:31Z",
+      "experience_required": "1-2 years",
+      "german_requirement": "No German requirement detected",
+      "skill_matches": {
+        "match": [],
+        "partial": [],
+        "missing": [
+          "gdpr"
+        ],
+        "nice_to_have": []
+      },
+      "mandatory_gaps": [
+        {
+          "skill": "gdpr",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Have at least 1-2 years of experience in one of the following: GDPR / privacy operations, legal complaints handling in a regulated sector, or compliance ops in fintech, insurtech, or health"
+        }
+      ],
+      "potential_gaps": [],
+      "optional_gaps": [],
+      "score_breakdown": {
+        "role_alignment": 12,
+        "skills": 4,
+        "experience": 15,
+        "location": 11,
+        "language": 10,
+        "seniority": 10,
+        "education": 3
+      },
+      "match_reasons": [
+        "Worldwide/anywhere remote eligibility detected; verify employment from Germany.",
+        "The detected experience requirement is within or close to the 2+ year profile."
+      ],
+      "warnings": [
+        "Worldwide/anywhere remote eligibility detected; verify employment from Germany",
+        "Mandatory gaps: gdpr",
+        "One explicitly mandatory skill is not evidenced"
+      ],
+      "recommendation": "REVIEW - material seniority, language, or skill risk",
+      "description_excerpt": "Health can’t wait. Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience. We are on an incredible journey to build a global leading company, with a unique culture. We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR. Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond. 🚀 The Challenge Alan is a leading European health insurer with over 1 mil…",
+      "full_description": "Health can’t wait. \n\nNot for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n\nAlan exists to end the wait.\n\nHealth is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n\nSo we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n\nWe are on an incredible journey to build a global leading company, with a unique culture. We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n\nPrevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n\n🚀 The Challenge\n\nAlan is a leading European health insurer with over 1 million members across 4 countries (France, Belgium, Spain, Canada). At its core, Alan is a tech company that believes exceptional member experience is a competitive advantage: fast, empathetic, and reliable service at scale. As of Q1 2026, 40% of conversations are handled automatically.\n\nAt the intersection of Care, Legal, Security, and Data Protection sits a set of topics that are as operationally complex as they are strategically critical: data breaches, GDPR rights requests, security incidents, legal complaints, regulatory reporting.\n\nWe are looking for a Care Legal & Security Specialist to own these topics end-to-end: handling complex cases in close collaboration with Alan's Legal and DPO teams, building the processes and training that allow our ~300 Care agents to manage them with confidence, and identifying where AI and automation can reduce manual load. As Alan accelerates across four countries, what you build in France gets replicated in Spain, Belgium, and Canada: your work doesn't stay local.\n\nThis is not a pure legal role, and it is not a pure ops role. You handle regulatory cases, improve the processes that prevent them from recurring, and scale what works across countries. You will be embedded within our Operational Excellence team, working in close collaboration with Care Ops and the Corporate Unit.\n\n👨‍🚀 Missions\n\n1/ Operational run (60%)\n\nHandle complex security incidents, GDPR cases, and legal complaints escalated from Care agents, including CNIL notifications (drafted in close collaboration with Legal and DPO, within the 72-hour regulatory deadline), account takeover situations, Level 2 and Level 3 complaints, and incoming legal mail\n\nManage interactions with external stakeholders (CNIL, Insurance Ombudsman, Signal Conso) with precision and within regulatory deadlines\n\nOwn KPI monitoring and reporting for legal and security matters; organize yearly complaints reporting for Alan's Board; identify trends and escalate systemic issues to Product teams early\n\n2/ Scalability: process, tools, and training (20%)\n\nDesign and continuously improve workflows, escalation paths, macros, and help center content so Care agents can handle legal and security cases autonomously at L1 and L2\n\nIdentify simplification and automation opportunities across legal and security operations, then collaborate with Care Ops and Product crews to deploy them, rather than solving each case manually\n\nBuild and maintain training materials (case studies, Q&As, simulations), so Care Experts develop real judgment, not just process familiarity\n\nEnsure regulatory training completion across the team\n\n3/ Globalization (20%)\n\nTranslate processes, frameworks, and training materials built for France into resources that Care and Legal/Compliance teams in other countries can adopt\n\nCoordinate actively with counterparts in other countries to share learnings, align on best practices, and anticipate regulatory divergences\n\nBuild shared resources so that when a new country goes live, the Care Legal & Security function isn't starting from scratch\n\nTo deliver on those missions, you will:\n\nSupport Care Experts participating in the Legal & Security taskforce: build their judgment on complex and ambiguous cases, be the primary escalation reference for Care agents facing difficult legal or security situations\n\nCollaborate with the Corporate Unit Lead and Care Ops to shape the Care roadmap on legal and security topics; translate regulatory constraints into executable processes and surface operational insights that should inform policy or product decisions\n\n⭐ You'll excel in this role if you:\n\nDeliver reliably on high-stakes, deadline-driven cases with a real member-centric mindset\n\nHave at least 1-2 years of experience in one of the following: GDPR / privacy operations, legal complaints handling in a regulated sector, or compliance ops in fintech, insurtech, or health\n\nCommunicate with precision and adapt to your audience, whether you're briefing a legal expert, aligning with a product team, or coaching a front-line agent. You get buy-in from agents and managers who didn't ask for a new process, and that's as important as designing the process itself\n\nSpot simplification opportunities and know how to turn them into projects: you identify what should be automated or redesigned, then drive the collaboration with Care Ops and Product to make it happen\n\nAre comfortable navigating regulatory frameworks (GDPR, complaint handling, CNIL) without being a lawyer; you know when to escalate and when to own it, and you're backed by Legal and DPO experts at Alan\n\nAre comfortable making judgment calls in ambiguous situations and moving forward without waiting for all the answers.\n\nAre fluent in French (C1+ written and spoken, essential for CNIL notifications, ombudsman responses, and legal correspondence) and proficient in English for internal Alan collaboration\n\nNo prior legal qualification is required but a background in law is a genuine plus. We are looking for operational rigor, strong communication, and the appetite to build something that scales.\n\nFor this opportunity, we are aiming to hire within the B-C level range.\n\n🌍 How we work\n\nLocation: You must be legally eligible to work from France.\n\nRemote work: We offer remote work flexibility, but we value in-person collaboration.\n\n🎯 Important note: we hire people, not roles.\n\nIf you're excited about this opportunity but don't check every box, we'd love to hear from you. Everyone, no matter how underrepresented, should feel free to apply, as it can only bring learnings or success.\n\nIf you identify yourself as a woman: Did you know that research shows women often apply only when meeting 100% of requirements?\n\nRemember, this is just a guide, not a checklist. We'll be thrilled to receive your application!\n\n🔖 Check out our About Alan and Career pages, as well as our Medium, blog and Glassdoor page for more info.\n\nYou want to know more about Alan?\n\n🙌 Perks & Benefits: Alaners are provided with a stimulating environment and perks ensuring they are happy, efficient and spend only high-quality time with co-workers.\n\n🤘A strong culture: People joining Alan are often surprised and delighted by our innovative working method. We have a set of cultural values that guide our approach to work\n\nFind more English Speaking Jobs in France on Arbeitnow",
+      "skill_requirements": [
+        {
+          "skill": "gdpr",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Have at least 1-2 years of experience in one of the following: GDPR / privacy operations, legal complaints handling in a regulated sector, or compliance ops in fintech, insurtech, or health"
+        }
+      ],
+      "german_analysis": {
+        "category": "none",
+        "level": "none",
+        "mandatory": false,
+        "label": "No German requirement detected",
+        "evidence": ""
+      },
+      "experience_analysis": {
+        "min_years": 1,
+        "max_years": 2,
+        "optional": false,
+        "display": "1-2 years",
+        "evidence": "Have at least 1-2 years of experience in one of the following: GDPR / privacy operations, legal complaints handling in a regulated sector, or compliance ops in fintech, insurtech, or health"
+      }
     }
   ],
   "analysis_request": {

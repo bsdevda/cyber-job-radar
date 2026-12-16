@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T02:27:03Z",
+  "generated_at": "2026-12-16T02:31:34Z",
   "window": {
     "target_daily_runs": 14,
     "completed_daily_runs": 14,
     "minimum_runs_before_tuning": 14,
     "ready_for_tuning": true,
-    "period_start": "2026-11-24",
-    "period_end": "2026-12-15"
+    "period_start": "2026-11-25",
+    "period_end": "2026-12-16"
   },
   "metrics": {
-    "relevant_job_observations": 145,
+    "relevant_job_observations": 146,
     "new_relevant_jobs_found": 14,
     "reviewed_jobs": 0,
     "suitable_jobs_confirmed": 0,
@@ -18,12 +18,12 @@
     "false_positive_rate_percent": 0.0,
     "false_positive_rate_is_reliable": false,
     "missed_suitable_jobs": 0,
-    "raw_jobs_collected": 119539,
-    "duplicates_removed": 1038,
-    "duplicate_rate_percent": 26.2,
-    "source_checks": 104,
+    "raw_jobs_collected": 121635,
+    "duplicates_removed": 1062,
+    "duplicate_rate_percent": 26.1,
+    "source_checks": 105,
     "source_failures": 0,
-    "source_partials": 9,
+    "source_partials": 8,
     "source_failure_rate_percent": 0.0,
     "average_workflow_duration_seconds": 25.9,
     "workflow_duration_coverage_runs": 14,

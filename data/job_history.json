@@ -13163,6 +13163,119 @@
           "companies_failed": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-16T02:31:34Z",
+      "scoring_version": 2.2,
+      "jobs_collected": 9543,
+      "security_title_candidates": 308,
+      "prefiltered_non_security_jobs": 9235,
+      "unique_jobs_after_deduplication": 234,
+      "duplicates_removed": 74,
+      "jobs_rejected_or_below_threshold": 9459,
+      "relevant_jobs_in_current_run": 10,
+      "new_jobs": 0,
+      "updated_jobs": 3,
+      "strong_matches": 0,
+      "sources_checked": 8,
+      "sources_failed": 0,
+      "sources_partial": 0,
+      "report_jobs": 43,
+      "jobs_by_source": {
+        "arbeitnow": 2259,
+        "remotive": 11,
+        "linkedin_posts": 0,
+        "greenhouse": 5829,
+        "ashby": 256,
+        "lever": 1024,
+        "personio": 159,
+        "recruitee": 5
+      },
+      "employer_mode": "daily",
+      "quality_review_schema_version": 1,
+      "stored_jobs_excluded_by_current_policy": 360,
+      "workflow_duration_seconds": 26.4,
+      "source_status": {
+        "arbeitnow": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 2259,
+          "requests": 8,
+          "errors": [],
+          "error": ""
+        },
+        "remotive": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 11,
+          "requests": 1,
+          "errors": [],
+          "error": ""
+        },
+        "linkedin_posts": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 0,
+          "requests": 6,
+          "errors": [],
+          "error": ""
+        },
+        "greenhouse": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 5829,
+          "requests": 66,
+          "errors": [],
+          "error": "",
+          "companies_checked": 66,
+          "companies_successful": 66,
+          "companies_failed": 0
+        },
+        "ashby": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 256,
+          "requests": 9,
+          "errors": [],
+          "error": "",
+          "companies_checked": 9,
+          "companies_successful": 9,
+          "companies_failed": 0
+        },
+        "lever": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 1024,
+          "requests": 4,
+          "errors": [],
+          "error": "",
+          "companies_checked": 4,
+          "companies_successful": 4,
+          "companies_failed": 0
+        },
+        "personio": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 159,
+          "requests": 3,
+          "errors": [],
+          "error": "",
+          "companies_checked": 3,
+          "companies_successful": 3,
+          "companies_failed": 0
+        },
+        "recruitee": {
+          "status": "ok",
+          "ok": true,
+          "jobs": 5,
+          "requests": 1,
+          "errors": [],
+          "error": "",
+          "companies_checked": 1,
+          "companies_successful": 1,
+          "companies_failed": 0
+        }
+      }
     }
   ],
   "events": [
@@ -21429,6 +21542,44 @@
       "company": "vCluster Labs",
       "title": "Senior Platform Security Engineer",
       "score": 69
+    },
+    {
+      "at": "2026-12-16T02:31:34Z",
+      "job_key": "3c2c6fd7cf67073071eb",
+      "event": "UPDATED",
+      "company": "xorlab AG",
+      "title": "Email Security Analyst (L1 / Tier-1 Triage)",
+      "score": 69
+    },
+    {
+      "at": "2026-12-16T02:31:34Z",
+      "job_key": "eb01fcc2c3328f8c9e07",
+      "event": "UPDATED",
+      "company": "Alan",
+      "title": "🌐 Security & Legal Specialist - Customer Care",
+      "score": 65
+    },
+    {
+      "at": "2026-12-16T02:31:34Z",
+      "job_key": "697670f71dcd9793a00c",
+      "event": "UPDATED",
+      "company": "Mozilla",
+      "title": "Senior Security GRC Engineer",
+      "score": 59
+    },
+    {
+      "at": "2026-12-16T02:31:34Z",
+      "job_key": "4afa9462370d50b6650c",
+      "event": "REMOVED",
+      "company": "HelloFresh",
+      "title": "Security Engineer (ITSec) (m,f,x)"
+    },
+    {
+      "at": "2026-12-16T02:31:34Z",
+      "job_key": "db8aaa804d8c25ef23c4",
+      "event": "REMOVED",
+      "company": "Wire Germany GmbH",
+      "title": "Senior Security Engineer (f/m/d)"
     }
   ]
 }
