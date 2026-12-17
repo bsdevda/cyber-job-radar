@@ -3851,17 +3851,16 @@
     },
     {
       "week_start": "2026-12-14",
-      "generated_at": "2026-12-16T17:28:11Z",
-      "active_relevant_jobs": 11,
+      "generated_at": "2026-12-17T13:38:00Z",
+      "active_relevant_jobs": 10,
       "role_family_counts": {
-        "Security Engineering": 3,
-        "IT Audit / GRC": 3,
+        "Security Engineering": 4,
         "SOC / Detection and Response": 3,
-        "Cloud Security / DevSecOps": 1,
-        "Penetration Testing / VAPT": 1
+        "IT Audit / GRC": 2,
+        "Cloud Security / DevSecOps": 1
       },
       "score_bands": {
-        "60-69 review": 8,
+        "60-69 review": 7,
         "50-59 stretch": 3
       },
       "skill_gaps": {
@@ -3875,14 +3874,6 @@
             "jobs": 4
           },
           {
-            "skill": "nist",
-            "jobs": 3
-          },
-          {
-            "skill": "azure",
-            "jobs": 2
-          },
-          {
             "skill": "cloud security",
             "jobs": 2
           },
@@ -3891,7 +3882,7 @@
             "jobs": 2
           },
           {
-            "skill": "iso 27001",
+            "skill": "nist",
             "jobs": 2
           },
           {
@@ -3899,8 +3890,8 @@
             "jobs": 2
           },
           {
-            "skill": "aws",
-            "jobs": 2
+            "skill": "azure",
+            "jobs": 1
           },
           {
             "skill": "ci/cd",
@@ -3913,23 +3904,27 @@
           {
             "skill": "infrastructure as code",
             "jobs": 1
+          },
+          {
+            "skill": "secrets management",
+            "jobs": 1
+          },
+          {
+            "skill": "terraform",
+            "jobs": 1
           }
         ],
         "potential": [
           {
             "skill": "detection engineering",
-            "jobs": 3
-          },
-          {
-            "skill": "rust",
-            "jobs": 3
-          },
-          {
-            "skill": "go",
             "jobs": 2
           },
           {
             "skill": "bash",
+            "jobs": 1
+          },
+          {
+            "skill": "go",
             "jobs": 1
           },
           {
@@ -3945,7 +3940,23 @@
             "jobs": 1
           },
           {
+            "skill": "rust",
+            "jobs": 1
+          },
+          {
             "skill": "terraform",
+            "jobs": 1
+          },
+          {
+            "skill": "bug bounty",
+            "jobs": 1
+          },
+          {
+            "skill": "github security",
+            "jobs": 1
+          },
+          {
+            "skill": "software composition analysis",
             "jobs": 1
           }
         ],
@@ -3965,10 +3976,6 @@
           {
             "skill": "iso 27001",
             "jobs": 1
-          },
-          {
-            "skill": "active directory",
-            "jobs": 1
           }
         ],
         "partial_exposure": [
@@ -3985,15 +3992,15 @@
             "jobs": 4
           },
           {
-            "skill": "nist",
-            "jobs": 4
-          },
-          {
-            "skill": "aws",
+            "skill": "git",
             "jobs": 3
           },
           {
-            "skill": "git",
+            "skill": "nist",
+            "jobs": 3
+          },
+          {
+            "skill": "ci/cd",
             "jobs": 2
           },
           {
@@ -4001,8 +4008,16 @@
             "jobs": 2
           },
           {
-            "skill": "ci/cd",
-            "jobs": 1
+            "skill": "aws",
+            "jobs": 2
+          },
+          {
+            "skill": "product security",
+            "jobs": 2
+          },
+          {
+            "skill": "devsecops",
+            "jobs": 2
           },
           {
             "skill": "software development",
@@ -4010,14 +4025,6 @@
           },
           {
             "skill": "network security",
-            "jobs": 1
-          },
-          {
-            "skill": "docker",
-            "jobs": 1
-          },
-          {
-            "skill": "product security",
             "jobs": 1
           }
         ]
