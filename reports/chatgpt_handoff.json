@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T13:38:00Z",
+  "generated_at": "2026-12-18T13:11:31Z",
   "purpose": "Single-file private handoff for final human/ChatGPT vacancy analysis.",
   "privacy": "Contains sanitized professional evidence only; no CV, email, phone, photo, address or identity documents.",
   "candidate_profile": {
@@ -171,42 +171,42 @@
     "honesty_note": "Match means clearly evidenced professional capability. Partial means transferable experience, familiarity or limited project exposure. Missing means the supplied CV/profile does not support the claim."
   },
   "radar_summary": {
-    "generated_at": "2026-12-17T13:38:00Z",
+    "generated_at": "2026-12-18T13:11:31Z",
     "scoring_version": 2.2,
-    "jobs_collected": 7925,
-    "security_title_candidates": 332,
-    "prefiltered_non_security_jobs": 7593,
-    "unique_jobs_after_deduplication": 249,
-    "duplicates_removed": 83,
-    "jobs_rejected_or_below_threshold": 7832,
-    "relevant_jobs_in_current_run": 10,
+    "jobs_collected": 8591,
+    "security_title_candidates": 252,
+    "prefiltered_non_security_jobs": 8339,
+    "unique_jobs_after_deduplication": 187,
+    "duplicates_removed": 65,
+    "jobs_rejected_or_below_threshold": 8519,
+    "relevant_jobs_in_current_run": 7,
     "new_jobs": 0,
-    "updated_jobs": 0,
+    "updated_jobs": 1,
     "strong_matches": 0,
     "sources_checked": 8,
     "sources_failed": 0,
-    "sources_partial": 0,
-    "report_jobs": 43,
+    "sources_partial": 1,
+    "report_jobs": 42,
     "jobs_by_source": {
-      "arbeitnow": 2298,
-      "remotive": 12,
+      "arbeitnow": 2269,
+      "remotive": 13,
       "linkedin_posts": 0,
-      "greenhouse": 4938,
-      "ashby": 328,
-      "lever": 165,
-      "personio": 181,
-      "recruitee": 3
+      "greenhouse": 5899,
+      "ashby": 259,
+      "lever": 0,
+      "personio": 151,
+      "recruitee": 0
     },
     "employer_mode": "daily",
     "quality_review_schema_version": 1,
     "stored_jobs_excluded_by_current_policy": 360,
-    "workflow_duration_seconds": 25.3
+    "workflow_duration_seconds": 33.0
   },
   "source_status": {
     "arbeitnow": {
       "status": "ok",
       "ok": true,
-      "jobs": 2298,
+      "jobs": 2269,
       "requests": 8,
       "errors": [],
       "error": ""
@@ -214,7 +214,7 @@
     "remotive": {
       "status": "ok",
       "ok": true,
-      "jobs": 12,
+      "jobs": 13,
       "requests": 1,
       "errors": [],
       "error": ""
@@ -230,29 +230,49 @@
     "greenhouse": {
       "status": "ok",
       "ok": true,
-      "jobs": 4938,
-      "requests": 56,
+      "jobs": 5899,
+      "requests": 57,
       "errors": [],
       "error": "",
-      "companies_checked": 56,
-      "companies_successful": 56,
+      "companies_checked": 57,
+      "companies_successful": 57,
       "companies_failed": 0
     },
     "ashby": {
       "status": "ok",
       "ok": true,
-      "jobs": 328,
-      "requests": 9,
+      "jobs": 259,
+      "requests": 8,
       "errors": [],
       "error": "",
-      "companies_checked": 9,
-      "companies_successful": 9,
+      "companies_checked": 8,
+      "companies_successful": 8,
       "companies_failed": 0
     },
     "lever": {
+      "status": "partial",
+      "ok": true,
+      "jobs": 0,
+      "requests": 2,
+      "errors": [
+        {
+          "source": "lever",
+          "company": "Crypto.com",
+          "http_status": null,
+          "exception_type": "RuntimeError",
+          "description": "Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out",
+          "message": "Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out"
+        }
+      ],
+      "error": "Lever | Crypto.com | RuntimeError | Request failed after 1 attempt(s): https://api.lever.co/v0/postings/crypto?mode=json: The read operation timed out",
+      "companies_checked": 2,
+      "companies_successful": 1,
+      "companies_failed": 1
+    },
+    "personio": {
       "status": "ok",
       "ok": true,
-      "jobs": 165,
+      "jobs": 151,
       "requests": 3,
       "errors": [],
       "error": "",
@@ -260,26 +280,15 @@
       "companies_successful": 3,
       "companies_failed": 0
     },
-    "personio": {
-      "status": "ok",
-      "ok": true,
-      "jobs": 181,
-      "requests": 6,
-      "errors": [],
-      "error": "",
-      "companies_checked": 6,
-      "companies_successful": 6,
-      "companies_failed": 0
-    },
     "recruitee": {
-      "status": "ok",
+      "status": "idle",
       "ok": true,
-      "jobs": 3,
-      "requests": 1,
+      "jobs": 0,
+      "requests": 0,
       "errors": [],
       "error": "",
-      "companies_checked": 1,
-      "companies_successful": 1,
+      "companies_checked": 0,
+      "companies_successful": 0,
       "companies_failed": 0
     }
   },
@@ -2103,31 +2112,31 @@
     },
     {
       "report_number": 10,
-      "job_key": "a499e106e72a5744ec9b",
+      "job_key": "f2fd35687b347eab9a75",
       "status": "UPDATED",
       "application_status": "NEW",
       "score": 59,
-      "raw_score": 65,
+      "raw_score": 70,
       "score_cap": 59,
       "score_cap_reasons": [
         "Multiple explicitly mandatory skills are not evidenced"
       ],
       "score_label": "STRETCH",
-      "title": "Senior Security Engineer – Governance, Risk & Compliance (m/f/d)",
-      "company": "caronsale",
+      "title": "Senior Security Engineer (f/x/d)",
+      "company": "Enpal",
       "location": "Berlin, Germany",
       "location_analysis": {
         "category": "eligible_berlin",
         "eligible": true,
         "score": 15,
-        "reason": "Berlin hybrid role",
+        "reason": "Berlin on-site role",
         "verification_required": false,
         "score_cap": null,
         "scope": "Berlin",
-        "work_model": "Hybrid"
+        "work_model": "On-site"
       },
       "location_scope": "Berlin",
-      "working_model": "Hybrid",
+      "working_model": "On-site",
       "role_family": {
         "id": "security_engineering",
         "label": "Security Engineering",
@@ -2136,7 +2145,7 @@
         "evidence": [
           "security engineer",
           "security engineering",
-          "vulnerability"
+          "security controls"
         ]
       },
       "seniority": {
@@ -2144,9 +2153,9 @@
         "label": "Senior",
         "evidence": "senior"
       },
-      "url": "https://www.arbeitnow.com/jobs/companies/caronsale/senior-security-engineer-governance-risk-compliance-berlin-497789",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/caronsale/senior-security-engineer-governance-risk-compliance-berlin-497789",
-      "canonical_url": "https://www.arbeitnow.com/jobs/companies/caronsale/senior-security-engineer-governance-risk-compliance-berlin-497789",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/senior-security-engineer-berlin-229030",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/enpal/senior-security-engineer-berlin-229030",
+      "canonical_url": "https://www.arbeitnow.com/jobs/companies/enpal/senior-security-engineer-berlin-229030",
       "source": "Arbeitnow",
       "sources": [
         "Arbeitnow"
@@ -2156,172 +2165,255 @@
       "lead_type": "",
       "post_author": "",
       "feed_name": "",
-      "published_at": "2026-12-08T18:55:28Z",
-      "posting_age_days": 2,
+      "published_at": "2026-12-16T15:40:14Z",
+      "posting_age_days": 1,
       "posting_age_analysis": {
         "known": true,
-        "age_days": 2,
+        "age_days": 1,
         "category": "new",
         "label": "NEW - APPLY QUICKLY"
       },
       "urgency": "NEW - APPLY QUICKLY",
-      "first_seen": "2026-12-09T21:30:54Z",
+      "first_seen": "2026-12-16T17:28:11Z",
       "experience_required": null,
-      "german_requirement": "German requested; level/strictness unclear",
+      "german_requirement": "No German requirement detected",
       "skill_matches": {
         "match": [
-          "vulnerability management"
+          "python"
         ],
         "partial": [
-          "aws",
           "ci/cd",
-          "incident response"
+          "cloud security",
+          "git",
+          "github actions",
+          "incident response",
+          "siem"
         ],
         "missing": [
-          "gdpr",
-          "iso 27001",
-          "rust"
+          "azure",
+          "bash",
+          "go",
+          "infrastructure as code",
+          "kubernetes",
+          "secrets management",
+          "terraform"
         ],
         "nice_to_have": [
-          "application security (match)",
-          "devsecops (partial)",
-          "javascript (partial)",
-          "python (match)"
+          "aws (partial)"
         ]
       },
       "mandatory_gaps": [
         {
-          "skill": "gdpr",
+          "skill": "azure",
           "profile_status": "missing",
           "requirement": "mandatory",
-          "evidence": "Working knowledge of vendor risk management and GDPR, including processor agreements, DPIAs and breach assessments"
-        },
-        {
-          "skill": "iso 27001",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Hands-on ISMS experience: you have implemented or audited ISO 27001 or TISAX, written policies and run a risk methodology"
-        }
-      ],
-      "potential_gaps": [],
-      "optional_gaps": [
-        {
-          "skill": "devsecops",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "An engineering, application security or DevSecOps background, ideally with TypeScript/Node.js or Python"
-        },
-        {
-          "skill": "javascript",
-          "profile_status": "partial",
-          "requirement": "optional",
-          "evidence": "An engineering, application security or DevSecOps background, ideally with TypeScript/Node.js or Python"
-        },
-        {
-          "skill": "rust",
-          "profile_status": "missing",
-          "requirement": "optional",
-          "evidence": "Python), GRC platforms such as Vanta, Drata or OneTrust, or AI tools"
-        }
-      ],
-      "score_breakdown": {
-        "role_alignment": 16,
-        "skills": 13,
-        "experience": 10,
-        "location": 15,
-        "language": 4,
-        "seniority": 4,
-        "education": 3
-      },
-      "match_reasons": [
-        "Role family: Security Engineering.",
-        "Berlin hybrid role.",
-        "Evidenced matches include vulnerability management."
-      ],
-      "warnings": [
-        "German requested; level/strictness unclear",
-        "Mandatory gaps: gdpr, iso 27001",
-        "Optional gaps: devsecops, javascript, rust",
-        "Exposure only; do not claim deep expertise: aws, ci/cd, incident response",
-        "Multiple explicitly mandatory skills are not evidenced"
-      ],
-      "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
-      "description_excerpt": "You don't want to write policies nobody reads, and you don't want a SOC shift. You want to threat-model a new service with the engineers who build it and prove our controls work with evidence you pulled yourself. A Staff Security Engineer builds the controls; you define, assess and evidence them. Location: Am Postbahnhof 14, 10243 Berlin (near Ostbahnhof). You work hybrid from our new office overlooking the Spree: 2 days in the office, 3 days from home. About us CarOnSale is the AI-powered platform for B2B used car trading in Europe. Over 40,000 buyers from more than 20 countries trade on our platform — and 85% of inventory is exclusive to us. We connect software, pricing intelligence, logistics and financing in one layer — as the operating system for an entire industry. One Platform. One Profit Engine. Your role You own our information security management system (ISMS): policies, standards and guidelines, annual reviews and document control, policy exceptions and risk acceptance with expiry tracking, the asset inventory and information classification. You lead our TISAX (VDA ISA) and ISO 27001 assessments and external audits, from preparation and control evidence to corrective ac…",
-      "full_description": "You don't want to write policies nobody reads, and you don't want a SOC shift. You want to threat-model a new service with the engineers who build it and prove our controls work with evidence you pulled yourself. A Staff Security Engineer builds the controls; you define, assess and evidence them.\n\nLocation: Am Postbahnhof 14, 10243 Berlin (near Ostbahnhof). You work hybrid from our new office overlooking the Spree: 2 days in the office, 3 days from home.\n\nAbout us\n\nCarOnSale is the AI-powered platform for B2B used car trading in Europe. Over 40,000 buyers from more than 20 countries trade on our platform — and 85% of inventory is exclusive to us. We connect software, pricing intelligence, logistics and financing in one layer — as the operating system for an entire industry.\n\nOne Platform. One Profit Engine.\n\nYour role\n\nYou own our information security management system (ISMS): policies, standards and guidelines, annual reviews and document control, policy exceptions and risk acceptance with expiry tracking, the asset inventory and information classification.\n\nYou lead our TISAX (VDA ISA) and ISO 27001 assessments and external audits, from preparation and control evidence to corrective actions and re-assessment. You are the main contact for auditors and keep our TISAX label in place.\n\nYou own risk management: the risk register, the methodology and treatment plans with risk owners. You run threat-modelling sessions with engineering teams and gap assessments of our security and compliance processes.\n\nYou own third-party risk: the vendor register, onboarding assessments and periodic reviews, so vendor risk shapes which platforms and tools we adopt.\n\nYou run the GDPR programme with our Data Protection Officer, covering DPIAs, processor agreements, privacy guidance and data subject requests, and handle 72-hour breach assessments with the Staff Security Engineer.\n\nYou operate security day to day: privileged and SaaS access reviews, vulnerability management with triage SLAs, log reviews and alert triage, and turning security advisories and CVEs into briefings and actions.\n\nYou coordinate incidents as part of the incident response on-call rotation, from communications to blameless post-mortems and completed follow-up actions, and you handle responsible disclosure reports.\n\nYou answer customer and OEM security questionnaires and due diligence requests, translate partner requirements into documented controls and keep our trust documentation current.\n\nYou replace screenshots and manual checks with automated evidence collection and continuous control monitoring, and route control failures to their owners until they are closed.\n\nYou run phishing simulations, shape our security awareness programme and AI usage policy, and give leadership a clear view of control health, audit readiness and open risks.\n\nWhat you bring\n\n5+ years in security governance, risk and compliance, information security or security engineering, in hands-on rather than purely advisory roles\n\nHands-on ISMS experience: you have implemented or audited ISO 27001 or TISAX, written policies and run a risk methodology\n\nExperience preparing for and leading external audits or assessments\n\nWorking knowledge of vendor risk management and GDPR, including processor agreements, DPIAs and breach assessments\n\nThe technical depth to read cloud and application evidence yourself (e.g. AWS IAM, CloudTrail, CI/CD pipelines, identity providers), run threat-modelling sessions with engineers, review logs, triage alerts and coordinate an incident\n\nClear written communication for auditors, customers and leadership, with English at C1 level or above\n\nA pragmatic, risk-based way of working: you work independently, focus on what matters and ship improvements rather than chasing perfection\n\nNice to have\n\nExperience automating compliance work with scripts (e.g. Python), GRC platforms such as Vanta, Drata or OneTrust, or AI tools\n\nAn engineering, application security or DevSecOps background, ideally with TypeScript/Node.js or Python\n\nExperience handling production incidents\n\nFamiliarity with automotive or OEM security requirements, or AI governance frameworks such as ISO 42001\n\nCertifications such as CISA, CISM, CRISC, CISSP, or ISO 27001 Lead Auditor / Lead Implementer\n\nGerman language skills (helpful, not essential)\n\nWhat we offer\n\nHybrid working: 2 days in the office, 3 days from home, plus 25 \"Work from Anywhere\" days per year\n\nOffice near Ostbahnhof overlooking the Spree, with premium coffee and top equipment\n\n28 days annual leave\n\n2× annual career & development conversations\n\nCompany pension with 20% employer contribution\n\nDeutschlandticket with 90% subsidy\n\nFree FitX membership or Urban Sports Club subsidy\n\nCompany bike leasing, e-bike or classic\n\nCorporate Benefits: exclusive discounts with hundreds of brands like AboutYou and Expedia\n\nModern IT setup for your day-to-day work\n\nStructured onboarding with buddy programme and social events\n\nLived diversity: active women's network, meditation & prayer room\n\nApply now — your CV is enough.\n\nFind Jobs in Germany on Arbeitnow",
-      "skill_requirements": [
-        {
-          "skill": "gdpr",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Working knowledge of vendor risk management and GDPR, including processor agreements, DPIAs and breach assessments"
-        },
-        {
-          "skill": "iso 27001",
-          "profile_status": "missing",
-          "requirement": "mandatory",
-          "evidence": "Hands-on ISMS experience: you have implemented or audited ISO 27001 or TISAX, written policies and run a risk methodology"
-        },
-        {
-          "skill": "aws",
-          "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "AWS IAM, CloudTrail, CI/CD pipelines, identity providers), run threat-modelling sessions with engineers, review logs, triage alerts and coordinate an incident"
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
         },
         {
           "skill": "ci/cd",
           "profile_status": "partial",
-          "requirement": "mentioned",
-          "evidence": "AWS IAM, CloudTrail, CI/CD pipelines, identity providers), run threat-modelling sessions with engineers, review logs, triage alerts and coordinate an incident"
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "cloud security",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "git",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "github actions",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
         },
         {
           "skill": "incident response",
           "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Working knowledge of security monitoring concepts (logging requirements, alert readiness, operational handoffs) and incident response."
+        },
+        {
+          "skill": "infrastructure as code",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "secrets management",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "siem",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "terraform",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        }
+      ],
+      "potential_gaps": [
+        {
+          "skill": "bash",
+          "profile_status": "missing",
           "requirement": "mentioned",
-          "evidence": "You coordinate incidents as part of the incident response on-call rotation, from communications to blameless post-mortems and completed follow-up actions, and you handle responsible disclosure reports."
+          "evidence": "Scripting or coding ability (Python, Go, or Bash) to automate controls and remediation."
         },
         {
-          "skill": "vulnerability management",
-          "profile_status": "match",
+          "skill": "go",
+          "profile_status": "missing",
           "requirement": "mentioned",
-          "evidence": "You operate security day to day: privileged and SaaS access reviews, vulnerability management with triage SLAs, log reviews and alert triage, and turning security advisories and CVEs into briefings and actions."
-        },
+          "evidence": "Scripting or coding ability (Python, Go, or Bash) to automate controls and remediation."
+        }
+      ],
+      "optional_gaps": [
         {
-          "skill": "application security",
-          "profile_status": "match",
-          "requirement": "optional",
-          "evidence": "An engineering, application security or DevSecOps background, ideally with TypeScript/Node.js or Python"
-        },
-        {
-          "skill": "devsecops",
+          "skill": "aws",
           "profile_status": "partial",
           "requirement": "optional",
-          "evidence": "An engineering, application security or DevSecOps background, ideally with TypeScript/Node.js or Python"
+          "evidence": "AWS/GCP a plus) and Kubernetes/container platforms."
         },
         {
-          "skill": "javascript",
-          "profile_status": "partial",
+          "skill": "kubernetes",
+          "profile_status": "missing",
           "requirement": "optional",
-          "evidence": "An engineering, application security or DevSecOps background, ideally with TypeScript/Node.js or Python"
+          "evidence": "AWS/GCP a plus) and Kubernetes/container platforms."
+        }
+      ],
+      "score_breakdown": {
+        "role_alignment": 16,
+        "skills": 10,
+        "experience": 10,
+        "location": 15,
+        "language": 10,
+        "seniority": 4,
+        "education": 5
+      },
+      "match_reasons": [
+        "Role family: Security Engineering.",
+        "Berlin on-site role.",
+        "Evidenced matches include python."
+      ],
+      "warnings": [
+        "Mandatory gaps: azure, ci/cd, cloud security, git, github actions, incident response",
+        "Potential gaps: bash, go",
+        "Optional gaps: aws, kubernetes",
+        "Exposure only; do not claim deep expertise: ci/cd, cloud security, git, github actions, incident response, siem",
+        "Multiple explicitly mandatory skills are not evidenced"
+      ],
+      "recommendation": "STRETCH - apply only after manually resolving the flagged risks",
+      "description_excerpt": "Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrated total solution for decentralized energy—from solar systems and battery storage to wall boxes, smart meters, and heat pumps. At the heart of it all is our AI-powered platform Enpal.One+, which intelligently connects thousands of systems and efficiently optimizes electricity procurement and feed-in on the energy market. Are you ready for solutions that are more than just a promise and bring real quality of life to thousands of households every day? What you create at Enpal will deliver clean electricity tomorrow and bring about lasting change in how we use energy. What you'll do The Senior Security Engineer designs, builds, and continuously improves security controls across our technology platform: cloud infrastructure, Kubernetes, CI/CD pipelines, and the developer tooling that engineering teams rely on. You will partner with Platform, Cloud, and Product Engineering teams to define security requirements, ship technical guardrails as code, and reduce risk through measurable improvements to our security posture, without slo…",
+      "full_description": "Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrated total solution for decentralized energy—from solar systems and battery storage to wall boxes, smart meters, and heat pumps. At the heart of it all is our AI-powered platform Enpal.One+, which intelligently connects thousands of systems and efficiently optimizes electricity procurement and feed-in on the energy market.\n\nAre you ready for solutions that are more than just a promise and bring real quality of life to thousands of households every day? What you create at Enpal will deliver clean electricity tomorrow and bring about lasting change in how we use energy.\n\nWhat you'll do\n\nThe Senior Security Engineer designs, builds, and continuously improves security controls across our technology platform: cloud infrastructure, Kubernetes, CI/CD pipelines, and the developer tooling that engineering teams rely on. You will partner with Platform, Cloud, and Product Engineering teams to define security requirements, ship technical guardrails as code, and reduce risk through measurable improvements to our security posture, without slowing down delivery.\n\nWhat you'll bring\n\nTechnical Skills and Experience\n\n7+ years in cybersecurity roles, including hands-on security engineering or architecture in a cloud-native or tech-platform environment.\n\nStrong experience securing cloud infrastructure (Azure preferred; AWS/GCP a plus) and Kubernetes/container platforms.\n\nHands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI/CD security (GitHub Actions/Azure DevOps), and SIEM (e.g., Microsoft Sentinel).\n\nProven ability to define security requirements, hardening standards, and scalable guardrails, including rollout strategy and exception handling.\n\nWorking knowledge of security monitoring concepts (logging requirements, alert readiness, operational handoffs) and incident response.\n\nScripting or coding ability (Python, Go, or Bash) to automate controls and remediation.\n\nFamiliarity with ISO/IEC 27001 and NIS2, and the ability to translate control requirements into practical technical implementations and evidence, is a strong plus.\n\nExperience securing AI/LLM applications and agentic tooling is a plus.\n\nSoft Skills\n\nStrong stakeholder management: able to influence and align engineering teams without formal authority.\n\nClear written and verbal communication with technical and non-technical audiences.\n\nPragmatic, risk-based mindset with strong ownership and follow-through.\n\nA developer-enablement mindset: security that engineers adopt because it is the easiest path.\n\nEducation\n\nBachelor's degree in Information Security, Computer Science, or a related field (or equivalent experience).\n\nSecurity certifications (e.g., CISSP, CISM, AZ-500, CKS, cloud vendor certifications) are a plus, but practical delivery experience matters most\n\nAre you interested even if you don't meet all the requirements? Apply anyway! We look forward to discovering your potential—regardless of whether your experience meets every single requirement. ☀️\n\nWhat we offer\n\nWork at Germany's first green unicorn - Play an active role in shaping the solar energy transition.\n\nThe sun shines all over the world - At Enpal, you'll work with a highly motivated, diverse team of over 65 nationalities.\n\nThe ideal setup for your focus - We are convinced that excellent results are achieved when the conditions are right. That's why we rely on a hybrid working concept that gives you the freedom to always work in the way that best suits your tasks. Do you need new inspiration on an international level? With Workflex, we offer you the opportunity to relocate abroad for up to 30 days a year, depending on your responsibilities.\n\nGrown-up business & startup spirit - In our modern office in Berlin-Friedrichshain, you'll find everything your heart desires, from height-adjustable desks and table tennis to stocked beverage fridges and barista coffee.\n\nYour kick-start at Enpal - Onboarding day with a welcome bag, buddy program, and a team that really supports you.\n\nStay up to date & help shape the future - Transparent all-hands meetings, short decision-making processes, and an open feedback culture - without mistakes, there is no progress.\n\nThe energy transition can only be achieved together - At Enpal, you can expect legendary team spirit and unforgettable team events.\n\nYour extra boost - 29 vacation days + one additional day off on Christmas Eve and New Year's Eve, discounted membership at Wellhub, and corporate benefits. Everything you need to help you achieve a good work-life balance.\n\nInvesting in your future – We don’t just think sustainably when it comes to energy, but also when it comes to you. Take advantage of our company pension scheme to build a solid foundation for your future, step by step.\n\nMake your home smart – Sustainability starts at your doorstep. As part of our team, you’ll benefit from a permanent 25% discount on the entire Bosch Smart Home product range – for an even more efficient and connected home.\n\nAt Enpal, we are proud of the diversity of our team. No decisions are made on the basis of skin colour, religion or religious belief, ethnic or national origin, nationality, gender identity, sexual orientation, disability or age, either during recruitment or employment. Enpal stands for a safe workplace and takes action against discrimination and harassment of any kind.\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "skill_requirements": [
+        {
+          "skill": "azure",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "ci/cd",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "cloud security",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "git",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "github actions",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "incident response",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Working knowledge of security monitoring concepts (logging requirements, alert readiness, operational handoffs) and incident response."
+        },
+        {
+          "skill": "infrastructure as code",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "secrets management",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "siem",
+          "profile_status": "partial",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "terraform",
+          "profile_status": "missing",
+          "requirement": "mandatory",
+          "evidence": "Hands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI"
+        },
+        {
+          "skill": "bash",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "Scripting or coding ability (Python, Go, or Bash) to automate controls and remediation."
+        },
+        {
+          "skill": "go",
+          "profile_status": "missing",
+          "requirement": "mentioned",
+          "evidence": "Scripting or coding ability (Python, Go, or Bash) to automate controls and remediation."
         },
         {
           "skill": "python",
           "profile_status": "match",
-          "requirement": "optional",
-          "evidence": "Python), GRC platforms such as Vanta, Drata or OneTrust, or AI tools"
+          "requirement": "mentioned",
+          "evidence": "Scripting or coding ability (Python, Go, or Bash) to automate controls and remediation."
         },
         {
-          "skill": "rust",
+          "skill": "aws",
+          "profile_status": "partial",
+          "requirement": "optional",
+          "evidence": "AWS/GCP a plus) and Kubernetes/container platforms."
+        },
+        {
+          "skill": "kubernetes",
           "profile_status": "missing",
           "requirement": "optional",
-          "evidence": "Python), GRC platforms such as Vanta, Drata or OneTrust, or AI tools"
+          "evidence": "AWS/GCP a plus) and Kubernetes/container platforms."
         }
       ],
       "german_analysis": {
-        "category": "unspecified",
-        "level": "unspecified",
+        "category": "none",
+        "level": "none",
         "mandatory": false,
-        "label": "German requested; level/strictness unclear",
-        "evidence": "German language skills (helpful, not essential)"
+        "label": "No German requirement detected",
+        "evidence": ""
       },
       "experience_analysis": null
     }

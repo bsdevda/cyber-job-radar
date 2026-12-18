@@ -3851,30 +3851,34 @@
     },
     {
       "week_start": "2026-12-14",
-      "generated_at": "2026-12-17T13:38:00Z",
-      "active_relevant_jobs": 10,
+      "generated_at": "2026-12-18T13:11:31Z",
+      "active_relevant_jobs": 7,
       "role_family_counts": {
-        "Security Engineering": 4,
-        "SOC / Detection and Response": 3,
-        "IT Audit / GRC": 2,
+        "Security Engineering": 3,
+        "SOC / Detection and Response": 2,
+        "IT Audit / GRC": 1,
         "Cloud Security / DevSecOps": 1
       },
       "score_bands": {
-        "60-69 review": 7,
-        "50-59 stretch": 3
+        "60-69 review": 5,
+        "50-59 stretch": 2
       },
       "skill_gaps": {
         "mandatory": [
           {
-            "skill": "incident response",
-            "jobs": 4
+            "skill": "siem",
+            "jobs": 3
           },
           {
-            "skill": "siem",
-            "jobs": 4
+            "skill": "incident response",
+            "jobs": 3
           },
           {
             "skill": "cloud security",
+            "jobs": 2
+          },
+          {
+            "skill": "edr",
             "jobs": 2
           },
           {
@@ -3883,10 +3887,6 @@
           },
           {
             "skill": "nist",
-            "jobs": 2
-          },
-          {
-            "skill": "edr",
             "jobs": 2
           },
           {
@@ -3916,10 +3916,6 @@
         ],
         "potential": [
           {
-            "skill": "detection engineering",
-            "jobs": 2
-          },
-          {
             "skill": "bash",
             "jobs": 1
           },
@@ -3929,6 +3925,10 @@
           },
           {
             "skill": "iso 27001",
+            "jobs": 1
+          },
+          {
+            "skill": "detection engineering",
             "jobs": 1
           },
           {
@@ -3946,29 +3946,9 @@
           {
             "skill": "terraform",
             "jobs": 1
-          },
-          {
-            "skill": "bug bounty",
-            "jobs": 1
-          },
-          {
-            "skill": "github security",
-            "jobs": 1
-          },
-          {
-            "skill": "software composition analysis",
-            "jobs": 1
           }
         ],
         "optional": [
-          {
-            "skill": "aws",
-            "jobs": 1
-          },
-          {
-            "skill": "kubernetes",
-            "jobs": 1
-          },
           {
             "skill": "detection engineering",
             "jobs": 1
@@ -3976,15 +3956,19 @@
           {
             "skill": "iso 27001",
             "jobs": 1
+          },
+          {
+            "skill": "aws",
+            "jobs": 1
+          },
+          {
+            "skill": "kubernetes",
+            "jobs": 1
           }
         ],
         "partial_exposure": [
           {
             "skill": "incident response",
-            "jobs": 6
-          },
-          {
-            "skill": "siem",
             "jobs": 5
           },
           {
@@ -3992,15 +3976,15 @@
             "jobs": 4
           },
           {
-            "skill": "git",
-            "jobs": 3
+            "skill": "siem",
+            "jobs": 4
           },
           {
             "skill": "nist",
             "jobs": 3
           },
           {
-            "skill": "ci/cd",
+            "skill": "git",
             "jobs": 2
           },
           {
@@ -4013,11 +3997,11 @@
           },
           {
             "skill": "product security",
-            "jobs": 2
+            "jobs": 1
           },
           {
-            "skill": "devsecops",
-            "jobs": 2
+            "skill": "ci/cd",
+            "jobs": 1
           },
           {
             "skill": "software development",
@@ -4025,6 +4009,10 @@
           },
           {
             "skill": "network security",
+            "jobs": 1
+          },
+          {
+            "skill": "docker",
             "jobs": 1
           }
         ]

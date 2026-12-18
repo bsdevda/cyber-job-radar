@@ -2,21 +2,21 @@
 
 **Status:** READY FOR EVIDENCE REVIEW
 **Daily runs:** 14/14
-**Period:** 2026-11-26 to 2026-12-17
-**Generated:** 2026-12-17T13:38:00Z
+**Period:** 2026-11-27 to 2026-12-18
+**Generated:** 2026-12-18T13:11:31Z
 
 ## Quality and operations
 
 | Metric | Result |
 | --- | ---: |
-| Relevant job observations | 145 |
-| New relevant jobs found | 16 |
+| Relevant job observations | 141 |
+| New relevant jobs found | 14 |
 | Manually reviewed jobs | 0 |
 | False positives | 0 (0.0%) |
 | Missed suitable jobs logged | 0 |
-| Duplicates removed | 1075 (26.3%) |
-| Source failures | 0/105 (0.0%) |
-| Average workflow duration | 25.7 seconds |
+| Duplicates removed | 1064 (26.4%) |
+| Source failures | 0/104 (0.0%) |
+| Average workflow duration | 26.6 seconds |
 | Applications submitted | 0 |
 | Interviews received during period | 0 |
 | Applications from period reaching interview | 0 (0.0%) |
